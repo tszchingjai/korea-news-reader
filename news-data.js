@@ -1,5 +1,142 @@
 window.NEWS_ARCHIVE = [
   {
+    "date": "2026-11-29",
+    "label": "Sunday, November 29, 2026",
+    "title": "Korea News Brief",
+    "primarySource": "https://world.kbs.co.kr/service/news_main.htm?lang=e",
+    "summary": "Today’s Korea news covers Law, Korea, Weather, Politics. This free edition uses public news feeds, so it updates without paid API credits.",
+    "stories": [
+      {
+        "category": "Law",
+        "source": "The Korea Times",
+        "title": "Joint team of Korean, Cambodian police apprehends 289 scam suspects over past year",
+        "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20261129/joint-team-of-korean-cambodian-police-apprehends-289-scam-suspects-over-past-year?utm_source=rss",
+        "summary": "Korean and Cambodian police have detained 289 suspects involved in online scams over the past year, as part of joint efforts to root out transnational crimes involving Korean nationals, officials said Sunday. The Cambodian-Korean Joint Task Force for Koreans has conducted over 70 joint operations to tackle scam crimes in the Southeast Asian country since the team's launch in December last year. Of those apprehended, 256, or 88.5 percent, were involved in online scams, with 103 of them detained over the so-called no-show reservation scams, Seoul's National Police Agency (NPA) said. Sixty-four others were involved in investment scams using group chats, followed by 54 involved in romance scams and 26 voice phishing scam cases, according to the NPA. The joint task force also rescued 10 Korean nationals held against their will at scam centers in Cambodia. Reports of Korean nationals kidnapped...",
+        "fullText": [
+          "Korean and Cambodian police have detained 289 suspects involved in online scams over the past year, as part of joint efforts to root out transnational crimes involving Korean nationals, officials said Sunday. The Cambodian-Korean Joint Task Force for Koreans has conducted over 70 joint operations to tackle scam crimes in the Southeast Asian country since the team's launch in December last year.",
+          "Of those apprehended, 256, or 88. 5 percent, were involved in online scams, with 103 of them detained over the so-called no-show reservation scams, Seoul's National Police Agency (NPA) said.",
+          "Sixty-four others were involved in investment scams using group chats, followed by 54 involved in romance scams and 26 voice phishing scam cases, according to the NPA. The joint task force also rescued 10 Korean nationals held against their will at scam centers in Cambodia.",
+          "Reports of Korean nationals kidnapped..."
+        ],
+        "words": [
+          "cambodian",
+          "police",
+          "apprehends"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "University of Seoul runs 12-session job preparation program for foreign companies",
+        "url": "https://www.koreatimes.co.kr/southkorea/education/20261129/university-of-seoul-runs-12-session-job-preparation-program-for-foreign-companies?utm_source=rss",
+        "summary": "The University of Seoul offered a 12-session program from Sept. 9-Nov. 5 to help students, graduates and local young people aged 34 or younger prepare for jobs at foreign companies, the university said. A total of 440 participants completed the program, including 229 students and graduates of the University of Seoul and 211 local young people. Organized by the University Job Center, the program was held live online and featured seven lectures by professional instructors, mentoring sessions with industry professionals and one-on-one career consultations. The lectures covered recruitment procedures at foreign companies and how to identify suitable positions based on job postings. Participants also learned how to analyze companies, write English-language resumes, use LinkedIn and prepare for job interviews with the help of generative artificial intelligence (AI). They received job analysis...",
+        "fullText": [
+          "The University of Seoul offered a 12-session program from Sept. 9-Nov.",
+          "5 to help students, graduates and local young people aged 34 or younger prepare for jobs at foreign companies, the university said. A total of 440 participants completed the program, including 229 students and graduates of the University of Seoul and 211 local young people.",
+          "Organized by the University Job Center, the program was held live online and featured seven lectures by professional instructors, mentoring sessions with industry professionals and one-on-one career consultations. The lectures covered recruitment procedures at foreign companies and how to identify suitable positions based on job postings.",
+          "Participants also learned how to analyze companies, write English-language resumes, use LinkedIn and prepare for job interviews with the help of generative artificial intelligence (AI). They received job analysis..."
+        ],
+        "words": [
+          "university",
+          "-session",
+          "preparation"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Weather",
+        "source": "The Korea Times",
+        "title": "Chungnam National University-led team develops faster, more stable semiconductor transistors",
+        "url": "https://www.koreatimes.co.kr/southkorea/education/20261129/chungnam-national-university-led-team-develops-faster-more-stable-semiconductor-transistors?utm_source=rss",
+        "summary": "A joint research team has developed a technology to grow much larger crystals in semiconductor materials, helping transistors carry electrical current more efficiently and operate more reliably. The breakthrough could contribute to the development of high-resolution displays, advanced artificial intelligence (AI) chips and next-generation 3D-stacked semiconductors, all of which require high performance and stable operation. The study, titled “Single-Crystal-Like Giant-Grain Oxide Semiconductors,” was published Nov. 19 in ACS Nano, a leading international journal in nanoscience issued by the American Chemical Society. The research was led by Na Jae-won, a professor in Chungnam National University’s Department of Semiconductor Convergence, and Kim Hyun-jae, a professor at Yonsei University’s School of Electrical and Electronic Engineering. The two served as co-corresponding authors. Kwak K...",
+        "fullText": [
+          "A joint research team has developed a technology to grow much larger crystals in semiconductor materials, helping transistors carry electrical current more efficiently and operate more reliably. The breakthrough could contribute to the development of high-resolution displays, advanced artificial intelligence (AI) chips and next-generation 3D-stacked semiconductors, all of which require high performance and stable operation.",
+          "The study, titled “Single-Crystal-Like Giant-Grain Oxide Semiconductors,” was published Nov. 19 in ACS Nano, a leading international journal in nanoscience issued by the American Chemical Society.",
+          "The research was led by Na Jae-won, a professor in Chungnam National University’s Department of Semiconductor Convergence, and Kim Hyun-jae, a professor at Yonsei University’s School of Electrical and Electronic Engineering. The two served as co-corresponding authors.",
+          "Kwak K..."
+        ],
+        "words": [
+          "chungnam",
+          "national",
+          "university-led"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "MONDAY, Nov. 30, 2026",
+        "url": "https://www.koreatimes.co.kr/opinion/todayinhistory/20261129/monday-nov-30-2026?utm_source=rss",
+        "summary": "1016-King of Denmark, Cnut the Great [Canute], claims the English throne after the death of Edmund Ironside 1487-The first German Beer Purity Law (Reinheitsgebot) is promulgated in Munich by Albert IV, Duke of Bavaria, stating that beer should be brewed from only three ingredients: water, malt, and hops 1786-Grand Duke of Tuscany Leopold II promulgates a penal reform, making Tuscany the first state to abolish the death penalty; November 30 is now commemorated as Cities for Life Day 1876-Archaeologist Heinrich Schliemann discovers the gold Mask of Agamemnon at Mycenae in modern Greece, known as \"the Mona Lisa of prehistory\" 1909-The British House of Lords rejects David Lloyd George's \"People's Budget,'\"which aims to shift the tax burden to the wealthy. This leads to the Parliament Act, designed to prevent the unelected House from overruling the will of the elected House 1941-Janese Empero...",
+        "fullText": [
+          "1016-King of Denmark, Cnut the Great [Canute], claims the English throne after the death of Edmund Ironside 1487-The first German Beer Purity Law (Reinheitsgebot) is promulgated in Munich by Albert IV, Duke of Bavaria, stating that beer should be brewed from only three ingredients: water, malt, and hops 1786-Grand Duke of Tuscany Leopold II promulgates a penal reform, making Tuscany the first state to abolish the death penalty; November 30 is now commemorated as Cities for Life Day 1876-Archaeologist Heinrich Schliemann discovers the gold Mask of Agamemnon at Mycenae in modern Greece, known as \"the Mona Lisa of prehistory\" 1909-The British House of Lords rejects David Lloyd George's \"People's Budget,'\"which aims to shift the tax burden to the wealthy. This leads to the Parliament Act, designed to prevent the unelected House from overruling the will of the elected House 1941-Janese Empero..."
+        ],
+        "words": [
+          "monday",
+          "denmark",
+          "canute"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Kookmin University researchers develop technology to improve zinc-ion battery stability",
+        "url": "https://www.koreatimes.co.kr/southkorea/education/20261129/kookmin-university-researchers-develop-technology-to-improve-zinc-ion-battery-stability?utm_source=rss",
+        "summary": "A Kookmin University research team has developed a technology to improve the stability and lifespan of aqueous zinc-ion batteries, which are promising candidates for next-generation energy storage, the university said. The team, led by Hong Seung-hyun, a professor at the School of Advanced Materials Engineering, published its study online Oct. 30 in Advanced Functional Materials, an international journal specializing in materials science. The paper is titled “A Particle-Level Dual-Polymer Interphase for Coupled Interfacial and Contact Stabilization of Zinc Metal Powder Anodes in Aqueous Zinc-Ion Batteries.” Koomin University researchers Ahn Yun-ah and Kim Ye-won contributed to the study. The team has developed a zinc powder electrode using two polymers, a technology expected to help advance the practical use of aqueous zinc-ion batteries, the university said. These batteries use water-ba...",
+        "fullText": [
+          "A Kookmin University research team has developed a technology to improve the stability and lifespan of aqueous zinc-ion batteries, which are promising candidates for next-generation energy storage, the university said. The team, led by Hong Seung-hyun, a professor at the School of Advanced Materials Engineering, published its study online Oct.",
+          "30 in Advanced Functional Materials, an international journal specializing in materials science. The paper is titled “A Particle-Level Dual-Polymer Interphase for Coupled Interfacial and Contact Stabilization of Zinc Metal Powder Anodes in Aqueous Zinc-Ion Batteries.",
+          "” Koomin University researchers Ahn Yun-ah and Kim Ye-won contributed to the study. The team has developed a zinc powder electrode using two polymers, a technology expected to help advance the practical use of aqueous zinc-ion batteries, the university said.",
+          "These batteries use water-ba..."
+        ],
+        "words": [
+          "kookmin",
+          "university",
+          "researchers"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Chips, China, espionage: Nvidia boss to face scrutiny from US Congress",
+        "url": "https://www.koreatimes.co.kr/world/20261129/chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress?utm_source=rss",
+        "summary": "WASHINGTON — Nvidia boss Jensen Huang faces a grilling in Congress on Tuesday following his shock reinstatement as the U.S. chip giant's chief executive, despite an explosive sex-and-espionage scandal involving China that has raised national security concerns. The return of Huang, just 11 days after he resigned over multiple affairs — including one with a suspected Chinese spy — has intensified demands for answers and tougher export controls on powerful AI chips from both Republicans and Democrats. Huang is scheduled to face questioning behind closed doors on Tuesday by three Republican-led House committees — Foreign Affairs, Intelligence and the select committee on China. \"The Nvidia board's brief internal investigation and reinstatement of Jensen Huang do not erase the national security threats and questions that must be addressed,\" the committees' chairmen wrote in a joint statement....",
+        "fullText": [
+          "WASHINGTON — Nvidia boss Jensen Huang faces a grilling in Congress on Tuesday following his shock reinstatement as the U. S.",
+          "chip giant's chief executive, despite an explosive sex-and-espionage scandal involving China that has raised national security concerns. The return of Huang, just 11 days after he resigned over multiple affairs — including one with a suspected Chinese spy — has intensified demands for answers and tougher export controls on powerful AI chips from both Republicans and Democrats.",
+          "Huang is scheduled to face questioning behind closed doors on Tuesday by three Republican-led House committees — Foreign Affairs, Intelligence and the select committee on China. \"The Nvidia board's brief internal investigation and reinstatement of Jensen Huang do not erase the national security threats and questions that must be addressed,\" the committees' chairmen wrote in a joint statement...."
+        ],
+        "words": [
+          "espionage",
+          "nvidia",
+          "scrutiny"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "China says 'reunification' cannot be stopped, after Taiwan election",
+        "url": "https://www.koreatimes.co.kr/world/20261129/china-says-reunification-cannot-be-stopped-after-taiwan-election?utm_source=rss",
+        "summary": "TAIPEI — China's government said on Sunday that \"reunification\" cannot be stopped, responding to Taiwan's local elections where the ruling Democratic Progressive Party (DPP) doubled the number of cities and counties it controls, though it lost the Taipei mayoral vote. China views democratically governed Taiwan as its own territory and has never renounced the use of force to bring the island under its control. Taiwan's government rejects Beijing's territorial claims. China's Taiwan Affairs Office said in a statement that it \"noted\" the election result, adding that \"mainstream public opinion\" in Taiwan wanted peace, development, exchanges and cooperation. \"No matter how the internal political situation in the island changes, it cannot change the direction and trend of the forward development of exchanges across the Taiwan Strait,\" it said. \"Moreover, it cannot stop the historical trend tha...",
+        "fullText": [
+          "TAIPEI — China's government said on Sunday that \"reunification\" cannot be stopped, responding to Taiwan's local elections where the ruling Democratic Progressive Party (DPP) doubled the number of cities and counties it controls, though it lost the Taipei mayoral vote. China views democratically governed Taiwan as its own territory and has never renounced the use of force to bring the island under its control.",
+          "Taiwan's government rejects Beijing's territorial claims. China's Taiwan Affairs Office said in a statement that it \"noted\" the election result, adding that \"mainstream public opinion\" in Taiwan wanted peace, development, exchanges and cooperation.",
+          "\"No matter how the internal political situation in the island changes, it cannot change the direction and trend of the forward development of exchanges across the Taiwan Strait,\" it said. \"Moreover, it cannot stop the historical trend tha..."
+        ],
+        "words": [
+          "reunification",
+          "cannot",
+          "stopped"
+        ],
+        "question": "What is the main point of this story?"
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "label": "Saturday, November 28, 2026",
     "title": "Korea News Brief",
