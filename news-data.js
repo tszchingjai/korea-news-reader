@@ -1,5 +1,150 @@
 window.NEWS_ARCHIVE = [
   {
+    "date": "2026-11-30",
+    "label": "Monday, November 30, 2026",
+    "title": "Korea News Brief",
+    "primarySource": "https://world.kbs.co.kr/service/news_main.htm?lang=e",
+    "summary": "Today’s Korea news covers Korea, Economy, Politics. This free edition uses public news feeds, so it updates without paid API credits.",
+    "stories": [
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "North Jeolla governor vows to forge ahead with solo bid for 2036 Olympics",
+        "url": "https://www.koreatimes.co.kr/southkorea/20261130/north-jeolla-governor-vows-to-forge-ahead-with-solo-bid-for-2036-olympics?utm_source=rss",
+        "summary": "North Jeolla Province will continue to push forward with its bid for the 2036 Summer Olympics and will not let a recent breakdown in co-hosting talks with Seoul get in the way, the province's governor said Monday. In a social media post, North Jeolla Gov. Lee Won-taeg said his province's pursuit of the rights to host the 2036 Summer Games \"has never wavered an inch,\" even after North Jeolla and Seoul saw their co-hosting discussions fall through earlier this month. The province announced on Nov. 16 that Lee and Seoul Mayor Oh Se-hoon had decided against a joint bid \"out of respect for realistic conditions and positions for both sides,\" without elaborating further. The province said it would \"make a concerted push to host the Olympics alone.\" In February 2025, North Jeolla beat out Seoul to become Korea's sole candidate for the 2036 Olympics. The province later shifted toward co-hosting t...",
+        "fullText": [
+          "North Jeolla Province will continue to push forward with its bid for the 2036 Summer Olympics and will not let a recent breakdown in co-hosting talks with Seoul get in the way, the province's governor said Monday. In a social media post, North Jeolla Gov.",
+          "Lee Won-taeg said his province's pursuit of the rights to host the 2036 Summer Games \"has never wavered an inch,\" even after North Jeolla and Seoul saw their co-hosting discussions fall through earlier this month. The province announced on Nov.",
+          "16 that Lee and Seoul Mayor Oh Se-hoon had decided against a joint bid \"out of respect for realistic conditions and positions for both sides,\" without elaborating further. The province said it would \"make a concerted push to host the Olympics alone.",
+          "\" In February 2025, North Jeolla beat out Seoul to become Korea's sole candidate for the 2036 Olympics. The province later shifted toward co-hosting t..."
+        ],
+        "words": [
+          "jeolla",
+          "governor",
+          "olympics"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Economy",
+        "source": "The Korea Times",
+        "title": "Chips too big to fail",
+        "url": "https://www.koreatimes.co.kr/opinion/20261130/chips-too-big-to-fail?utm_source=rss",
+        "summary": "PRINCETON — Ten days after Jensen Huang resigned as CEO of Nvidia amid national security concerns stemming from his extramarital affair with a suspected Chinese spy, U.S. President Donald Trump posted that he hoped Huang would return. The next day, the company’s board, which had already emphasized that he would not return, reinstated him. Nvidia’s board explained its about-face with a statement that it had “received input from senior levels of the United States government.” The company’s stock soared. The redemption of Huang after such a precipitous fall was, apparently, the only way to stop the AI stock selloff and ensure America’s continued global tech dominance. Nvidia had become “too big to fail.” That phrase evokes painful memories from the 2008 financial crisis. At the time, governments on both sides of the Atlantic knew that they needed to rescue banks, even though doing so was po...",
+        "fullText": [
+          "PRINCETON — Ten days after Jensen Huang resigned as CEO of Nvidia amid national security concerns stemming from his extramarital affair with a suspected Chinese spy, U. S.",
+          "President Donald Trump posted that he hoped Huang would return. The next day, the company’s board, which had already emphasized that he would not return, reinstated him.",
+          "Nvidia’s board explained its about-face with a statement that it had “received input from senior levels of the United States government. ” The company’s stock soared.",
+          "The redemption of Huang after such a precipitous fall was, apparently, the only way to stop the AI stock selloff and ensure America’s continued global tech dominance. Nvidia had become “too big to fail.",
+          "” That phrase evokes painful memories from the 2008 financial crisis. At the time, governments on both sides of the Atlantic knew that they needed to rescue banks, even though doing so was po..."
+        ],
+        "words": [
+          "princeton",
+          "jensen",
+          "resigned"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "GOT7's Mark announces marriage, becoming 1st member to tie the knot",
+        "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261130/got7s-mark-announces-marriage-becoming-1st-member-to-tie-the-knot?utm_source=rss",
+        "summary": "Mark Tuan of K-pop boy group GOT7 has surprised fans with news of his upcoming marriage, becoming the first member of the group to announce plans to wed. On Monday, the singer personally shared the news in a long message on his social media account, accompanied by a handwritten letter in English. Mark began by expressing gratitude to fans for their unwavering love and support over the years, saying he wanted them to hear the news directly from him. \"There's someone very important to me in my life, and I've decided to take the next step and spend the rest of my life together with her,\" he wrote. Acknowledging that the unexpected announcement might come as a surprise, Mark said he had spent considerable time thinking about how to share such personal news. He expressed his desire to keep this part of his life private, while explaining that he felt it was important for his fans to hear the n...",
+        "fullText": [
+          "Mark Tuan of K-pop boy group GOT7 has surprised fans with news of his upcoming marriage, becoming the first member of the group to announce plans to wed. On Monday, the singer personally shared the news in a long message on his social media account, accompanied by a handwritten letter in English.",
+          "Mark began by expressing gratitude to fans for their unwavering love and support over the years, saying he wanted them to hear the news directly from him. \"There's someone very important to me in my life, and I've decided to take the next step and spend the rest of my life together with her,\" he wrote.",
+          "Acknowledging that the unexpected announcement might come as a surprise, Mark said he had spent considerable time thinking about how to share such personal news. He expressed his desire to keep this part of his life private, while explaining that he felt it was important for his fans to hear the n..."
+        ],
+        "words": [
+          "announces",
+          "marriage",
+          "becoming"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Kookmin university professor elected vice chair of IFIP technical committee",
+        "url": "https://www.koreatimes.co.kr/southkorea/education/20261130/kookmin-university-professor-elected-vice-chair-of-ifip-technical-committee?utm_source=rss",
+        "summary": "A Kookmin University professor was elected vice chair of a technical committee of the International Federation for Information Processing (IFIP) on Friday, the university said. You Il-sun, a professor in the university’s Department of Information Security, Cryptography and Mathematics, will serve as vice chair of IFIP Technical Committee 8 (TC8), which focuses on information systems. IFIP is an international federation of organizations representing researchers and professionals in information technology and computer science. Established under the auspices of UNESCO in 1960, the federation promotes research, international academic exchange and cooperation in these fields. You has represented Korea on IFIP TC8 since being nominated by the Korean Institute of Information Scientists and Engineers. He has also served as chair of IFIP Working Group 8.4 (E-Business Information Systems), which o...",
+        "fullText": [
+          "A Kookmin University professor was elected vice chair of a technical committee of the International Federation for Information Processing (IFIP) on Friday, the university said. You Il-sun, a professor in the university’s Department of Information Security, Cryptography and Mathematics, will serve as vice chair of IFIP Technical Committee 8 (TC8), which focuses on information systems.",
+          "IFIP is an international federation of organizations representing researchers and professionals in information technology and computer science. Established under the auspices of UNESCO in 1960, the federation promotes research, international academic exchange and cooperation in these fields.",
+          "You has represented Korea on IFIP TC8 since being nominated by the Korean Institute of Information Scientists and Engineers. He has also served as chair of IFIP Working Group 8.",
+          "4 (E-Business Information Systems), which o..."
+        ],
+        "words": [
+          "kookmin",
+          "university",
+          "professor"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "Sejong University holds joint education innovation forum with 3 other universities",
+        "url": "https://www.koreatimes.co.kr/southkorea/education/20261130/sejong-university-holds-joint-education-innovation-forum-with-3-other-universities?utm_source=rss",
+        "summary": "Sejong University said it held a joint education innovation forum with Soongsil University, Sogang University and Sookmyung Women’s University on Nov. 12. The forum, held at Soongsil University, brought together representatives from the four universities to share best practices and achievements from their university innovation support projects and explore ways to advance educational innovation through inter-university cooperation. First held in 2024, the forum is now in its third year. Previous editions focused on sharing experiences in introducing and operating a major-free admission system. This year, the forum broadened its focus to showcase successful initiatives under each university’s innovation support project and explore ways to share and further develop them. In his welcoming remarks, Soongsil University President Lee Yoon-jae said the forum was helping the universities move bey...",
+        "fullText": [
+          "Sejong University said it held a joint education innovation forum with Soongsil University, Sogang University and Sookmyung Women’s University on Nov. 12.",
+          "The forum, held at Soongsil University, brought together representatives from the four universities to share best practices and achievements from their university innovation support projects and explore ways to advance educational innovation through inter-university cooperation. First held in 2024, the forum is now in its third year.",
+          "Previous editions focused on sharing experiences in introducing and operating a major-free admission system. This year, the forum broadened its focus to showcase successful initiatives under each university’s innovation support project and explore ways to share and further develop them.",
+          "In his welcoming remarks, Soongsil University President Lee Yoon-jae said the forum was helping the universities move bey..."
+        ],
+        "words": [
+          "sejong",
+          "university",
+          "education"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "New justice minister says prosecutors will decide whether to drop indictments against president",
+        "url": "https://www.koreatimes.co.kr/southkorea/20261130/new-justice-minister-says-prosecutors-will-decide-whether-to-drop-indictments-against-president?utm_source=rss",
+        "summary": "Newly appointed Justice Minister Lee Yong-cheol reaffirmed Monday that a decision to drop indictments against President Lee Jae Myung will ultimately be up to prosecutors, apparently deflecting questions about his stance on the issue. The minister made the remarks on his first day in office amid suspicions from the main opposition People Power Party (PPP) that he could instruct prosecutors to drop indictments in criminal trials involving the president. \"As I said in the confirmation hearing, I believe canceling indictments will be handled by prosecutors in accordance with the law and principles,\" he told reporters. \"As justice minister, I will not rashly exercise my authority to issue orders that the public would find difficult to accept.\" The president's criminal trials have received renewed attention after the ruling Democratic Party of Korea-dominated National Assembly earlier passed...",
+        "fullText": [
+          "Newly appointed Justice Minister Lee Yong-cheol reaffirmed Monday that a decision to drop indictments against President Lee Jae Myung will ultimately be up to prosecutors, apparently deflecting questions about his stance on the issue. The minister made the remarks on his first day in office amid suspicions from the main opposition People Power Party (PPP) that he could instruct prosecutors to drop indictments in criminal trials involving the president.",
+          "\"As I said in the confirmation hearing, I believe canceling indictments will be handled by prosecutors in accordance with the law and principles,\" he told reporters. \"As justice minister, I will not rashly exercise my authority to issue orders that the public would find difficult to accept.",
+          "\" The president's criminal trials have received renewed attention after the ruling Democratic Party of Korea-dominated National Assembly earlier passed..."
+        ],
+        "words": [
+          "justice",
+          "minister",
+          "prosecutors"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Foreigners own over 110,000 homes in Korea, mostly in greater Seoul area",
+        "url": "https://www.koreatimes.co.kr/southkorea/20261130/foreigners-own-over-110000-homes-in-korea-mostly-in-greater-seoul-area?utm_source=rss",
+        "summary": "Foreigners owned more than 110,000 homes in Korea, with over 70 percent concentrated in the greater Seoul area, government data showed Monday. Foreign nationals owned 111,558 homes as of end-June, up 3.1 percent from the end of 2025, according to the Ministry of Land, Infrastructure and Transport. The figure accounted for 0.56 percent of the country's 19.91 million homes, based on official housing price assessments for 2026. The number of foreign homeowners stood at 110,270. Of the foreign-owned homes, 71.9 percent, or 80,161 units, were located in the greater Seoul area. Gyeonggi Province accounted for the largest share at 39.1 percent, followed by Seoul at 22.3 percent and Incheon at 10.4 percent. By nationality, Chinese nationals held the largest share at 57 percent, followed by Americans at 21.1 percent and Canadians at 5.9 percent.",
+        "fullText": [
+          "Foreigners owned more than 110,000 homes in Korea, with over 70 percent concentrated in the greater Seoul area, government data showed Monday. Foreign nationals owned 111,558 homes as of end-June, up 3.",
+          "1 percent from the end of 2025, according to the Ministry of Land, Infrastructure and Transport. The figure accounted for 0.",
+          "56 percent of the country's 19. 91 million homes, based on official housing price assessments for 2026.",
+          "The number of foreign homeowners stood at 110,270. Of the foreign-owned homes, 71.",
+          "9 percent, or 80,161 units, were located in the greater Seoul area. Gyeonggi Province accounted for the largest share at 39.",
+          "1 percent, followed by Seoul at 22. 3 percent and Incheon at 10.",
+          "4 percent. By nationality, Chinese nationals held the largest share at 57 percent, followed by Americans at 21.",
+          "1 percent and Canadians at 5. 9 percent."
+        ],
+        "words": [
+          "foreigners",
+          "mostly",
+          "greater"
+        ],
+        "question": "What is the main point of this story?"
+      }
+    ]
+  },
+  {
     "date": "2026-11-29",
     "label": "Sunday, November 29, 2026",
     "title": "Korea News Brief",
