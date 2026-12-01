@@ -1,5 +1,148 @@
 window.NEWS_ARCHIVE = [
   {
+    "date": "2026-12-01",
+    "label": "Tuesday, December 1, 2026",
+    "title": "Korea News Brief",
+    "primarySource": "https://world.kbs.co.kr/service/news_main.htm?lang=e",
+    "summary": "Today’s Korea news covers Economy, Korea, Politics. This free edition uses public news feeds, so it updates without paid API credits.",
+    "stories": [
+      {
+        "category": "Economy",
+        "source": "The Korea Times",
+        "title": "Gov't sets $805 mil. in compensation for refiners under fuel price cap",
+        "url": "https://www.koreatimes.co.kr/economy/policy/20261201/govt-sets-805-mil-in-compensation-for-refiners-under-fuel-price-cap?utm_source=rss",
+        "summary": "The government has set compensation for five oil refiners at 1.0674 trillion won ($805.2 million) for losses incurred under its fuel price cap in the second quarter, rejecting the industry's demand to calculate compensation based on international market prices. The Ministry of Trade, Industry and Resources announced Tuesday that it finalized the compensation following a five-month review by a committee comprising experts in the oil market, law, accounting and consumer groups, as well as government officials. The payment covers domestic sales of gasoline, diesel and kerosene from March 13 to June 30 by SK Energy, GS Caltex, S-Oil, HD Hyundai Oilbank and Hanwha TotalEnergies. The government said the five refiners' combined production and sales costs totaled 13.18 trillion won, compared with sales revenue of 12.49 trillion won, leaving a shortfall of 687.7 billion won. It then added 379.7 b...",
+        "fullText": [
+          "The government has set compensation for five oil refiners at 1. 0674 trillion won ($805.",
+          "2 million) for losses incurred under its fuel price cap in the second quarter, rejecting the industry's demand to calculate compensation based on international market prices. The Ministry of Trade, Industry and Resources announced Tuesday that it finalized the compensation following a five-month review by a committee comprising experts in the oil market, law, accounting and consumer groups, as well as government officials.",
+          "The payment covers domestic sales of gasoline, diesel and kerosene from March 13 to June 30 by SK Energy, GS Caltex, S-Oil, HD Hyundai Oilbank and Hanwha TotalEnergies. The government said the five refiners' combined production and sales costs totaled 13.",
+          "18 trillion won, compared with sales revenue of 12. 49 trillion won, leaving a shortfall of 687.",
+          "7 billion won. It then added 379.",
+          "7 b..."
+        ],
+        "words": [
+          "compensation",
+          "refiners",
+          "government"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Kim Nam-gil apologizes after 8-hour charity show leaves fans exhausted, hungry",
+        "url": "https://www.koreatimes.co.kr/entertainment/20261201/kim-nam-gil-apologizes-after-8-hour-charity-show-leaves-fans-exhausted-hungry?utm_source=rss",
+        "summary": "Actor Kim Nam-gil, known for holding marathon fan meetings, has apologized after his latest charity show stretched to eight hours, leaving audience members hungry, exhausted and struggling to get home. The charity concert took place at Kyung Hee University's Grand Peace Palace in Seoul on Saturday. Now in its sixth edition, the annual event brings together Kim and fellow entertainers with the aim of turning the enjoyment of a live performance into charitable giving. This year's lineup featured a host of celebrities, including actors Ha Jung-woo, Park Sung-woong, Kim Sung-kyun, Yoon Kyung-ho and Nam Da-reum, as well as singers and performers Jo Jazz, Cha Ji-yeon, Shin Sung-rok and Urban Zakapa, who volunteered their talents for the cause. However, the show, which began at 4 p.m., did not end until around midnight. Kim has long been known for his unusually lengthy fan events. In April, his...",
+        "fullText": [
+          "Actor Kim Nam-gil, known for holding marathon fan meetings, has apologized after his latest charity show stretched to eight hours, leaving audience members hungry, exhausted and struggling to get home. The charity concert took place at Kyung Hee University's Grand Peace Palace in Seoul on Saturday.",
+          "Now in its sixth edition, the annual event brings together Kim and fellow entertainers with the aim of turning the enjoyment of a live performance into charitable giving. This year's lineup featured a host of celebrities, including actors Ha Jung-woo, Park Sung-woong, Kim Sung-kyun, Yoon Kyung-ho and Nam Da-reum, as well as singers and performers Jo Jazz, Cha Ji-yeon, Shin Sung-rok and Urban Zakapa, who volunteered their talents for the cause.",
+          "However, the show, which began at 4 p. m.",
+          ", did not end until around midnight. Kim has long been known for his unusually lengthy fan events.",
+          "In April, his..."
+        ],
+        "words": [
+          "nam-gil",
+          "apologizes",
+          "charity"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "Lee calls for improved transportation infrastructure in Daegu, N. Gyeongsang",
+        "url": "https://www.koreatimes.co.kr/southkorea/20261201/lee-calls-for-improved-transportation-infrastructure-in-daegu-n-gyeongsang?utm_source=rss",
+        "summary": "President Lee Jae Myung on Tuesday called for strengthening transportation infrastructure in the southeastern city of Daegu and the surrounding North Gyeongsang Province, stressing the need for balanced national development. Lee made the remarks during a meeting with local residents, noting the area has played a central role in Korea's economic development. The president said that transportation infrastructure serves as a key driver of regional development and pledged to expand the region's transportation networks. \"As regional growth determines national competitiveness, it is important to strengthen connections between industrial hubs and major economic centers,\" he said, adding that doing so could further promote balanced development. The Lee administration has been stepping up efforts to promote regional development and decentralize the country, whose economic activity and population...",
+        "fullText": [
+          "President Lee Jae Myung on Tuesday called for strengthening transportation infrastructure in the southeastern city of Daegu and the surrounding North Gyeongsang Province, stressing the need for balanced national development. Lee made the remarks during a meeting with local residents, noting the area has played a central role in Korea's economic development.",
+          "The president said that transportation infrastructure serves as a key driver of regional development and pledged to expand the region's transportation networks. \"As regional growth determines national competitiveness, it is important to strengthen connections between industrial hubs and major economic centers,\" he said, adding that doing so could further promote balanced development.",
+          "The Lee administration has been stepping up efforts to promote regional development and decentralize the country, whose economic activity and population..."
+        ],
+        "words": [
+          "improved",
+          "transportation",
+          "infrastructure"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "PUBG developer Krafton bets $397.6 mil. to build own AI data center",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261201/pubg-developer-krafton-bets-3976-mil-to-build-own-ai-data-center?utm_source=rss",
+        "summary": "Game developer Krafton will invest 527 billion won ($397.6 million) to establish a subsidiary specializing in artificial intelligence (AI) data center operations and to secure graphics processing units (GPUs), the developer of PUBG: Battlegrounds said Tuesday. During its board meeting, Krafton decided to invest 250 billion won to establish the subsidiary, named Krafton Grid, and another 277 billion won to secure GPUs. Krafton Grid will operate as a wholly owned subsidiary of Krafton and will be responsible for building and operating AI data centers. Krafton will acquire all shares to be issued by the new entity through a cash investment. The company said it decided to set up the new company in order to consolidate authority and responsibility required for facility management, operations and safety. According to the regulatory filing, Krafton will procure GPU servers, networking equipment...",
+        "fullText": [
+          "Game developer Krafton will invest 527 billion won ($397. 6 million) to establish a subsidiary specializing in artificial intelligence (AI) data center operations and to secure graphics processing units (GPUs), the developer of PUBG: Battlegrounds said Tuesday.",
+          "During its board meeting, Krafton decided to invest 250 billion won to establish the subsidiary, named Krafton Grid, and another 277 billion won to secure GPUs. Krafton Grid will operate as a wholly owned subsidiary of Krafton and will be responsible for building and operating AI data centers.",
+          "Krafton will acquire all shares to be issued by the new entity through a cash investment. The company said it decided to set up the new company in order to consolidate authority and responsibility required for facility management, operations and safety.",
+          "According to the regulatory filing, Krafton will procure GPU servers, networking equipment..."
+        ],
+        "words": [
+          "developer",
+          "krafton",
+          "center"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Defense ministry to limit entry of connected cars into military facilities over security concerns",
+        "url": "https://www.koreatimes.co.kr/southkorea/defense/20261201/defense-ministry-to-limit-entry-of-connected-cars-into-military-facilities-over-security-concerns?utm_source=rss",
+        "summary": "The defense ministry has drawn up measures to limit the entry of some connected cars fitted with internet access to military compounds over security concerns, officials said Tuesday. Under the measures, set to take effect next year, the ministry will assess the specifications of a vehicle to determine whether it will be allowed to enter military facilities, according to the ministry. Connected cars refer to vehicles equipped with mobile technology capable of communicating with other systems or services via the network. \"The defense ministry plans to limit the entry of vehicles equipped with connection functions and take into account the possibility of external data leaks,\" the ministry said in a statement. Entries, however, will not be determined by the manufacturers or the brand, it added. The move comes amid concerns that connected cars could transmit sensitive military intelligence to...",
+        "fullText": [
+          "The defense ministry has drawn up measures to limit the entry of some connected cars fitted with internet access to military compounds over security concerns, officials said Tuesday. Under the measures, set to take effect next year, the ministry will assess the specifications of a vehicle to determine whether it will be allowed to enter military facilities, according to the ministry.",
+          "Connected cars refer to vehicles equipped with mobile technology capable of communicating with other systems or services via the network. \"The defense ministry plans to limit the entry of vehicles equipped with connection functions and take into account the possibility of external data leaks,\" the ministry said in a statement.",
+          "Entries, however, will not be determined by the manufacturers or the brand, it added. The move comes amid concerns that connected cars could transmit sensitive military intelligence to..."
+        ],
+        "words": [
+          "defense",
+          "ministry",
+          "connected"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "Lee orders establishment of presidential committee to combat polarization, inequality",
+        "url": "https://www.koreatimes.co.kr/southkorea/politics/20261201/lee-orders-establishment-of-presidential-committee-to-combat-polarization-inequality?utm_source=rss",
+        "summary": "President Lee Jae Myung has ordered the establishment of a presidential committee tasked with tackling polarization and inequality to improve people's livelihoods, his chief of staff said Tuesday. Along with his instructions to form the committee, the president tapped former National Assembly Speaker Woo Won-shik as its inaugural chief, according to presidential chief of staff Lim Kwang-hyun. The presidential committee will be responsible for proposing various policies that would help ensure the administration's efforts to improve people's livelihoods are more tangibly felt by the public, Lim said in a press release. The committee is expected to be launched within the year, following the completion of necessary legal procedures and the appointment of its members. \"Enhancing people's livelihoods is a (key) purpose and goal of the Lee administration,\" Lim said, pledging continued efforts t...",
+        "fullText": [
+          "President Lee Jae Myung has ordered the establishment of a presidential committee tasked with tackling polarization and inequality to improve people's livelihoods, his chief of staff said Tuesday. Along with his instructions to form the committee, the president tapped former National Assembly Speaker Woo Won-shik as its inaugural chief, according to presidential chief of staff Lim Kwang-hyun.",
+          "The presidential committee will be responsible for proposing various policies that would help ensure the administration's efforts to improve people's livelihoods are more tangibly felt by the public, Lim said in a press release. The committee is expected to be launched within the year, following the completion of necessary legal procedures and the appointment of its members.",
+          "\"Enhancing people's livelihoods is a (key) purpose and goal of the Lee administration,\" Lim said, pledging continued efforts t..."
+        ],
+        "words": [
+          "orders",
+          "establishment",
+          "presidential"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Seoul Philharmonic to perform carol created with Google's Gemini AI",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261201/seoul-philharmonic-to-perform-carol-created-with-googles-gemini-ai?utm_source=rss",
+        "summary": "The Seoul Philharmonic Orchestra will unveil a carol written with the help of Google LLC's artificial intelligence (AI) Gemini for the first time next week, the U.S. tech giant said Tuesday. The orchestra will perform \"Silent Night in Seoul,\" a carol written by assistant conductor Song Min-kyu, with the assistance of Gemini AI and Google Flow Music, a music creating AI platform, in southern Seoul on Dec. 12. An earlier version and work logs of the song will be released via the official channels of the Seoul Philharmonic Orchestra and Google Korea, the tech giant said. Google said the carol shows that AI is not a replacement for human creativity but rather a tool to expand the creativity capabilities and expression of humans. The upcoming performance is part of a partnership with Google and the orchestra on utilizing Gemini AI for music creation purposes. The two sides agreed to work toge...",
+        "fullText": [
+          "The Seoul Philharmonic Orchestra will unveil a carol written with the help of Google LLC's artificial intelligence (AI) Gemini for the first time next week, the U. S.",
+          "tech giant said Tuesday. The orchestra will perform \"Silent Night in Seoul,\" a carol written by assistant conductor Song Min-kyu, with the assistance of Gemini AI and Google Flow Music, a music creating AI platform, in southern Seoul on Dec.",
+          "12. An earlier version and work logs of the song will be released via the official channels of the Seoul Philharmonic Orchestra and Google Korea, the tech giant said.",
+          "Google said the carol shows that AI is not a replacement for human creativity but rather a tool to expand the creativity capabilities and expression of humans. The upcoming performance is part of a partnership with Google and the orchestra on utilizing Gemini AI for music creation purposes.",
+          "The two sides agreed to work toge..."
+        ],
+        "words": [
+          "philharmonic",
+          "perform",
+          "created"
+        ],
+        "question": "What is the main point of this story?"
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "label": "Monday, November 30, 2026",
     "title": "Korea News Brief",
