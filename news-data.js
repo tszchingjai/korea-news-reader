@@ -1,5 +1,146 @@
 window.NEWS_ARCHIVE = [
   {
+    "date": "2026-12-03",
+    "label": "Thursday, December 3, 2026",
+    "title": "Korea News Brief",
+    "primarySource": "https://world.kbs.co.kr/service/news_main.htm?lang=e",
+    "summary": "Today’s Korea news covers Inter-Korea, Weather, Politics, Korea. This free edition uses public news feeds, so it updates without paid API credits.",
+    "stories": [
+      {
+        "category": "Inter-Korea",
+        "source": "The Korea Times",
+        "title": "N. Korea's Kim apparently heads home via train after 1st state visit to China",
+        "url": "https://www.koreatimes.co.kr/world/20261203/n-koreas-kim-apparently-heads-home-via-train-after-1st-state-visit-to-china?utm_source=rss",
+        "summary": "SEOUL/BEIJING — North Korean leader Kim Jong-un appears to have headed home on a special train after wrapping up his first state visit to China, according to informed sources Thursday. According to the multiple sources, Kim was believed to have boarded his train headed to North Korea late Wednesday at a station in Tianjin, a major port and industrial city some 120 kilometers southeast of Beijing. \"Traffic restriction in parts of Tianjin has been lifted allowing traffic to return to normal,\" a local source said. A major hotel in the city where security had been tightened amid speculation about a possible visit by Kim also said it was now accepting guests as usual. Neither Pyongyang nor Beijing has disclosed Kim's return route, but he is widely expected to pass through the Chinese border city of Dandong and cross into North Korea's Sinuiju on Thursday morning. Kim began his first state vis...",
+        "fullText": [
+          "SEOUL/BEIJING — North Korean leader Kim Jong-un appears to have headed home on a special train after wrapping up his first state visit to China, according to informed sources Thursday. According to the multiple sources, Kim was believed to have boarded his train headed to North Korea late Wednesday at a station in Tianjin, a major port and industrial city some 120 kilometers southeast of Beijing.",
+          "\"Traffic restriction in parts of Tianjin has been lifted allowing traffic to return to normal,\" a local source said. A major hotel in the city where security had been tightened amid speculation about a possible visit by Kim also said it was now accepting guests as usual.",
+          "Neither Pyongyang nor Beijing has disclosed Kim's return route, but he is widely expected to pass through the Chinese border city of Dandong and cross into North Korea's Sinuiju on Thursday morning. Kim began his first state vis..."
+        ],
+        "words": [
+          "apparently",
+          "beijing",
+          "leader"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Weather",
+        "source": "The Korea Times",
+        "title": "Jensen Huang has argued chip sales to China will help the US. Not everyone agrees",
+        "url": "https://www.koreatimes.co.kr/world/20261203/jensen-huang-has-argued-chip-sales-to-china-will-help-the-us-not-everyone-agrees?utm_source=rss",
+        "summary": "Even from the hot seat on Capitol Hill, Nvidia CEO Jensen Huang is doubling down on his position that Nvidia should be able to sell its chips to China. Ahead of questioning by Congress this week, the newly reinstated leader of the chipmaker wrote in his remarks that while the company is determined to help keep America in the lead on AI, he believes banning all chip sales to China would push the country to ramp up its own domestic industry. The U.S., he said, cannot “cede AI infrastructure leadership to China.” It's an argument backed by members of the Trump administration but debated in both Congress and the AI industry. To keep China from gaining ground on the U.S., some American tech titans say it would be better to block sales of the technology altogether. Huang’s own lobbying for fewer restrictions on chip sales has come under scrutiny following his admission to an affair. In his rem...",
+        "fullText": [
+          "Even from the hot seat on Capitol Hill, Nvidia CEO Jensen Huang is doubling down on his position that Nvidia should be able to sell its chips to China. Ahead of questioning by Congress this week, the newly reinstated leader of the chipmaker wrote in his remarks that while the company is determined to help keep America in the lead on AI, he believes banning all chip sales to China would push the country to ramp up its own domestic industry.",
+          "The U. S.",
+          ", he said, cannot “cede AI infrastructure leadership to China. ” It's an argument backed by members of the Trump administration but debated in both Congress and the AI industry.",
+          "To keep China from gaining ground on the U. S.",
+          ", some American tech titans say it would be better to block sales of the technology altogether. Huang’s own lobbying for fewer restrictions on chip sales has come under scrutiny following his admission to an affair.",
+          "In his rem..."
+        ],
+        "words": [
+          "jensen",
+          "argued",
+          "everyone"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Inter-Korea",
+        "source": "The Korea Times",
+        "title": "Rubio says Trump 'not desperate' to meet N. Korea's Kim, no meeting scheduled",
+        "url": "https://www.koreatimes.co.kr/world/20261203/rubio-says-trump-not-desperate-to-meet-n-koreas-kim-no-meeting-scheduled?utm_source=rss",
+        "summary": "WASHINGTON — U.S. Secretary of State Marco Rubio said Wednesday that President Donald Trump is \"not desperate\" to meet North Korean leader Kim Jong-un but remains willing to do so if an opportunity arises. \"The president has made clear that if there's an opportunity to meet with Kim Jong-un, I mean he's not desperate to have a meeting, but if there's an opportunity to meet with him, he's willing to do it as he was in his first term,\" Rubio told reporters in Brussels while visiting the headquarters of the North Atlantic Treaty Organization. The remarks were made in response to a question on whether Kim's recent summit with Chinese President Xi Jinping could be seen as a sign of a future meeting between Trump and Kim. \"But I don't have any announcements. There's nothing been scheduled,\" Rubio added. Kim and Xi held talks in Beijing on Tuesday in the North Korean leader's first state visit...",
+        "fullText": [
+          "WASHINGTON — U. S.",
+          "Secretary of State Marco Rubio said Wednesday that President Donald Trump is \"not desperate\" to meet North Korean leader Kim Jong-un but remains willing to do so if an opportunity arises. \"The president has made clear that if there's an opportunity to meet with Kim Jong-un, I mean he's not desperate to have a meeting, but if there's an opportunity to meet with him, he's willing to do it as he was in his first term,\" Rubio told reporters in Brussels while visiting the headquarters of the North Atlantic Treaty Organization.",
+          "The remarks were made in response to a question on whether Kim's recent summit with Chinese President Xi Jinping could be seen as a sign of a future meeting between Trump and Kim. \"But I don't have any announcements.",
+          "There's nothing been scheduled,\" Rubio added. Kim and Xi held talks in Beijing on Tuesday in the North Korean leader's first state visit..."
+        ],
+        "words": [
+          "desperate",
+          "meeting",
+          "scheduled"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "National Assembly passes record 825 trillion won budget for 2027",
+        "url": "https://www.koreatimes.co.kr/southkorea/20261203/national-assembly-passes-record-825-trillion-won-budget-for-2027?utm_source=rss",
+        "summary": "The National Assembly on Wednesday passed next year's national budget of 825 trillion won ($621.4 billion) after reaching bipartisan agreement on newly creating funds to redirect excess tax revenue from the booming semiconductor industry. The budget bill was passed by the National Assembly late Wednesday, after rival parties reached a last-minute deal on next year's national budget and agreed to pass it through the parliament earlier in the day. After several rounds of negotiations, the floor leaders of the ruling Democratic Party (DP) and the main opposition People Power Party (PPP) agreed to expand spending by 4.1 trillion won from the government's proposed budget of 821 trillion won. The government's budget plan had been pending in parliament, with the two sides seeking to narrow their differences on key sticking points, including a proposal to channel excess tax revenue from the boom...",
+        "fullText": [
+          "The National Assembly on Wednesday passed next year's national budget of 825 trillion won ($621. 4 billion) after reaching bipartisan agreement on newly creating funds to redirect excess tax revenue from the booming semiconductor industry.",
+          "The budget bill was passed by the National Assembly late Wednesday, after rival parties reached a last-minute deal on next year's national budget and agreed to pass it through the parliament earlier in the day. After several rounds of negotiations, the floor leaders of the ruling Democratic Party (DP) and the main opposition People Power Party (PPP) agreed to expand spending by 4.",
+          "1 trillion won from the government's proposed budget of 821 trillion won. The government's budget plan had been pending in parliament, with the two sides seeking to narrow their differences on key sticking points, including a proposal to channel excess tax revenue from the boom..."
+        ],
+        "words": [
+          "national",
+          "assembly",
+          "passes"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Getting ready for 'kimjang'? 5 ways to protect your back and knees",
+        "url": "https://www.koreatimes.co.kr/lifestyle/20261203/getting-ready-for-kimjang-5-ways-to-protect-your-back-and-knees?utm_source=rss",
+        "summary": "Click here for more articles by Kormedi.com. The 'kimjang' (kimchi-making) season is in full swing. As people rush to prepare enough kimchi to last through the winter, it is easy to put their own health on the back burner. This is why many complain of back stiffness that makes it difficult to straighten up, or swollen, aching knees after finishing their annual kimchi-making. Kimjang is a physically demanding household chore that involves repeatedly bending over or squatting while salting cabbage and mixing it with seasoning. Middle-aged and older adults, people who already suffer from back or knee pain, and those with degenerative arthritis need to take extra precautions. Here are some tips on protecting your back and knees during kimjang, with advice from Kim Dong-hwan, a professor of rehabilitation medicine at Kyung Hee University Hospital at Gangdong. The most important thing to watch...",
+        "fullText": [
+          "Click here for more articles by Kormedi. com.",
+          "The 'kimjang' (kimchi-making) season is in full swing. As people rush to prepare enough kimchi to last through the winter, it is easy to put their own health on the back burner.",
+          "This is why many complain of back stiffness that makes it difficult to straighten up, or swollen, aching knees after finishing their annual kimchi-making. Kimjang is a physically demanding household chore that involves repeatedly bending over or squatting while salting cabbage and mixing it with seasoning.",
+          "Middle-aged and older adults, people who already suffer from back or knee pain, and those with degenerative arthritis need to take extra precautions. Here are some tips on protecting your back and knees during kimjang, with advice from Kim Dong-hwan, a professor of rehabilitation medicine at Kyung Hee University Hospital at Gangdong.",
+          "The most important thing to watch..."
+        ],
+        "words": [
+          "getting",
+          "kimjang",
+          "protect"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Weather",
+        "source": "The Korea Times",
+        "title": "Korea's housing crisis emerge as subject of latest horror films",
+        "url": "https://www.koreatimes.co.kr/entertainment/20261203/koreas-housing-crisis-emerge-as-subject-of-latest-horror-films?utm_source=rss",
+        "summary": "A young couple, one a customer service representative and the other a logistics center worker, finally save enough money to rent a home together. But after falling victim to a rental deposit fraud scheme, they find themselves with nowhere to go except apartments where a toilet sits right inside the entrance or next to the kitchen sink. The bizarre living conditions threaten the couple's love, which had once made even simply breathing beside each other feel like happiness. This is the premise of the romance film “While You Are Here,” which opened in theaters on Nov. 18. Another film, mystery thriller “My Home,” follows the story of a college student, who finds herself without a place to stay after failing to secure a university dorm room and applies for a housing project that connects young people with elderly people living alone. By chance, she moves into the home of a kind elderly perso...",
+        "fullText": [
+          "A young couple, one a customer service representative and the other a logistics center worker, finally save enough money to rent a home together. But after falling victim to a rental deposit fraud scheme, they find themselves with nowhere to go except apartments where a toilet sits right inside the entrance or next to the kitchen sink.",
+          "The bizarre living conditions threaten the couple's love, which had once made even simply breathing beside each other feel like happiness. This is the premise of the romance film “While You Are Here,” which opened in theaters on Nov.",
+          "18. Another film, mystery thriller “My Home,” follows the story of a college student, who finds herself without a place to stay after failing to secure a university dorm room and applies for a housing project that connects young people with elderly people living alone.",
+          "By chance, she moves into the home of a kind elderly perso..."
+        ],
+        "words": [
+          "housing",
+          "crisis",
+          "emerge"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Inter-Korea",
+        "source": "KBS World",
+        "title": "N. Korea’s Kim Jong-un Visits China’s Central Party School",
+        "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=205986",
+        "summary": "[Inter-Korea] : North Korean leader Kim Jong-un visited the Party School of the Central Committee of the Communist Party of China, commonly referred to as the Central Party School, Wednesday. According to China’s state-run Xinhua News Agency, Kim visited the school in Beijing and was guided by its principal, Cai Qi, ... [more...]",
+        "fullText": [
+          "[Inter-Korea] : North Korean leader Kim Jong-un visited the Party School of the Central Committee of the Communist Party of China, commonly referred to as the Central Party School, Wednesday. According to China’s state-run Xinhua News Agency, Kim visited the school in Beijing and was guided by its principal, Cai Qi, ...",
+          "[more... ]"
+        ],
+        "words": [
+          "jong-un",
+          "visits",
+          "central"
+        ],
+        "question": "What is the main point of this story?"
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "label": "Tuesday, December 1, 2026",
     "title": "Korea News Brief",
