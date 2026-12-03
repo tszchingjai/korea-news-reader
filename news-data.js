@@ -1,5 +1,134 @@
 window.NEWS_ARCHIVE = [
   {
+    "date": "2026-12-04",
+    "label": "Friday, December 4, 2026",
+    "title": "Korea News Brief",
+    "primarySource": "https://world.kbs.co.kr/service/news_main.htm?lang=e",
+    "summary": "Today’s Korea news covers Science, Politics, Economy. This free edition uses public news feeds, so it updates without paid API credits.",
+    "stories": [
+      {
+        "category": "Science",
+        "source": "KBS World",
+        "title": "WMO: El Niño to Persist through Next Spring",
+        "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206013",
+        "summary": "[Science] : The World Meteorological Organization predicts that the 2026-2027 El Niño, which it describes as the strongest since the start of modern datasets in 1950, will last through next spring. According to the organization’s latest forecasts, released Thursday, there is near 100 percent certainty that El Niño ... [more...]",
+        "fullText": [
+          "[Science] : The World Meteorological Organization predicts that the 2026-2027 El Niño, which it describes as the strongest since the start of modern datasets in 1950, will last through next spring. According to the organization’s latest forecasts, released Thursday, there is near 100 percent certainty that El Niño ...",
+          "[more... ]"
+        ],
+        "words": [
+          "persist",
+          "through",
+          "spring"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Science",
+        "source": "KBS World",
+        "title": "Friday to See Colder Morning",
+        "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206012",
+        "summary": "[Science] : Friday is set to see morning temperatures dip as much as ten degrees compared to Thursday’s. According to the Korea Meteorological Administration on Thursday, light rain is forecast for the east coast through the early hours on Friday morning, while thick fog is expected for the Chungcheong provinces and ... [more...]",
+        "fullText": [
+          "[Science] : Friday is set to see morning temperatures dip as much as ten degrees compared to Thursday’s. According to the Korea Meteorological Administration on Thursday, light rain is forecast for the east coast through the early hours on Friday morning, while thick fog is expected for the Chungcheong provinces and ...",
+          "[more... ]"
+        ],
+        "words": [
+          "friday",
+          "colder",
+          "morning"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "KBS World",
+        "title": "First Vice Foreign Minister: China Doesn’t Seem to Be Condoning N. Korea’s Nukes",
+        "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206011",
+        "summary": "[Politics] : First Vice Foreign Minister Park Yoon-joo says he doesn’t believe China condones North Korea’s nuclear weapons. Park voiced the opinion Thursday during a full session of the National Assembly’s Foreign Affairs and Unification Committee, when lawmakers asked why he thinks the denuclearization issue ... [more...]",
+        "fullText": [
+          "[Politics] : First Vice Foreign Minister Park Yoon-joo says he doesn’t believe China condones North Korea’s nuclear weapons. Park voiced the opinion Thursday during a full session of the National Assembly’s Foreign Affairs and Unification Committee, when lawmakers asked why he thinks the denuclearization issue ...",
+          "[more... ]"
+        ],
+        "words": [
+          "foreign",
+          "minister",
+          "condoning"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "KBS World",
+        "title": "N. Korea’s Kim Wraps up 3-Day State Visit to China",
+        "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206010",
+        "summary": "[Politics] : North Korean leader Kim Jong-un has wrapped up his state visit to China. China’s foreign ministry spokesperson Mao Ning said in a briefing Thursday that she understood Kim’s trip had concluded when asked whether Kim had departed Tianjin. Her remarks come after China’s state-run Xinhua News ... [more...]",
+        "fullText": [
+          "[Politics] : North Korean leader Kim Jong-un has wrapped up his state visit to China. China’s foreign ministry spokesperson Mao Ning said in a briefing Thursday that she understood Kim’s trip had concluded when asked whether Kim had departed Tianjin.",
+          "Her remarks come after China’s state-run Xinhua News ... [more...",
+          "]"
+        ],
+        "words": [
+          "politics",
+          "leader",
+          "jong-un"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Economy",
+        "source": "KBS World",
+        "title": "KOSPI Closes above 5,500 Mark Thursday, Up for Sixth Consecutive Trading Session",
+        "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206009",
+        "summary": "[Economy] : The benchmark Korea Composite Stock Price Index(KOSPI) climbed for the sixth straight trading session Thursday, closing above the five-thousand-500 mark after roughly a month below it. The KOSPI gained 169-point-41 points, or three-point-17 percent, to close at five-thousand-518-point-27 on ... [more...]",
+        "fullText": [
+          "[Economy] : The benchmark Korea Composite Stock Price Index(KOSPI) climbed for the sixth straight trading session Thursday, closing above the five-thousand-500 mark after roughly a month below it. The KOSPI gained 169-point-41 points, or three-point-17 percent, to close at five-thousand-518-point-27 on ...",
+          "[more... ]"
+        ],
+        "words": [
+          "closes",
+          "thursday",
+          "consecutive"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "KBS World",
+        "title": "DP Chief Denounces Judiciary’s Response to Martial Law Incident on Second Anniversary",
+        "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206008",
+        "summary": "[Politics] : Ruling Democratic Party Chair Kim Min-seok marked the second anniversary of the martial law incident by doubling down on his party’s push to impeach Supreme Court Chief Justice Jo Hee-de, criticizing what he sees as the judiciary’s passive response two years ago. Appearing on the party’s YouTube ... [more...]",
+        "fullText": [
+          "[Politics] : Ruling Democratic Party Chair Kim Min-seok marked the second anniversary of the martial law incident by doubling down on his party’s push to impeach Supreme Court Chief Justice Jo Hee-de, criticizing what he sees as the judiciary’s passive response two years ago. Appearing on the party’s YouTube ...",
+          "[more... ]"
+        ],
+        "words": [
+          "denounces",
+          "judiciary",
+          "response"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "KBS World",
+        "title": "Nat’l Assembly to Hold Inaugural Ceremony for Nat’l Sovereignty Day",
+        "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206007",
+        "summary": "[Politics] : The National Assembly will hold its inaugural National Sovereignty Day ceremony on Thursday, which also marks the second anniversary of the martial law incident. National Assembly Speaker Cho Jeong-sik, leaders of the ruling party and smaller political parties, and civic group representatives are set to ... [more...]",
+        "fullText": [
+          "[Politics] : The National Assembly will hold its inaugural National Sovereignty Day ceremony on Thursday, which also marks the second anniversary of the martial law incident. National Assembly Speaker Cho Jeong-sik, leaders of the ruling party and smaller political parties, and civic group representatives are set to ...",
+          "[more... ]"
+        ],
+        "words": [
+          "assembly",
+          "inaugural",
+          "ceremony"
+        ],
+        "question": "What is the main point of this story?"
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "label": "Thursday, December 3, 2026",
     "title": "Korea News Brief",
