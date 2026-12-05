@@ -1,5 +1,152 @@
 window.NEWS_ARCHIVE = [
   {
+    "date": "2026-12-05",
+    "label": "Saturday, December 5, 2026",
+    "title": "Korea News Brief",
+    "primarySource": "https://world.kbs.co.kr/service/news_main.htm?lang=e",
+    "summary": "Today’s Korea news covers Weather, Korea, Politics. This free edition uses public news feeds, so it updates without paid API credits.",
+    "stories": [
+      {
+        "category": "Weather",
+        "source": "The Korea Times",
+        "title": "Giants re-sign Japanese pitcher Iimura as Asian quota player",
+        "url": "https://www.koreatimes.co.kr/sports/20261205/giants-re-sign-japanese-pitcher-iimura-as-asian-quota-player?utm_source=rss",
+        "summary": "The Lotte Giants announced Saturday they have re-signed Japanese pitcher Shota Iimura as their Asian quota player for 2027. The Korea Baseball Organization (KBO) club said Iimura, 28, signed for $200,000. The right-hander joined the Giants in June as a replacement for another Japanese pitcher, Masaya Kyoyama. In 34 outings, Iimura went 2-4 with six saves and eight holds, along with a 6.11 ERA in 35 1/3 innings. He struck out 29 and walked six batters. He often pitched in high-leverage spots to protect narrow leads. Iimura's ERA was inflated by a couple of bad outings -- he was charged with three earned runs in 2/3 of an inning in his KBO debut on June 27 and gave up six earned runs in 1/3 of an inning on July 31. Take away those two games, and Iimura had a more respectable 3.93 ERA. Iimura was one of the hardest throwers in the KBO, averaging 149.8 kilometers per hour with his four-seam...",
+        "fullText": [
+          "The Lotte Giants announced Saturday they have re-signed Japanese pitcher Shota Iimura as their Asian quota player for 2027. The Korea Baseball Organization (KBO) club said Iimura, 28, signed for $200,000.",
+          "The right-hander joined the Giants in June as a replacement for another Japanese pitcher, Masaya Kyoyama. In 34 outings, Iimura went 2-4 with six saves and eight holds, along with a 6.",
+          "11 ERA in 35 1/3 innings. He struck out 29 and walked six batters.",
+          "He often pitched in high-leverage spots to protect narrow leads. Iimura's ERA was inflated by a couple of bad outings -- he was charged with three earned runs in 2/3 of an inning in his KBO debut on June 27 and gave up six earned runs in 1/3 of an inning on July 31.",
+          "Take away those two games, and Iimura had a more respectable 3. 93 ERA.",
+          "Iimura was one of the hardest throwers in the KBO, averaging 149. 8 kilometers per hour with his four-seam..."
+        ],
+        "words": [
+          "giants",
+          "re-sign",
+          "japanese"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "After 'The Remarried Empress,' can Suzy and Kim Tae-ri lead the next wave of Korean fantasy romance?",
+        "url": "https://www.koreatimes.co.kr/entertainment/shows-dramas/20261205/after-the-remarried-empress-can-suzy-and-kim-tae-ri-lead-the-next-wave-of-korean-fantasy-romance?utm_source=rss",
+        "summary": "d Korean dramas are venturing beyond the familiar worlds of modern-day Seoul and traditional Korean palaces into fictional Western kingdoms filled with royal intrigue, elaborate gowns and power struggles, as the global success of Disney+'s \"The Remarried Empress\" opens the door to a new wave of romance fantasy adaptations. With upcoming projects featuring Suzy and Kim Tae-ri, the genre that has long dominated Korea's web novel and webtoon platforms could become the next major trend in Korean entertainment. \"The Remarried Empress\" became the most-watched Disney+ local original of all time globally based on its first three days of streaming, demonstrating the international appeal of a genre once considered a risky proposition for Korean television. At the Disney+ Media Day on Nov. 18, marking the streaming platform's fifth anniversary in Korea, Choi Yeon-woo, head of local content at The W...",
+        "fullText": [
+          "d Korean dramas are venturing beyond the familiar worlds of modern-day Seoul and traditional Korean palaces into fictional Western kingdoms filled with royal intrigue, elaborate gowns and power struggles, as the global success of Disney+'s \"The Remarried Empress\" opens the door to a new wave of romance fantasy adaptations. With upcoming projects featuring Suzy and Kim Tae-ri, the genre that has long dominated Korea's web novel and webtoon platforms could become the next major trend in Korean entertainment.",
+          "\"The Remarried Empress\" became the most-watched Disney+ local original of all time globally based on its first three days of streaming, demonstrating the international appeal of a genre once considered a risky proposition for Korean television. At the Disney+ Media Day on Nov.",
+          "18, marking the streaming platform's fifth anniversary in Korea, Choi Yeon-woo, head of local content at The W..."
+        ],
+        "words": [
+          "remarried",
+          "empress",
+          "tae-ri"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Weather",
+        "source": "The Korea Times",
+        "title": "Jung Young-joo steals the show in 'The Remarried Empress' with 33 years of acting prowess",
+        "url": "https://www.koreatimes.co.kr/entertainment/shows-dramas/20261205/jung-young-joo-steals-the-show-in-the-remarried-empress-with-33-years-of-acting-prowess?utm_source=rss",
+        "summary": "With her Ursula-like appearance, booming voice and commanding presence, actress Jung Young-joo has emerged as one of the most memorable stars of Disney+’s global hit “The Remarried Empress,” demonstrating how decades of musical theater experience can bring a fantasy villain to life. The fantasy romance series wrapped up amid strong global interest. According to streaming analytics platform FlixPatrol, “The Remarried Empress” topped Disney+’s global TV show rankings and reached No. 1 in 53 countries, including Japan, Taiwan, France, Poland, Spain, Hungary, Brazil and Mexico. Even after its finale was released on Nov. 25, the series continues to generate buzz, with its distinctive characters, memorable lines and standout scenes remaining popular topics of discussion among viewers. Among the cast, Jung made a particularly strong impression as Lady Albany, an ambitious aristocrat who takes R...",
+        "fullText": [
+          "With her Ursula-like appearance, booming voice and commanding presence, actress Jung Young-joo has emerged as one of the most memorable stars of Disney+’s global hit “The Remarried Empress,” demonstrating how decades of musical theater experience can bring a fantasy villain to life. The fantasy romance series wrapped up amid strong global interest.",
+          "According to streaming analytics platform FlixPatrol, “The Remarried Empress” topped Disney+’s global TV show rankings and reached No. 1 in 53 countries, including Japan, Taiwan, France, Poland, Spain, Hungary, Brazil and Mexico.",
+          "Even after its finale was released on Nov. 25, the series continues to generate buzz, with its distinctive characters, memorable lines and standout scenes remaining popular topics of discussion among viewers.",
+          "Among the cast, Jung made a particularly strong impression as Lady Albany, an ambitious aristocrat who takes R..."
+        ],
+        "words": [
+          "young-joo",
+          "steals",
+          "remarried"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Weather",
+        "source": "The Korea Times",
+        "title": "The 6 syllables that make Koreans cry",
+        "url": "https://www.koreatimes.co.kr/opinion/20261205/the-6-syllables-that-make-koreans-cry?utm_source=rss",
+        "summary": "Koreans love crying. Particularly on screen. Full face. Tears. Rain. Shoulders spasming. Sounds coming from somewhere guttural, once buried deep but now reaching our ears in irregular bursts. Generations of trauma expressed in the tears running down impossibly poreless cheeks, the eyes sparkling a mixture of red and black. Then the music plays. The timing as it comes in is just too perfect. You were holding it in yourself, but now you’re done. You’re crying with the character on screen. Their private pain becomes a shared emotion. The best K-Dramas do this to an audience. People even have lists of shows that they will never watch again because of what they have been put through. “When Life Gives You Tangerines” was one of the biggest of recent times — so much so that people were uploading selfies of themselves, pudgy, bloated and surrounded by tissues as they sat through the trauma-dump...",
+        "fullText": [
+          "Koreans love crying. Particularly on screen.",
+          "Full face. Tears.",
+          "Rain. Shoulders spasming.",
+          "Sounds coming from somewhere guttural, once buried deep but now reaching our ears in irregular bursts. Generations of trauma expressed in the tears running down impossibly poreless cheeks, the eyes sparkling a mixture of red and black.",
+          "Then the music plays. The timing as it comes in is just too perfect.",
+          "You were holding it in yourself, but now you’re done. You’re crying with the character on screen.",
+          "Their private pain becomes a shared emotion. The best K-Dramas do this to an audience.",
+          "People even have lists of shows that they will never watch again because of what they have been put through. “When Life Gives You Tangerines” was one of the biggest of recent times — so much so that people were uploading selfies of themselves, pudgy, bloated and surrounded by tissues as they sat through the trauma-dump..."
+        ],
+        "words": [
+          "syllables",
+          "koreans",
+          "crying"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Lovelyz's Jin announces marriage, becoming 2nd member to tie the knot",
+        "url": "https://www.koreatimes.co.kr/entertainment/20261205/lovelyzs-jin-announces-marriage-becoming-2nd-member-to-tie-the-knot?utm_source=rss",
+        "summary": "Jin of K-pop girl group Lovelyz has announced her marriage to a non-celebrity, becoming the second member of the group to share marriage news following Yoo Ji-ae, who married actor Kwak Si-yang last month. Jin announced the news in a heartfelt social media post on Friday. “It feels like only yesterday that I debuted at 19 and met all of you, but I have now met someone I want to spend the rest of my life with and will be starting a family of my own,” she said. “My husband is not a celebrity and leads an ordinary life, so I hope you will kindly understand that I cannot share more details,” she said. “We will cherish each other’s everyday lives and build a happy life together.” The singer also expressed gratitude to her fans, recalling some of the most memorable moments of her career with Lovelyz, including the group's first win on a televised music show and the experience of singing alongs...",
+        "fullText": [
+          "Jin of K-pop girl group Lovelyz has announced her marriage to a non-celebrity, becoming the second member of the group to share marriage news following Yoo Ji-ae, who married actor Kwak Si-yang last month. Jin announced the news in a heartfelt social media post on Friday.",
+          "“It feels like only yesterday that I debuted at 19 and met all of you, but I have now met someone I want to spend the rest of my life with and will be starting a family of my own,” she said. “My husband is not a celebrity and leads an ordinary life, so I hope you will kindly understand that I cannot share more details,” she said.",
+          "“We will cherish each other’s everyday lives and build a happy life together. ” The singer also expressed gratitude to her fans, recalling some of the most memorable moments of her career with Lovelyz, including the group's first win on a televised music show and the experience of singing alongs..."
+        ],
+        "words": [
+          "lovelyz",
+          "announces",
+          "marriage"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "F-16 fighter jet goes down over the Strait of Hormuz and a drone boat helps rescue the pilot",
+        "url": "https://www.koreatimes.co.kr/world/20261205/f-16-fighter-jet-goes-down-over-the-strait-of-hormuz-and-a-drone-boat-helps-rescue-the-pilot?utm_source=rss",
+        "summary": "WASHINGTON — An F-16 fighter jet crashed in the Middle East, but the pilot is “fine” and in “great shape,” President Donald Trump said Friday. He added that it’s unclear exactly what happened to the plane, whether it was shot down or had mechanical issues as the Iran war stretches past nine months. A U.S. official, who spoke on condition of anonymity to discuss a sensitive military operation, said a drone boat helped rescue the pilot after the jet went down over the Strait of Hormuz, a crucial waterway for energy shipments that has been disrupted by the conflict. The pilot is receiving medical care, the official said. “We don’t know exactly yet,” Trump told reporters at the Ronald Reagan Presidential Library in Simi Valley, California, where he gave a speech. “It could have been hit or it could have been some kind of a problem with the plane itself. But maybe it was hit — you shoot enoug...",
+        "fullText": [
+          "WASHINGTON — An F-16 fighter jet crashed in the Middle East, but the pilot is “fine” and in “great shape,” President Donald Trump said Friday. He added that it’s unclear exactly what happened to the plane, whether it was shot down or had mechanical issues as the Iran war stretches past nine months.",
+          "A U. S.",
+          "official, who spoke on condition of anonymity to discuss a sensitive military operation, said a drone boat helped rescue the pilot after the jet went down over the Strait of Hormuz, a crucial waterway for energy shipments that has been disrupted by the conflict. The pilot is receiving medical care, the official said.",
+          "“We don’t know exactly yet,” Trump told reporters at the Ronald Reagan Presidential Library in Simi Valley, California, where he gave a speech. “It could have been hit or it could have been some kind of a problem with the plane itself.",
+          "But maybe it was hit — you shoot enoug..."
+        ],
+        "words": [
+          "fighter",
+          "strait",
+          "hormuz"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "After Tiffany's marriage, Girls' Generation members open up about dating, marriage, motherhood",
+        "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261205/after-tiffanys-marriage-girls-generation-members-open-up-about-dating-marriage-motherhood?utm_source=rss",
+        "summary": "Nearly two decades into their careers, the members of Girls’ Generation remain active in the entertainment industry, challenging the notion that K-pop girl groups have a limited lifespan. But as they enter their mid-to-late 30s, the stars are increasingly opening up about the challenges of balancing their careers with their personal aspirations. With Tiffany becoming the first member of the group to marry earlier this year, candid comments from fellow members Taeyeon, Hyoyeon and Yuri about dating, marriage and motherhood are drawing renewed attention. Appearing on the YouTube channel ChimChakMan on Wednesday, Taeyeon spoke openly about the dilemma she faces as a longtime K-pop idol. “It’s something I struggle with. I’m 37 years old. I’m getting older, but because of the nature of my profession, I live this kind of life, and the two things clash,” she said. “I’ve increasingly found mysel...",
+        "fullText": [
+          "Nearly two decades into their careers, the members of Girls’ Generation remain active in the entertainment industry, challenging the notion that K-pop girl groups have a limited lifespan. But as they enter their mid-to-late 30s, the stars are increasingly opening up about the challenges of balancing their careers with their personal aspirations.",
+          "With Tiffany becoming the first member of the group to marry earlier this year, candid comments from fellow members Taeyeon, Hyoyeon and Yuri about dating, marriage and motherhood are drawing renewed attention. Appearing on the YouTube channel ChimChakMan on Wednesday, Taeyeon spoke openly about the dilemma she faces as a longtime K-pop idol.",
+          "“It’s something I struggle with. I’m 37 years old.",
+          "I’m getting older, but because of the nature of my profession, I live this kind of life, and the two things clash,” she said. “I’ve increasingly found mysel..."
+        ],
+        "words": [
+          "tiffany",
+          "marriage",
+          "generation"
+        ],
+        "question": "What is the main point of this story?"
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "label": "Friday, December 4, 2026",
     "title": "Korea News Brief",
