@@ -1,5 +1,142 @@
 window.NEWS_ARCHIVE = [
   {
+    "date": "2026-12-06",
+    "label": "Sunday, December 6, 2026",
+    "title": "Korea News Brief",
+    "primarySource": "https://world.kbs.co.kr/service/news_main.htm?lang=e",
+    "summary": "Today’s Korea news covers Korea, Weather, Economy, Politics. This free edition uses public news feeds, so it updates without paid API credits.",
+    "stories": [
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Interior minister nominee under fire over racist remarks about Singapore",
+        "url": "https://www.koreatimes.co.kr/southkorea/politics/20261206/interior-minister-nominee-under-fire-over-racist-remarks-about-singapore?utm_source=rss",
+        "summary": "Interior Minister nominee Han Jun-ho is facing growing backlash over past racist remarks describing Singaporeans of various ethnic backgrounds as “the filthiest people in the world,” as the controversy spreads beyond Korea. Opposition parties urged Han to step down as minister nominee, warning that the controversy could escalate into a diplomatic dispute. Han, who was working as an announcer at Korean broadcaster MBC in 2011, gave an interview to a blog run by the company's public relations department following the publication of his travel book about Singapore. Speaking about Singapore's environmental policies, Han said, “If you think about it, Singapore is home to Chinese, Malay and Indian people — the filthiest races in the world — yet the country is clean.” Han's past remarks have been picked up by multiple foreign media outlets, fueling the controversy beyond Korea. Regarding the re...",
+        "fullText": [
+          "Interior Minister nominee Han Jun-ho is facing growing backlash over past racist remarks describing Singaporeans of various ethnic backgrounds as “the filthiest people in the world,” as the controversy spreads beyond Korea. Opposition parties urged Han to step down as minister nominee, warning that the controversy could escalate into a diplomatic dispute.",
+          "Han, who was working as an announcer at Korean broadcaster MBC in 2011, gave an interview to a blog run by the company's public relations department following the publication of his travel book about Singapore. Speaking about Singapore's environmental policies, Han said, “If you think about it, Singapore is home to Chinese, Malay and Indian people — the filthiest races in the world — yet the country is clean.",
+          "” Han's past remarks have been picked up by multiple foreign media outlets, fueling the controversy beyond Korea. Regarding the re..."
+        ],
+        "words": [
+          "interior",
+          "minister",
+          "nominee"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Weather",
+        "source": "The Korea Times",
+        "title": "The anatomy of a European innovation hub",
+        "url": "https://www.koreatimes.co.kr/opinion/20261206/the-anatomy-of-a-european-innovation-hub?utm_source=rss",
+        "summary": "EINDHOVEN — In the 1990s, the Dutch city of Eindhoven had hit rock bottom. As a longtime “company town” whose fate was tied to the multinational consumer-electronics conglomerate Philips, it suffered massively when the company ran into trouble. Many employees were laid off as a part of “Operation Centurion,” a massive corporate restructuring. Eindhoven’s unemployment rate soared to 46 percent. That was then. Today, the Brainport Eindhoven region is a world-class innovation hub. At a time when Europe is eagerly searching for strategies to boost productivity and maintain technological competitiveness, it stands out as a potential model. Eindhoven’s comeback started when local governments, research and educational institutions, and the private sector joined forces to arrest the region’s decline. Through what came to be known as the Triple Helix strategy, they worked together closely to adva...",
+        "fullText": [
+          "EINDHOVEN — In the 1990s, the Dutch city of Eindhoven had hit rock bottom. As a longtime “company town” whose fate was tied to the multinational consumer-electronics conglomerate Philips, it suffered massively when the company ran into trouble.",
+          "Many employees were laid off as a part of “Operation Centurion,” a massive corporate restructuring. Eindhoven’s unemployment rate soared to 46 percent.",
+          "That was then. Today, the Brainport Eindhoven region is a world-class innovation hub.",
+          "At a time when Europe is eagerly searching for strategies to boost productivity and maintain technological competitiveness, it stands out as a potential model. Eindhoven’s comeback started when local governments, research and educational institutions, and the private sector joined forces to arrest the region’s decline.",
+          "Through what came to be known as the Triple Helix strategy, they worked together closely to adva..."
+        ],
+        "words": [
+          "anatomy",
+          "european",
+          "innovation"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Economy",
+        "source": "The Korea Times",
+        "title": "2 of 5 major banks exceed annual household loan growth targets",
+        "url": "https://www.koreatimes.co.kr/economy/20261206/2-of-5-major-banks-exceed-annual-household-loan-growth-targets?utm_source=rss",
+        "summary": "Growth in household loans at two of Korea's five major banks has already significantly exceeded their annual targets, data showed Sunday. Outstanding household loans, excluding policy loans, at the five major lenders — KB Kookmin Bank, Shinhan Bank, Hana Bank, Woori Bank and NH NongHyup Bank — stood at 651.78 trillion won ($493.77 billion) as of Thursday, according to data compiled by the banks. The figure marked an increase of 7.9 trillion won from 643.88 trillion won at the end of last year. In August, financial authorities raised the five banks' combined annual household loan growth target to 7.11 trillion won from about 4.34 trillion won at the end of last year, as part of a comprehensive set of measures aimed at stabilizing the real estate market. One bank has exceeded its annual target by more than 700 billion won, while another has surpassed its target by approximately 260 billion...",
+        "fullText": [
+          "Growth in household loans at two of Korea's five major banks has already significantly exceeded their annual targets, data showed Sunday. Outstanding household loans, excluding policy loans, at the five major lenders — KB Kookmin Bank, Shinhan Bank, Hana Bank, Woori Bank and NH NongHyup Bank — stood at 651.",
+          "78 trillion won ($493. 77 billion) as of Thursday, according to data compiled by the banks.",
+          "The figure marked an increase of 7. 9 trillion won from 643.",
+          "88 trillion won at the end of last year. In August, financial authorities raised the five banks' combined annual household loan growth target to 7.",
+          "11 trillion won from about 4. 34 trillion won at the end of last year, as part of a comprehensive set of measures aimed at stabilizing the real estate market.",
+          "One bank has exceeded its annual target by more than 700 billion won, while another has surpassed its target by approximately 260 billion..."
+        ],
+        "words": [
+          "exceed",
+          "annual",
+          "household"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Trump trade war attacks Christmas",
+        "url": "https://www.koreatimes.co.kr/opinion/20261206/trump-trade-war-attacks-christmas?utm_source=rss",
+        "summary": "This story reports on trump trade war attacks christmas.",
+        "fullText": [
+          "This story reports on trump trade war attacks christmas."
+        ],
+        "words": [
+          "attacks",
+          "christmas",
+          "reports"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "Does Washington know what it's doing when it comes to AI?",
+        "url": "https://www.koreatimes.co.kr/opinion/20261206/does-washington-know-what-its-doing-when-it-comes-to-ai?utm_source=rss",
+        "summary": "Conventional wisdom holds that nobody in corporate America is indispensable. Apparently, Jensen Huang is the exception. The Nvidia CEO's return to the company's leadership, following concerns about his relationship with a woman suspected of having ties to Chinese intelligence, prompted personal intervention from President Donald Trump and Vice President JD Vance. But the embarrassing episode raises a question that has received considerably less attention than America's attempt to dominate artificial intelligence: Does anyone in Washington actually know what they're doing? Trump has made clear that maintaining America's technological advantage over China is among his highest priorities (along with rebranding artificial intelligence \"super intelligence\"). And when Huang's departure threatened to complicate that effort, the president personally intervened with Nvidia's board to help secure...",
+        "fullText": [
+          "Conventional wisdom holds that nobody in corporate America is indispensable. Apparently, Jensen Huang is the exception.",
+          "The Nvidia CEO's return to the company's leadership, following concerns about his relationship with a woman suspected of having ties to Chinese intelligence, prompted personal intervention from President Donald Trump and Vice President JD Vance. But the embarrassing episode raises a question that has received considerably less attention than America's attempt to dominate artificial intelligence: Does anyone in Washington actually know what they're doing?",
+          "Trump has made clear that maintaining America's technological advantage over China is among his highest priorities (along with rebranding artificial intelligence \"super intelligence\"). And when Huang's departure threatened to complicate that effort, the president personally intervened with Nvidia's board to help secure..."
+        ],
+        "words": [
+          "washington",
+          "conventional",
+          "wisdom"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "AI models from Anthropic, OpenAI find weaknesses in how data is protected online",
+        "url": "https://www.koreatimes.co.kr/world/20261206/ai-models-from-anthropic-openai-find-weaknesses-in-how-data-is-protected-online?utm_source=rss",
+        "summary": "Unreleased artificial intelligence models from Anthropic and OpenAI have separately found weaknesses in some of the complex math problems used to encrypt information online. The companies discovered the vulnerabilities “in recent months” while testing AI models and reported their findings to the U.S. government, Anthropic and OpenAI said Saturday in a joint statement. These vulnerabilities “aren’t an immediate threat to the public,” the companies said. The disclosure comes amid mounting worries over how advancements in artificial intelligence and computing are making online encryption more vulnerable than ever, potentially threatening the security of online banking, private messages, hospital records , critical infrastructure and more. Many modern encryption methods rely on mathematical problems that have proven significantly difficult for humans to solve. But increasingly advanced AI mo...",
+        "fullText": [
+          "Unreleased artificial intelligence models from Anthropic and OpenAI have separately found weaknesses in some of the complex math problems used to encrypt information online. The companies discovered the vulnerabilities “in recent months” while testing AI models and reported their findings to the U.",
+          "S. government, Anthropic and OpenAI said Saturday in a joint statement.",
+          "These vulnerabilities “aren’t an immediate threat to the public,” the companies said. The disclosure comes amid mounting worries over how advancements in artificial intelligence and computing are making online encryption more vulnerable than ever, potentially threatening the security of online banking, private messages, hospital records , critical infrastructure and more.",
+          "Many modern encryption methods rely on mathematical problems that have proven significantly difficult for humans to solve. But increasingly advanced AI mo..."
+        ],
+        "words": [
+          "models",
+          "anthropic",
+          "openai"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Economy",
+        "source": "The Korea Times",
+        "title": "Economy drives shoppers to Kirkland brand",
+        "url": "https://www.koreatimes.co.kr/opinion/20261206/economy-drives-shoppers-to-kirkland-brand?utm_source=rss",
+        "summary": "Economy drives shoppers to Kirkland brand",
+        "fullText": [
+          "Economy drives shoppers to Kirkland brand"
+        ],
+        "words": [
+          "economy",
+          "drives",
+          "shoppers"
+        ],
+        "question": "What is the main point of this story?"
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "label": "Saturday, December 5, 2026",
     "title": "Korea News Brief",
