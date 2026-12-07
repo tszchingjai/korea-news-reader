@@ -1,5 +1,144 @@
 window.NEWS_ARCHIVE = [
   {
+    "date": "2026-12-07",
+    "label": "Monday, December 7, 2026",
+    "title": "Korea News Brief",
+    "primarySource": "https://world.kbs.co.kr/service/news_main.htm?lang=e",
+    "summary": "Today’s Korea news covers Korea, Economy. This free edition uses public news feeds, so it updates without paid API credits.",
+    "stories": [
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "New Alaska governor's century-old family ties to Korea's independence movement",
+        "url": "https://www.koreatimes.co.kr/null?utm_source=rss",
+        "summary": "Alaska Gov.-elect Jonathan Kreiss-Tomkins has a family connection to Korea dating back more than a century, when his great-great-grandfather helped rally American support for Korea's independence movement from the 1910-45 Japanese colonial rule. The connection has endured across generations, with Kreiss-Tomkins taking part in Korean independence commemorations and now drawing renewed attention from Seoul following his election as Alaska governor. The Ministry of Patriots and Veterans Affairs said Monday that Minister Kwon Oh-eul sent a congratulatory message to Kreiss-Tomkins, 37, recalling the contributions of his ancestor, the Rev. Floyd Williams Tomkins (1850-1932). Tomkins spoke in support of Korea's independence movement at the First Korean Congress in Philadelphia in April 1919. He also helped establish the League of Friends of Korea alongside Korean independence activist Seo Jae-p...",
+        "fullText": [
+          "Alaska Gov. -elect Jonathan Kreiss-Tomkins has a family connection to Korea dating back more than a century, when his great-great-grandfather helped rally American support for Korea's independence movement from the 1910-45 Japanese colonial rule.",
+          "The connection has endured across generations, with Kreiss-Tomkins taking part in Korean independence commemorations and now drawing renewed attention from Seoul following his election as Alaska governor. The Ministry of Patriots and Veterans Affairs said Monday that Minister Kwon Oh-eul sent a congratulatory message to Kreiss-Tomkins, 37, recalling the contributions of his ancestor, the Rev.",
+          "Floyd Williams Tomkins (1850-1932). Tomkins spoke in support of Korea's independence movement at the First Korean Congress in Philadelphia in April 1919.",
+          "He also helped establish the League of Friends of Korea alongside Korean independence activist Seo Jae-p..."
+        ],
+        "words": [
+          "alaska",
+          "governor",
+          "century-old"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Champions FC Seoul put 7 players on K League 1 Best XI team",
+        "url": "https://www.koreatimes.co.kr/sports/20261207/champions-fc-seoul-put-7-players-on-k-league-1-best-xi-team?utm_source=rss",
+        "summary": "On the strength of their dominant championship run, FC Seoul placed seven players on the end-of-season K League 1 Best XI squad released Monday. The Korea Professional Football League (K League) announced voting results for the annual best-of-season squad, as selected by media members, club head coaches and captains. Voting totals were converted to points. This year, FC Seoul ran away with their first K League 1 title since 2016, clinching it with five matches to spare on Oct. 24 — more than a month before the end of the campaign. They finished with 74 points, 15 more than the runner-up, Daejeon Hana Citizen FC. FC Seoul scored the most goals with 68 and conceded the fewest goals in the league with 34 in 38 matches. That balanced success led to their goalkeeper, four defenders, one defensive midfielder and one forward being selected to the Best XI team. FC Seoul goalkeeper Gu Sung-yun to...",
+        "fullText": [
+          "On the strength of their dominant championship run, FC Seoul placed seven players on the end-of-season K League 1 Best XI squad released Monday. The Korea Professional Football League (K League) announced voting results for the annual best-of-season squad, as selected by media members, club head coaches and captains.",
+          "Voting totals were converted to points. This year, FC Seoul ran away with their first K League 1 title since 2016, clinching it with five matches to spare on Oct.",
+          "24 — more than a month before the end of the campaign. They finished with 74 points, 15 more than the runner-up, Daejeon Hana Citizen FC.",
+          "FC Seoul scored the most goals with 68 and conceded the fewest goals in the league with 34 in 38 matches. That balanced success led to their goalkeeper, four defenders, one defensive midfielder and one forward being selected to the Best XI team.",
+          "FC Seoul goalkeeper Gu Sung-yun to..."
+        ],
+        "words": [
+          "champions",
+          "players",
+          "league"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Jeju Air completes 2026 fleet upgrade, plans 8 more Boeing jets",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261207/jeju-air-completes-2026-fleet-upgrade-plans-8-more-boeing-jets?utm_source=rss",
+        "summary": "Jeju Air has completed its planned acquisition of seven next-generation Boeing aircraft this year and plans to add eight more in 2027, accelerating efforts to modernize its fleet and strengthen operational competitiveness. The low-cost carrier introduced its 15th Boeing 737-8 on Saturday, bringing the aircraft type to 34 percent of its 44-passenger-aircraft fleet, the airline said. The newly acquired aircraft will enter service after completing regulatory procedures, including airworthiness certification by the relevant authorities. With the latest addition, the average age of Jeju Air’s passenger fleet has fallen to 11.2 years, down from 12.9 years in November 2025, a reduction of 1.7 years. The airline plans to purchase eight additional Boeing 737-8 aircraft next year as part of its fleet modernization strategy, which aims to improve operating efficiency and strengthen its competitive...",
+        "fullText": [
+          "Jeju Air has completed its planned acquisition of seven next-generation Boeing aircraft this year and plans to add eight more in 2027, accelerating efforts to modernize its fleet and strengthen operational competitiveness. The low-cost carrier introduced its 15th Boeing 737-8 on Saturday, bringing the aircraft type to 34 percent of its 44-passenger-aircraft fleet, the airline said.",
+          "The newly acquired aircraft will enter service after completing regulatory procedures, including airworthiness certification by the relevant authorities. With the latest addition, the average age of Jeju Air’s passenger fleet has fallen to 11.",
+          "2 years, down from 12. 9 years in November 2025, a reduction of 1.",
+          "7 years. The airline plans to purchase eight additional Boeing 737-8 aircraft next year as part of its fleet modernization strategy, which aims to improve operating efficiency and strengthen its competitive..."
+        ],
+        "words": [
+          "completes",
+          "upgrade",
+          "boeing"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Hanwha unveils space-powered defense vision at K-DEX 2026",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261207/hanwha-unveils-space-powered-defense-vision-at-k-dex-2026?utm_source=rss",
+        "summary": "Hanwha is positioning space technology and artificial intelligence (AI) at the center of its next-generation defense strategy, unveiling an integrated vision that connects military capabilities across land, sea, air and space at an international defense exhibition opening Tuesday. Hanwha Aerospace and Hanwha Systems will participate in K-DEX 2026, the Korea International Defense Industry Exhibition, at KINTEX in Goyang, Gyeonggi Province, from Dec. 8–11, the companies said Monday. Their showcase will outline a connected defense network in which satellites collect intelligence, AI analyzes the data at space-based data centers and low-Earth orbit communications networks relay information to military forces. Hanwha Aerospace is developing its own launch vehicle, HLV, targeting commercialization in 2029, while also overseeing system integration for Korea’s Nuri and next-generation launch veh...",
+        "fullText": [
+          "Hanwha is positioning space technology and artificial intelligence (AI) at the center of its next-generation defense strategy, unveiling an integrated vision that connects military capabilities across land, sea, air and space at an international defense exhibition opening Tuesday. Hanwha Aerospace and Hanwha Systems will participate in K-DEX 2026, the Korea International Defense Industry Exhibition, at KINTEX in Goyang, Gyeonggi Province, from Dec.",
+          "8–11, the companies said Monday. Their showcase will outline a connected defense network in which satellites collect intelligence, AI analyzes the data at space-based data centers and low-Earth orbit communications networks relay information to military forces.",
+          "Hanwha Aerospace is developing its own launch vehicle, HLV, targeting commercialization in 2029, while also overseeing system integration for Korea’s Nuri and next-generation launch veh..."
+        ],
+        "words": [
+          "hanwha",
+          "unveils",
+          "space-powered"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Economy",
+        "source": "The Korea Times",
+        "title": "BBQ expands into East Africa with franchise deals in 4 countries",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261207/bbq-expands-into-east-africa-with-franchise-deals-in-4-countries?utm_source=rss",
+        "summary": "Genesis BBQ Group, the operator of Korea’s largest chicken franchise, is expanding its African ambitions with master franchise agreements covering four East African countries, building on its recent entry into South Africa. The company said Monday that it had signed agreements with Ethiopia-based Belayab Food to bring its BBQ chicken brand to Ethiopia, Kenya, Uganda and Djibouti. The agreement was signed in the presence of Genesis BBQ Group Chairman Yoon Hong-geun and senior executives from both companies. Belayab Food, the food service affiliate of Ethiopia’s Belayab Group, was established in 2017 and has introduced international restaurant brands including Pizza Hut, Burger King and Cold Stone Creamery to Ethiopia, while expanding its operations into Djibouti. Genesis BBQ said the partnership would combine Belayab Food’s local market expertise, infrastructure and operating systems with...",
+        "fullText": [
+          "Genesis BBQ Group, the operator of Korea’s largest chicken franchise, is expanding its African ambitions with master franchise agreements covering four East African countries, building on its recent entry into South Africa. The company said Monday that it had signed agreements with Ethiopia-based Belayab Food to bring its BBQ chicken brand to Ethiopia, Kenya, Uganda and Djibouti.",
+          "The agreement was signed in the presence of Genesis BBQ Group Chairman Yoon Hong-geun and senior executives from both companies. Belayab Food, the food service affiliate of Ethiopia’s Belayab Group, was established in 2017 and has introduced international restaurant brands including Pizza Hut, Burger King and Cold Stone Creamery to Ethiopia, while expanding its operations into Djibouti.",
+          "Genesis BBQ said the partnership would combine Belayab Food’s local market expertise, infrastructure and operating systems with..."
+        ],
+        "words": [
+          "expands",
+          "africa",
+          "franchise"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Economy",
+        "source": "The Korea Times",
+        "title": "Moonlight Night Markets to expand to 25 neighborhoods by 2028",
+        "url": "https://www.koreatimes.co.kr/southkorea/20261207/moonlight-night-markets-to-expand-to-25-neighborhoods-by-2028?utm_source=rss",
+        "summary": "Seoul is betting on street food, live performances and after-hours foot traffic to liven up local neighborhoods, announcing plans to expand its popular Seoul Moonlight Night Market to 25 locations across the capital by 2028. Mayor Oh Se-hoon visited Shenzhen’s Shuiwei 1368 Cultural Street on Friday and Hong Kong’s Temple Street night market on Saturday to examine how the cities combine food, culture and residential spaces while managing nighttime crowds. In Shenzhen’s Futian district, Oh toured Shuiwei 1368, where traditional buildings and narrow alleyways have been preserved alongside youth housing, restaurants and cultural venues. The development caught his attention for bringing residential spaces and evening businesses together, allowing local residents and nearby office workers to enjoy the neighborhood after work. In Hong Kong, Oh visited Temple Street, a popular night market in Ko...",
+        "fullText": [
+          "Seoul is betting on street food, live performances and after-hours foot traffic to liven up local neighborhoods, announcing plans to expand its popular Seoul Moonlight Night Market to 25 locations across the capital by 2028. Mayor Oh Se-hoon visited Shenzhen’s Shuiwei 1368 Cultural Street on Friday and Hong Kong’s Temple Street night market on Saturday to examine how the cities combine food, culture and residential spaces while managing nighttime crowds.",
+          "In Shenzhen’s Futian district, Oh toured Shuiwei 1368, where traditional buildings and narrow alleyways have been preserved alongside youth housing, restaurants and cultural venues. The development caught his attention for bringing residential spaces and evening businesses together, allowing local residents and nearby office workers to enjoy the neighborhood after work.",
+          "In Hong Kong, Oh visited Temple Street, a popular night market in Ko..."
+        ],
+        "words": [
+          "moonlight",
+          "markets",
+          "expand"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Economy",
+        "source": "The Korea Times",
+        "title": "OpenAI brings ChatGPT pop-up experience to Seoul's trendy Seongsu-dong",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261207/openai-brings-chatgpt-pop-up-experience-to-seouls-trendy-seongsu-dong?utm_source=rss",
+        "summary": "OpenAI is bringing its artificial intelligence (AI) assistant out of screens and into everyday life with its first ChatGPT pop-up store in Korea, offering visitors a chance to put AI agent Dots to work on their New Year’s resolutions. Dubbed “Dots Life Headquarters,” the four-day pop-up will run from Dec. 17-20 at Scene, a cultural space in Seongsu-dong, a trendy eastern Seoul neighborhood, the company said Monday. Inspired by the Korean expression “godsaeng,” which describes a disciplined and fulfilling lifestyle, the pop-up is designed to show visitors how AI can help turn personal ambitions into practical plans, from establishing exercise routines to exploring new hobbies. Visitors will be able to use Dots to discover products and services through eight Korean platforms partnering with OpenAI: Olive Young, Musinsa, NOL, Gmarket, Kurly, Yogiyo, Kyobo Book Centre and Hana Tour. The expe...",
+        "fullText": [
+          "OpenAI is bringing its artificial intelligence (AI) assistant out of screens and into everyday life with its first ChatGPT pop-up store in Korea, offering visitors a chance to put AI agent Dots to work on their New Year’s resolutions. Dubbed “Dots Life Headquarters,” the four-day pop-up will run from Dec.",
+          "17-20 at Scene, a cultural space in Seongsu-dong, a trendy eastern Seoul neighborhood, the company said Monday. Inspired by the Korean expression “godsaeng,” which describes a disciplined and fulfilling lifestyle, the pop-up is designed to show visitors how AI can help turn personal ambitions into practical plans, from establishing exercise routines to exploring new hobbies.",
+          "Visitors will be able to use Dots to discover products and services through eight Korean platforms partnering with OpenAI: Olive Young, Musinsa, NOL, Gmarket, Kurly, Yogiyo, Kyobo Book Centre and Hana Tour. The expe..."
+        ],
+        "words": [
+          "openai",
+          "brings",
+          "chatgpt"
+        ],
+        "question": "What is the main point of this story?"
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "label": "Sunday, December 6, 2026",
     "title": "Korea News Brief",
