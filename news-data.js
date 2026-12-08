@@ -1,5 +1,150 @@
 window.NEWS_ARCHIVE = [
   {
+    "date": "2026-12-08",
+    "label": "Tuesday, December 8, 2026",
+    "title": "Korea News Brief",
+    "primarySource": "https://world.kbs.co.kr/service/news_main.htm?lang=e",
+    "summary": "Today’s Korea news covers Economy, Korea. This free edition uses public news feeds, so it updates without paid API credits.",
+    "stories": [
+      {
+        "category": "Economy",
+        "source": "The Korea Times",
+        "title": "Korea to decide by late December on $7.6 bil. US funding request for Texas energy project",
+        "url": "https://www.koreatimes.co.kr/economy/20261208/korea-to-decide-by-late-december-on-76-bil-us-funding-request-for-texas-energy-project?utm_source=rss",
+        "summary": "Korea will decide by late December whether to provide an additional $7.6 billion for a gas-fired power plant project in Texas, in response to Washington's second funding request under a bilateral investment commitment, the Ministry of Finance and Economy said Tuesday. Washington issued the second request on Oct. 15, asking for payment by Dec. 22. The ministry said in a press release that it is \"closely reviewing the project's progress and the appropriateness of the funding requirements based on information provided by the U.S. side.\" The final decision on the payment will be made by the Korea-U.S. Strategic Investment Corp., the ministry said. The state-run corporation is responsible for reviewing Korea's investment projects in the U.S., overseeing financing and managing investments. If approved, the additional contribution would bring Korea's total funding for the project to $10 billion...",
+        "fullText": [
+          "Korea will decide by late December whether to provide an additional $7. 6 billion for a gas-fired power plant project in Texas, in response to Washington's second funding request under a bilateral investment commitment, the Ministry of Finance and Economy said Tuesday.",
+          "Washington issued the second request on Oct. 15, asking for payment by Dec.",
+          "22. The ministry said in a press release that it is \"closely reviewing the project's progress and the appropriateness of the funding requirements based on information provided by the U.",
+          "S. side.",
+          "\" The final decision on the payment will be made by the Korea-U. S.",
+          "Strategic Investment Corp. , the ministry said.",
+          "The state-run corporation is responsible for reviewing Korea's investment projects in the U. S.",
+          ", overseeing financing and managing investments. If approved, the additional contribution would bring Korea's total funding for the project to $10 billion..."
+        ],
+        "words": [
+          "decide",
+          "december",
+          "funding"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Economy",
+        "source": "The Korea Times",
+        "title": "Zeekr Korea to launch 3 new models in 2027",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261208/zeekr-korea-to-launch-3-new-models-in-2027?utm_source=rss",
+        "summary": "YEONGJONG ISLAND, Incheon — Zeekr Korea will introduce three new models in Korea next year, expanding its lineup beyond all-electric vehicles to include plug-in hybrids, identifying the nation as one of the carmaker’s most strategically important overseas markets. The 7X premium electric SUV, which began deliveries in October, is gaining traction in Korea, selling 128 units in its first month and 307 units in November. The Geely-owned automaker plans to launch the 7GT, an all-electric crossover, alongside the 8X and 9X plug-in hybrid electric vehicles (PHEVs) in 2027, in a move to diversify powertrain options and target demand for luxury SUVs. \"Next year, we plan to expand our lineup to address a wider range of customer needs,\" Zeekr Korea CEO Lim Hyun-ki told reporters during a press conference, Tuesday. \"In addition to the 7X currently available in Korea, we are preparing to introduce...",
+        "fullText": [
+          "YEONGJONG ISLAND, Incheon — Zeekr Korea will introduce three new models in Korea next year, expanding its lineup beyond all-electric vehicles to include plug-in hybrids, identifying the nation as one of the carmaker’s most strategically important overseas markets. The 7X premium electric SUV, which began deliveries in October, is gaining traction in Korea, selling 128 units in its first month and 307 units in November.",
+          "The Geely-owned automaker plans to launch the 7GT, an all-electric crossover, alongside the 8X and 9X plug-in hybrid electric vehicles (PHEVs) in 2027, in a move to diversify powertrain options and target demand for luxury SUVs. \"Next year, we plan to expand our lineup to address a wider range of customer needs,\" Zeekr Korea CEO Lim Hyun-ki told reporters during a press conference, Tuesday.",
+          "\"In addition to the 7X currently available in Korea, we are preparing to introduce..."
+        ],
+        "words": [
+          "launch",
+          "models",
+          "yeongjong"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Biz lobby group chief highlights Daegu's potential for AI hub",
+        "url": "https://www.koreatimes.co.kr/business/tech-science/20261208/biz-lobby-group-chief-highlights-daegus-potential-for-ai-hub?utm_source=rss",
+        "summary": "The head of Korea's major business lobby group on Tuesday highlighted the potential for the southeastern city of Daegu to become an artificial intelligence (AI) hub through investment. Chey Tae-won, chairman of the Korea Chamber of Commerce and Industry (KCCI), made the remarks during a meeting with Daegu Mayor Choo Kyung-ho and local business leaders. \"If Daegu makes good use of AI, it could turn around its regional economic development and stem the outflow of local talent,\" Chey stressed. Chey, who also heads SK Group, which includes global chipmaker SK hynix Inc., said achieving that goal would require bold challenges, but success could transform Daegu into an \"AI city at the forefront of cutting-edge technology.\" In response, Choo said Daegu is pursuing various initiatives to adapt to major economic and industrial trends, including efforts to usher in an era of AI-powered physical ro...",
+        "fullText": [
+          "The head of Korea's major business lobby group on Tuesday highlighted the potential for the southeastern city of Daegu to become an artificial intelligence (AI) hub through investment. Chey Tae-won, chairman of the Korea Chamber of Commerce and Industry (KCCI), made the remarks during a meeting with Daegu Mayor Choo Kyung-ho and local business leaders.",
+          "\"If Daegu makes good use of AI, it could turn around its regional economic development and stem the outflow of local talent,\" Chey stressed. Chey, who also heads SK Group, which includes global chipmaker SK hynix Inc.",
+          ", said achieving that goal would require bold challenges, but success could transform Daegu into an \"AI city at the forefront of cutting-edge technology. \" In response, Choo said Daegu is pursuing various initiatives to adapt to major economic and industrial trends, including efforts to usher in an era of AI-powered physical ro..."
+        ],
+        "words": [
+          "highlights",
+          "potential",
+          "business"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Economy",
+        "source": "The Korea Times",
+        "title": "Seoul stocks snap 2-day losses despite AI woes",
+        "url": "https://www.koreatimes.co.kr/economy/20261208/seoul-stocks-snap-2-day-losses-despite-ai-woes?utm_source=rss",
+        "summary": "Seoul stocks snapped a two-day decline to close sharply higher Tuesday, despite lingering woes in artificial intelligence (AI) trade sparked by AI darling Nvidia Corp. The Korean won was trading lower against the U.S. dollar. The benchmark Korea Composite Stock Price Index (KOSPI) closed up 104.47 points, or 2 percent, to 5,328.41. Overnight, major stock indexes on Wall Street closed lower, as investors dumped tech heavyweights following a delayed report filing by Nvidia, and a botched merger between SpaceX and Tesla. The local market took a cue from the U.S. stock market, opening sharply lower due to such uncertainties, and continued volatile trading before gathering ground in the afternoon. \"Capital kept rotating to non-semiconductor sectors, while negative events related to AI continued,\" Lee Kyoung-min, an analyst at Daishin Securities, said.",
+        "fullText": [
+          "Seoul stocks snapped a two-day decline to close sharply higher Tuesday, despite lingering woes in artificial intelligence (AI) trade sparked by AI darling Nvidia Corp. The Korean won was trading lower against the U.",
+          "S. dollar.",
+          "The benchmark Korea Composite Stock Price Index (KOSPI) closed up 104. 47 points, or 2 percent, to 5,328.",
+          "41. Overnight, major stock indexes on Wall Street closed lower, as investors dumped tech heavyweights following a delayed report filing by Nvidia, and a botched merger between SpaceX and Tesla.",
+          "The local market took a cue from the U. S.",
+          "stock market, opening sharply lower due to such uncertainties, and continued volatile trading before gathering ground in the afternoon. \"Capital kept rotating to non-semiconductor sectors, while negative events related to AI continued,\" Lee Kyoung-min, an analyst at Daishin Securities, said."
+        ],
+        "words": [
+          "stocks",
+          "losses",
+          "despite"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Sorry, New York, Seoul says it owns the night",
+        "url": "https://www.koreatimes.co.kr/lifestyle/people-events/20261208/sorry-new-york-seoul-says-it-owns-the-night?utm_source=rss",
+        "summary": "Seoul is taking its nightlife rivalry with New York straight to Times Square, with a cheeky message for the city that never sleeps: “Sorry, New York, Seoul owns the night.” The Seoul Metropolitan Government is running a promotional video on Times Square's giant digital billboards from Monday to Sunday featuring nighttime photographs taken by 10 foreign visitors to Korea. The images capture the capital after dark, from Mount Nam and Gwanghwamun to Dongdaemun Design Plaza and the Han River, offering an outsider's perspective on a city that has plenty going on long after sunset. The campaign aims to take on New York's long-held claim to the nightlife crown, making the case that Seoul can keep pace with — and perhaps outshine — the Big Apple after dark. Rather than relying solely on government-produced tourism footage, the video features photographs and personal stories from international vi...",
+        "fullText": [
+          "Seoul is taking its nightlife rivalry with New York straight to Times Square, with a cheeky message for the city that never sleeps: “Sorry, New York, Seoul owns the night. ” The Seoul Metropolitan Government is running a promotional video on Times Square's giant digital billboards from Monday to Sunday featuring nighttime photographs taken by 10 foreign visitors to Korea.",
+          "The images capture the capital after dark, from Mount Nam and Gwanghwamun to Dongdaemun Design Plaza and the Han River, offering an outsider's perspective on a city that has plenty going on long after sunset. The campaign aims to take on New York's long-held claim to the nightlife crown, making the case that Seoul can keep pace with — and perhaps outshine — the Big Apple after dark.",
+          "Rather than relying solely on government-produced tourism footage, the video features photographs and personal stories from international vi..."
+        ],
+        "words": [
+          "taking",
+          "nightlife",
+          "rivalry"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Seoul runs on coffee — now it's brewing up a greener future",
+        "url": "https://www.koreatimes.co.kr/southkorea/environment-animals/20261208/seoul-runs-on-coffee-now-its-brewing-up-a-greener-future?utm_source=rss",
+        "summary": "Seoulites run on coffee — and the city is looking to put their staggering caffeine habit to good use, teaming up with major coffee businesses to recycle used grounds instead of letting them go to waste. The Seoul Metropolitan Government said Tuesday it would sign an agreement with Ediya Coffee and the National Cooperative of Cafe Owners to encourage cafes to separate coffee grounds from general waste and make them available for recycling. Under the agreement, Ediya will promote the initiative at its 452 stores in Seoul, while the cooperative will encourage participation among about 3,100 member cafes in the capital. The city government will work with district offices to manage collection and recycling operations, provide administrative support and promote participation. Coffee grounds, left over after brewing, are commonly discarded in standard trash bags and incinerated or sent to landf...",
+        "fullText": [
+          "Seoulites run on coffee — and the city is looking to put their staggering caffeine habit to good use, teaming up with major coffee businesses to recycle used grounds instead of letting them go to waste. The Seoul Metropolitan Government said Tuesday it would sign an agreement with Ediya Coffee and the National Cooperative of Cafe Owners to encourage cafes to separate coffee grounds from general waste and make them available for recycling.",
+          "Under the agreement, Ediya will promote the initiative at its 452 stores in Seoul, while the cooperative will encourage participation among about 3,100 member cafes in the capital. The city government will work with district offices to manage collection and recycling operations, provide administrative support and promote participation.",
+          "Coffee grounds, left over after brewing, are commonly discarded in standard trash bags and incinerated or sent to landf..."
+        ],
+        "words": [
+          "coffee",
+          "brewing",
+          "greener"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Museum brand unveils new collection inspired by traditional Korean culture",
+        "url": "https://www.koreatimes.co.kr/lifestyle/20261208/museum-brand-unveils-new-collection-inspired-by-traditional-korean-culture?utm_source=rss",
+        "summary": "A few years ago, a museum gift shop in Korea was not where anyone expected to find a retail sensation. Now the brand born there, Mu:ds, is betting that the appetite for Korean heritage extends well beyond a viral cup or a miniature Buddha. Mu:ds, a portmanteau of \"museum\" and \"goods,\" has seen rapid growth in recent years, driven by products inspired by the National Museum of Korea's collection. The brand first surpassed 10 billion won ($7.6 million) in annual sales in 2022 and posted about 41.3 billion won last year, roughly 3.5 times the figure from three years earlier, according to the National Museum Foundation of Korea, which operates it. The foundation said Tuesday that this year's sales have already topped last year's record, reaching 44.2 billion won as of early this month. Riding that momentum, the foundation rolled out a new collection that reimagines Hangeul, the Korean alphab...",
+        "fullText": [
+          "A few years ago, a museum gift shop in Korea was not where anyone expected to find a retail sensation. Now the brand born there, Mu:ds, is betting that the appetite for Korean heritage extends well beyond a viral cup or a miniature Buddha.",
+          "Mu:ds, a portmanteau of \"museum\" and \"goods,\" has seen rapid growth in recent years, driven by products inspired by the National Museum of Korea's collection. The brand first surpassed 10 billion won ($7.",
+          "6 million) in annual sales in 2022 and posted about 41. 3 billion won last year, roughly 3.",
+          "5 times the figure from three years earlier, according to the National Museum Foundation of Korea, which operates it. The foundation said Tuesday that this year's sales have already topped last year's record, reaching 44.",
+          "2 billion won as of early this month. Riding that momentum, the foundation rolled out a new collection that reimagines Hangeul, the Korean alphab..."
+        ],
+        "words": [
+          "museum",
+          "unveils",
+          "collection"
+        ],
+        "question": "What is the main point of this story?"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "label": "Monday, December 7, 2026",
     "title": "Korea News Brief",
