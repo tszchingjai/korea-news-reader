@@ -1,5 +1,136 @@
 window.NEWS_ARCHIVE = [
   {
+    "date": "2026-12-09",
+    "label": "Wednesday, December 9, 2026",
+    "title": "Korea News Brief",
+    "primarySource": "https://world.kbs.co.kr/service/news_main.htm?lang=e",
+    "summary": "Today’s Korea news covers Politics, Economy, International. This free edition uses public news feeds, so it updates without paid API credits.",
+    "stories": [
+      {
+        "category": "Politics",
+        "source": "KBS World",
+        "title": "PPP to Launch Filibuster to Protest DP's Move to Impeach Supreme Court Justice",
+        "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206105",
+        "summary": "[Politics] : The main opposition People Power Party(PPP) has announced it will launch a filibuster against the motion to impeach Supreme Court Chief Justice Jo Hee-de during Wednesday's plenary session. PPP senior spokesperson Choi Soo-jin told reporters that the party held a closed-door meeting with its ... [more...]",
+        "fullText": [
+          "[Politics] : The main opposition People Power Party(PPP) has announced it will launch a filibuster against the motion to impeach Supreme Court Chief Justice Jo Hee-de during Wednesday's plenary session. PPP senior spokesperson Choi Soo-jin told reporters that the party held a closed-door meeting with its ...",
+          "[more... ]"
+        ],
+        "words": [
+          "launch",
+          "filibuster",
+          "protest"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "KBS World",
+        "title": "Ruling Bloc Coalition Files Motion to Impeach Supreme Court Chief Justice",
+        "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206104",
+        "summary": "[Politics] : A coalition led by the ruling Democratic Party(DP) has submitted a motion to impeach Supreme Court Chief Justice Jo Hee-de, despite protests from the main opposition and senior judges nationwide. The DP, along with four minor parties, filed the 261-page motion on Wednesday, which cites Jo’s alleged ... [more...]",
+        "fullText": [
+          "[Politics] : A coalition led by the ruling Democratic Party(DP) has submitted a motion to impeach Supreme Court Chief Justice Jo Hee-de, despite protests from the main opposition and senior judges nationwide. The DP, along with four minor parties, filed the 261-page motion on Wednesday, which cites Jo’s alleged ...",
+          "[more... ]"
+        ],
+        "words": [
+          "ruling",
+          "coalition",
+          "motion"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "KBS World",
+        "title": "Gov’t Seeks to Lower Minimum Age of Criminal Responsibility to 13",
+        "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206103",
+        "summary": "[Politics] : The government is pushing for changes to the Criminal Act that would lower the minimum age of criminal responsibility from 14 to 13 and introduce life imprisonment with no possibility of parole for certain horrific crimes. Justice Minister Lee Yong-cheol said during a press briefing on Wednesday that the ... [more...]",
+        "fullText": [
+          "[Politics] : The government is pushing for changes to the Criminal Act that would lower the minimum age of criminal responsibility from 14 to 13 and introduce life imprisonment with no possibility of parole for certain horrific crimes. Justice Minister Lee Yong-cheol said during a press briefing on Wednesday that the ...",
+          "[more... ]"
+        ],
+        "words": [
+          "minimum",
+          "criminal",
+          "responsibility"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Economy",
+        "source": "KBS World",
+        "title": "Samsung Electronics to Acquire Modexus for $14.46 Billion for Data Center Cooling",
+        "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206102",
+        "summary": "[Economy] : Samsung Electronics is set to acquire a U.S.-based heating, ventilation and air conditioning company amid growing demand for data center cooling in line with advances in artificial intelligence. The South Korean tech giant said Wednesday that its board of directors approved the deal, worth 14-point-46 ... [more...]",
+        "fullText": [
+          "[Economy] : Samsung Electronics is set to acquire a U. S.",
+          "-based heating, ventilation and air conditioning company amid growing demand for data center cooling in line with advances in artificial intelligence. The South Korean tech giant said Wednesday that its board of directors approved the deal, worth 14-point-46 ...",
+          "[more... ]"
+        ],
+        "words": [
+          "samsung",
+          "electronics",
+          "acquire"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Economy",
+        "source": "KBS World",
+        "title": "Average Gas, Diesel Prices Down Wednesday",
+        "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206101",
+        "summary": "[Economy] : The average retail price of gasoline and diesel at stations nationwide fell on Wednesday. According to the Korea National Oil Corporation’s price information system, Opinet, as of 9 a.m., the average price per liter of gasoline was one-thousand-852-point-04, or roughly one U.S. dollar and 40 cents, down ... [more...]",
+        "fullText": [
+          "[Economy] : The average retail price of gasoline and diesel at stations nationwide fell on Wednesday. According to the Korea National Oil Corporation’s price information system, Opinet, as of 9 a.",
+          "m. , the average price per liter of gasoline was one-thousand-852-point-04, or roughly one U.",
+          "S. dollar and 40 cents, down ...",
+          "[more... ]"
+        ],
+        "words": [
+          "average",
+          "diesel",
+          "prices"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Economy",
+        "source": "KBS World",
+        "title": "KOSPI Opens 1.63% Lower Wednesday",
+        "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206100",
+        "summary": "[Economy] : The benchmark Korea Composite Stock Price Index opened 87-point-10 points, or one-point-63 percent, lower on Wednesday at five-thousand-241-point-31. The tech-heavy KOSDAQ lost seven-point-75 points, or one-point-06 percent, to open at 721-point-78. [more...]",
+        "fullText": [
+          "[Economy] : The benchmark Korea Composite Stock Price Index opened 87-point-10 points, or one-point-63 percent, lower on Wednesday at five-thousand-241-point-31. The tech-heavy KOSDAQ lost seven-point-75 points, or one-point-06 percent, to open at 721-point-78.",
+          "[more... ]"
+        ],
+        "words": [
+          "wednesday",
+          "economy",
+          "benchmark"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "International",
+        "source": "KBS World",
+        "title": "UN Judicial Independence Expert Expresses 'Alarm' over Chief Justice Impeachment Push",
+        "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206099",
+        "summary": "[International] : A United Nations expert on the independence of judges and lawyers has expressed \"alarm\" regarding the ruling Democratic Party's(DP) push to impeach Supreme Court Chief Justice Jo Hee-de. Special Rapporteur Margaret Satterthwaite, in a statement released Tuesday, said the speed and timing of the impeachment ... [more...]",
+        "fullText": [
+          "[International] : A United Nations expert on the independence of judges and lawyers has expressed \"alarm\" regarding the ruling Democratic Party's(DP) push to impeach Supreme Court Chief Justice Jo Hee-de. Special Rapporteur Margaret Satterthwaite, in a statement released Tuesday, said the speed and timing of the impeachment ...",
+          "[more... ]"
+        ],
+        "words": [
+          "judicial",
+          "independence",
+          "expert"
+        ],
+        "question": "What is the main point of this story?"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "label": "Tuesday, December 8, 2026",
     "title": "Korea News Brief",
