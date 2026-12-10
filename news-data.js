@@ -1,5 +1,152 @@
 window.NEWS_ARCHIVE = [
   {
+    "date": "2026-12-10",
+    "label": "Thursday, December 10, 2026",
+    "title": "Korea News Brief",
+    "primarySource": "https://world.kbs.co.kr/service/news_main.htm?lang=e",
+    "summary": "Today’s Korea news covers Weather, Economy, Politics, Korea, Inter-Korea. This free edition uses public news feeds, so it updates without paid API credits.",
+    "stories": [
+      {
+        "category": "Weather",
+        "source": "The Korea Times",
+        "title": "Tech dependence is a political choice",
+        "url": "https://www.koreatimes.co.kr/opinion/20261210/tech-dependence-is-a-political-choice?utm_source=rss",
+        "summary": "LONDON — The United Kingdom has everything it needs to build a different kind of AI, one that prioritizes people and the planet over corporate power. Pursuing this goal should be a no-brainer, but it will fail as long as the country’s technological capabilities remain at the service of Big Tech. Between 2012 and 2021, Microsoft produced more than 15,000 scientific publications, co-authoring 88 percent of them with other organizations, but sharing ownership of only 1% of more than 35,000 patents. The University of Cambridge and University College London were among its top 20 co-authors without co-owning a single patent. This knowledge predation is hardly unique to Microsoft among Big Tech firms. American tech firms also control and shape the artificial intelligence (AI) research agenda. They sponsor and hire academics, and their employees sit on the organizing committees of the most prest...",
+        "fullText": [
+          "LONDON — The United Kingdom has everything it needs to build a different kind of AI, one that prioritizes people and the planet over corporate power. Pursuing this goal should be a no-brainer, but it will fail as long as the country’s technological capabilities remain at the service of Big Tech.",
+          "Between 2012 and 2021, Microsoft produced more than 15,000 scientific publications, co-authoring 88 percent of them with other organizations, but sharing ownership of only 1% of more than 35,000 patents. The University of Cambridge and University College London were among its top 20 co-authors without co-owning a single patent.",
+          "This knowledge predation is hardly unique to Microsoft among Big Tech firms. American tech firms also control and shape the artificial intelligence (AI) research agenda.",
+          "They sponsor and hire academics, and their employees sit on the organizing committees of the most prest..."
+        ],
+        "words": [
+          "dependence",
+          "political",
+          "choice"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Economy",
+        "source": "The Korea Times",
+        "title": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock",
+        "url": "https://www.koreatimes.co.kr/world/20261210/nvidia-boss-jensen-huang-agrees-to-1-salary-forfeits-189-million-in-stock?utm_source=rss",
+        "summary": "SAN FRANCISCO — Embattled Nvidia chief Jensen Huang forfeited $189 million in unvested stock awards when he resigned last month, then agreed to take an annual base salary of $1 when he returned less than two weeks later, the company said Wednesday. However, the drastic salary cut will barely make a ripple in Huang's mega-billion bank balance, which is estimated to put him among the world's wealthiest people. Huang resigned on Nov. 11 over violations of the company's code of conduct, forfeiting all unvested equity awards valued at approximately $189 million, based on the company's closing stock price that day, Nvidia said in a filing. Huang will also not receive any cash bonuses or new stock awards, which are commonly used to reward executives beyond their regular salaries, through the company's 2028 fiscal year. Huang resigned amid allegations that he had multiple extramarital affairs, i...",
+        "fullText": [
+          "SAN FRANCISCO — Embattled Nvidia chief Jensen Huang forfeited $189 million in unvested stock awards when he resigned last month, then agreed to take an annual base salary of $1 when he returned less than two weeks later, the company said Wednesday. However, the drastic salary cut will barely make a ripple in Huang's mega-billion bank balance, which is estimated to put him among the world's wealthiest people.",
+          "Huang resigned on Nov. 11 over violations of the company's code of conduct, forfeiting all unvested equity awards valued at approximately $189 million, based on the company's closing stock price that day, Nvidia said in a filing.",
+          "Huang will also not receive any cash bonuses or new stock awards, which are commonly used to reward executives beyond their regular salaries, through the company's 2028 fiscal year. Huang resigned amid allegations that he had multiple extramarital affairs, i..."
+        ],
+        "words": [
+          "nvidia",
+          "jensen",
+          "agrees"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Economy",
+        "source": "The Korea Times",
+        "title": "Canada unveils new foreign policy to cut US reliance, building on Carney's Davos speech",
+        "url": "https://www.koreatimes.co.kr/world/20261210/canada-unveils-new-foreign-policy-to-cut-us-reliance-building-on-carneys-davos-speech?utm_source=rss",
+        "summary": "TORONTO — Canada unveiled a foreign policy strategy Wednesday to reduce its reliance on the United States and resist pressure from major powers, formalizing the approach Prime Minister Mark Carney laid out at the World Economic Forum in Davos in January. Foreign Affairs Minister Anita Anand said major powers were weaponizing the economic cooperation that helped Canadians prosper. In what she called a “rupture in the international order,” supply chains, critical technologies and access to markets “have become tools of coercion,” she said. “Great powers want the rest of us to accept what they are willing to let us have,” Anand said. “Too often, state sovereignty has been treated with derision and disdain.” Canada and the United States remain locked in a trade war. U.S. President Donald Trump has repeatedly threatened to make Canada the 51st state and has called Carney “governor,” as he did...",
+        "fullText": [
+          "TORONTO — Canada unveiled a foreign policy strategy Wednesday to reduce its reliance on the United States and resist pressure from major powers, formalizing the approach Prime Minister Mark Carney laid out at the World Economic Forum in Davos in January. Foreign Affairs Minister Anita Anand said major powers were weaponizing the economic cooperation that helped Canadians prosper.",
+          "In what she called a “rupture in the international order,” supply chains, critical technologies and access to markets “have become tools of coercion,” she said. “Great powers want the rest of us to accept what they are willing to let us have,” Anand said.",
+          "“Too often, state sovereignty has been treated with derision and disdain. ” Canada and the United States remain locked in a trade war.",
+          "U. S.",
+          "President Donald Trump has repeatedly threatened to make Canada the 51st state and has called Carney “governor,” as he did..."
+        ],
+        "words": [
+          "canada",
+          "unveils",
+          "foreign"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "New White House fencing raises questions for the public",
+        "url": "https://www.koreatimes.co.kr/opinion/20261210/new-white-house-fencing-raises-questions-for-the-public?utm_source=rss",
+        "summary": "There are two possibilities for why enormous, seemingly impenetrable fencing is going up around the White House and other common areas in the heart of Washington, D.C. — and neither is good. One is that there is a grave national security threat the public isn't widely aware of. Multiple government agencies have suggested as much, but there hasn't been much information on the nature of the threat, the timing or any other specifics. The second is that separating the people from the People's House is becoming a more permanent and preferred priority of the Trump administration. The National Park Service has announced that, at the Secret Service's request, portions of President's Park — which includes Lafayette Park, Sherman Park and the First Division Monument Area — will be closed to the public throughout December. The agency says the restrictions are necessary to protect the White House co...",
+        "fullText": [
+          "There are two possibilities for why enormous, seemingly impenetrable fencing is going up around the White House and other common areas in the heart of Washington, D. C.",
+          "— and neither is good. One is that there is a grave national security threat the public isn't widely aware of.",
+          "Multiple government agencies have suggested as much, but there hasn't been much information on the nature of the threat, the timing or any other specifics. The second is that separating the people from the People's House is becoming a more permanent and preferred priority of the Trump administration.",
+          "The National Park Service has announced that, at the Secret Service's request, portions of President's Park — which includes Lafayette Park, Sherman Park and the First Division Monument Area — will be closed to the public throughout December. The agency says the restrictions are necessary to protect the White House co..."
+        ],
+        "words": [
+          "fencing",
+          "raises",
+          "questions"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Economy",
+        "source": "The Korea Times",
+        "title": "Seoul stocks trim earlier gains late Thursday morning",
+        "url": "https://www.koreatimes.co.kr/economy/20261210/seoul-stocks-open-sharply-higher-after-feds-rate-hike?utm_source=rss",
+        "summary": "Seoul stocks trimmed earlier gains late Thursday morning after the Federal Reserve delivered another rate hike. After opening up over 3 percent, the benchmark Korea Composite Stock Price Index (KOSPI) was up 98.35 points, or 1.87 percent, to 5,359.23 as of 11:20 a.m. Overnight, major stock indexes on Wall Street closed almost flat, after the Fed decided to raise the country's base rate by 25 basis points, citing inflation concerns. Concerns over the artificial intelligence (AI) trade also eased to some extent, with Nvidia Corp. filing its quarterly report that had been delayed as the company is gripped by a scandal over its chief Jensen Huang's affair with a suspected Chinese spy. In Seoul, most market top-caps were trading higher. Chip giants Samsung Electronics and SK hynix added 2.25 percent and 3.66 percent, respectively. Carmaker Hyundai Motor added 2 percent, defense giant Hanwha A...",
+        "fullText": [
+          "Seoul stocks trimmed earlier gains late Thursday morning after the Federal Reserve delivered another rate hike. After opening up over 3 percent, the benchmark Korea Composite Stock Price Index (KOSPI) was up 98.",
+          "35 points, or 1. 87 percent, to 5,359.",
+          "23 as of 11:20 a. m.",
+          "Overnight, major stock indexes on Wall Street closed almost flat, after the Fed decided to raise the country's base rate by 25 basis points, citing inflation concerns. Concerns over the artificial intelligence (AI) trade also eased to some extent, with Nvidia Corp.",
+          "filing its quarterly report that had been delayed as the company is gripped by a scandal over its chief Jensen Huang's affair with a suspected Chinese spy. In Seoul, most market top-caps were trading higher.",
+          "Chip giants Samsung Electronics and SK hynix added 2. 25 percent and 3.",
+          "66 percent, respectively. Carmaker Hyundai Motor added 2 percent, defense giant Hanwha A..."
+        ],
+        "words": [
+          "stocks",
+          "earlier",
+          "thursday"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Opening leg of K League promotion playoffs ends in draw",
+        "url": "https://www.koreatimes.co.kr/sports/20261210/opening-leg-of-k-league-promotion-playoffs-ends-in-draw?utm_source=rss",
+        "summary": "The opening leg of the promotion-relegation playoffs in South Korean football has ended in a draw, leaving the two contestants to duke it out for a spot in the top league on the weekend. Gwangju FC and Seoul E-Land FC played each other to a 1-1 draw in the first leg of the K League playoffs at Mokdong Stadium in Seoul on Wednesday night. The return leg will be at Gwangju FC's home, Gwangju World Cup Stadium in the southwestern city of Gwangju, at 2 p.m. Saturday. The winner of that match will play in the top-flight K League 1 in 2027, while the loser will end up in the K League 2. There is no away goals rule in these playoffs. If the teams are still tied in the aggregate score after 90 minutes of action in the second leg, then they will go to extra time and, if necessary, a penalty shootout. Gwangju FC ended up in these playoffs after finishing dead last in the K League 1 this season. Th...",
+        "fullText": [
+          "The opening leg of the promotion-relegation playoffs in South Korean football has ended in a draw, leaving the two contestants to duke it out for a spot in the top league on the weekend. Gwangju FC and Seoul E-Land FC played each other to a 1-1 draw in the first leg of the K League playoffs at Mokdong Stadium in Seoul on Wednesday night.",
+          "The return leg will be at Gwangju FC's home, Gwangju World Cup Stadium in the southwestern city of Gwangju, at 2 p. m.",
+          "Saturday. The winner of that match will play in the top-flight K League 1 in 2027, while the loser will end up in the K League 2.",
+          "There is no away goals rule in these playoffs. If the teams are still tied in the aggregate score after 90 minutes of action in the second leg, then they will go to extra time and, if necessary, a penalty shootout.",
+          "Gwangju FC ended up in these playoffs after finishing dead last in the K League 1 this season. Th..."
+        ],
+        "words": [
+          "opening",
+          "league",
+          "promotion"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Inter-Korea",
+        "source": "The Korea Times",
+        "title": "S. Korea, US reaffirm shared goal of denuclearizing NK",
+        "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261210/s-korea-us-reaffirm-shared-goal-of-denuclearizing-nk?utm_source=rss",
+        "summary": "South Korea and the United States have reaffirmed that the denuclearization of North Korea remains their \"shared goal,\" as Pyongyang reasserted that its status as a nuclear-armed state is unchallengeable and continued its weapons tests. The statement came after the allies held their Nuclear Consultative Group (NCG) meeting in Washington from Monday through Tuesday (local time), led by Deputy Defense Minister for Policy Kim Hong-cheol and Robert Soofer, U.S. deputy assistant secretary for nuclear deterrence and countering weapons of mass destruction. \"U.S. and ROK representatives confirmed their shared goal remains the denuclearization of North Korea,\" they said in a joint media readout. ROK is short for South Korea's official name, the Republic of Korea. \"Both sides agreed to work together to identify concrete ways for ROK conventional forces to more substantially contribute to nuclear d...",
+        "fullText": [
+          "South Korea and the United States have reaffirmed that the denuclearization of North Korea remains their \"shared goal,\" as Pyongyang reasserted that its status as a nuclear-armed state is unchallengeable and continued its weapons tests. The statement came after the allies held their Nuclear Consultative Group (NCG) meeting in Washington from Monday through Tuesday (local time), led by Deputy Defense Minister for Policy Kim Hong-cheol and Robert Soofer, U.",
+          "S. deputy assistant secretary for nuclear deterrence and countering weapons of mass destruction.",
+          "\"U. S.",
+          "and ROK representatives confirmed their shared goal remains the denuclearization of North Korea,\" they said in a joint media readout. ROK is short for South Korea's official name, the Republic of Korea.",
+          "\"Both sides agreed to work together to identify concrete ways for ROK conventional forces to more substantially contribute to nuclear d..."
+        ],
+        "words": [
+          "reaffirm",
+          "shared",
+          "denuclearizing"
+        ],
+        "question": "What is the main point of this story?"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "label": "Wednesday, December 9, 2026",
     "title": "Korea News Brief",
