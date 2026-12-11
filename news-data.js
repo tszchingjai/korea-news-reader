@@ -1,5 +1,146 @@
 window.NEWS_ARCHIVE = [
   {
+    "date": "2026-12-11",
+    "label": "Friday, December 11, 2026",
+    "title": "Korea News Brief",
+    "primarySource": "https://world.kbs.co.kr/service/news_main.htm?lang=e",
+    "summary": "Today’s Korea news covers Korea, Weather, Economy, Politics. This free edition uses public news feeds, so it updates without paid API credits.",
+    "stories": [
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Hanjin Group chairman reclaims top shareholder status in Hanjin KAL",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261211/hanjin-group-chairman-reclaims-top-shareholder-status-in-hanjin-kal?utm_source=rss",
+        "summary": "Hanjin Group and Korean Air Chairman Cho Won-tae has reclaimed his position as the largest shareholder of Hanjin KAL, the holding company of the flag carrier, solidifying his leadership ahead of the airline’s upcoming integration with Asiana Airlines. In a regulatory filing, Friday, Hanjin KAL announced that its largest shareholder changed from Hoban Construction and three affiliated parties to Cho and 18 related parties. Cho raised his personal stake from 5.79 percent to 6.28 percent as of Thursday, according to the regulatory filing. With the additional shares, the combined stake held by Cho and his friendly shareholders reached 21.07 percent, edging past Hoban Construction and its affiliates, which hold a combined 20.71 percent. The latest change in the largest shareholder follows Cho’s completion of an over-the-counter purchase of 325,000 common shares of Hanjin KAL from a domestic i...",
+        "fullText": [
+          "Hanjin Group and Korean Air Chairman Cho Won-tae has reclaimed his position as the largest shareholder of Hanjin KAL, the holding company of the flag carrier, solidifying his leadership ahead of the airline’s upcoming integration with Asiana Airlines. In a regulatory filing, Friday, Hanjin KAL announced that its largest shareholder changed from Hoban Construction and three affiliated parties to Cho and 18 related parties.",
+          "Cho raised his personal stake from 5. 79 percent to 6.",
+          "28 percent as of Thursday, according to the regulatory filing. With the additional shares, the combined stake held by Cho and his friendly shareholders reached 21.",
+          "07 percent, edging past Hoban Construction and its affiliates, which hold a combined 20. 71 percent.",
+          "The latest change in the largest shareholder follows Cho’s completion of an over-the-counter purchase of 325,000 common shares of Hanjin KAL from a domestic i..."
+        ],
+        "words": [
+          "hanjin",
+          "chairman",
+          "reclaims"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Korea cuts fuel price caps by W60 per liter, ending 5-month freeze",
+        "url": "https://www.koreatimes.co.kr/economy/policy/20261211/korea-cuts-fuel-price-caps-by-w60-per-liter-ending-5-month-freeze?utm_source=rss",
+        "summary": "Korea will lower its government-imposed price caps on gasoline, diesel and kerosene by 60 won ($0.05) per liter starting Saturday, ending a more than five-month freeze as it seeks to ease fuel costs for households and businesses amid falling global oil prices. The Ministry of Trade, Industry and Resources announced Friday that it had decided to revise the fuel price caps downward, bringing the maximum prices at which local refiners can supply the three products to gas stations to 1,724 won per liter for gasoline, 1,713 won for diesel and 1,320 won for kerosene. \"Although most international oil and refined product prices remain higher than they were in late June, when the current price caps were set, the impact has been partly offset by the stronger won,” the ministry said. The latest cuts mark the first adjustment to the fuel price caps since June 26, when the government lowered all thre...",
+        "fullText": [
+          "Korea will lower its government-imposed price caps on gasoline, diesel and kerosene by 60 won ($0. 05) per liter starting Saturday, ending a more than five-month freeze as it seeks to ease fuel costs for households and businesses amid falling global oil prices.",
+          "The Ministry of Trade, Industry and Resources announced Friday that it had decided to revise the fuel price caps downward, bringing the maximum prices at which local refiners can supply the three products to gas stations to 1,724 won per liter for gasoline, 1,713 won for diesel and 1,320 won for kerosene. \"Although most international oil and refined product prices remain higher than they were in late June, when the current price caps were set, the impact has been partly offset by the stronger won,” the ministry said.",
+          "The latest cuts mark the first adjustment to the fuel price caps since June 26, when the government lowered all thre..."
+        ],
+        "words": [
+          "ending",
+          "-month",
+          "freeze"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Weather",
+        "source": "The Korea Times",
+        "title": "From balletcore to luxury saunas: Inside K-pop stars' latest wellness obsessions",
+        "url": "https://www.koreatimes.co.kr/lifestyle/trends/20261211/from-balletcore-to-luxury-saunas-inside-k-pop-stars-latest-wellness-obsessions?utm_source=rss",
+        "summary": "\"Balletcore\" and private luxury saunas are emerging as the latest wellness obsession among K-pop stars, with BLACKPINK's Jennie, singer and actress Suzy and Jeon Somi leading the trend. Jennie and Suzy recently surprised fans by offering a glimpse into their unexpected friendship, sharing photos of themselves working out, drinking wine and spending time together away from the spotlight. But it was their photos of enjoying an infrared sauna that sparked particular interest, with fans growing curious not only about their friendship but also about the exclusive wellness space they visited. The sauna is located in Seoul's upscale Gangnam District and was reportedly recently opened by Jennie's personal trainer. Operating as a private, members-only wellness studio, the facility combines fitness, post-workout recovery and sauna sessions under one roof. It reportedly limits its membership to jus...",
+        "fullText": [
+          "\"Balletcore\" and private luxury saunas are emerging as the latest wellness obsession among K-pop stars, with BLACKPINK's Jennie, singer and actress Suzy and Jeon Somi leading the trend. Jennie and Suzy recently surprised fans by offering a glimpse into their unexpected friendship, sharing photos of themselves working out, drinking wine and spending time together away from the spotlight.",
+          "But it was their photos of enjoying an infrared sauna that sparked particular interest, with fans growing curious not only about their friendship but also about the exclusive wellness space they visited. The sauna is located in Seoul's upscale Gangnam District and was reportedly recently opened by Jennie's personal trainer.",
+          "Operating as a private, members-only wellness studio, the facility combines fitness, post-workout recovery and sauna sessions under one roof. It reportedly limits its membership to jus..."
+        ],
+        "words": [
+          "balletcore",
+          "luxury",
+          "saunas"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Badminton star An Se-young reduced to tears after rare loss",
+        "url": "https://www.koreatimes.co.kr/sports/20261211/badminton-star-an-se-young-reduced-to-tears-after-rare-loss?utm_source=rss",
+        "summary": "An Se-young, the undisputed world No. 1 in women's singles badminton, is not accustomed to losing. Prior to Friday, she had just one loss in 74 matches this year, and it had come way back in March. And after she fell to her Chinese rival, Wang Zhiyi, at the Badminton World Federation (BWF) World Tour Finals in Hangzhou, China, on Friday, An was reduced to tears, frustrated that she had fallen short of setting multiple records. \"It feels like all the great things I have accomplished so far have collapsed in one fell swoop,\" An told reporters after Wang defeated her 2-0 (21-11, 21-15) at Hangzhou Olympic Sports Centre Gymnasium. \"Well, I am not used to these feelings.\" An came into the World Tour Finals, reserved only for the top eight players and doubles teams in the BWF rankings, with 11 titles this season, tying the record she set last year for the most by a women's singles player. But...",
+        "fullText": [
+          "An Se-young, the undisputed world No. 1 in women's singles badminton, is not accustomed to losing.",
+          "Prior to Friday, she had just one loss in 74 matches this year, and it had come way back in March. And after she fell to her Chinese rival, Wang Zhiyi, at the Badminton World Federation (BWF) World Tour Finals in Hangzhou, China, on Friday, An was reduced to tears, frustrated that she had fallen short of setting multiple records.",
+          "\"It feels like all the great things I have accomplished so far have collapsed in one fell swoop,\" An told reporters after Wang defeated her 2-0 (21-11, 21-15) at Hangzhou Olympic Sports Centre Gymnasium. \"Well, I am not used to these feelings.",
+          "\" An came into the World Tour Finals, reserved only for the top eight players and doubles teams in the BWF rankings, with 11 titles this season, tying the record she set last year for the most by a women's singles player. But..."
+        ],
+        "words": [
+          "badminton",
+          "se-young",
+          "reduced"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Minister nominee's overseas study on parental leave puts rules under scrutiny",
+        "url": "https://www.koreatimes.co.kr/southkorea/society/20261211/minister-nominees-overseas-study-on-parental-leave-puts-rules-under-scrutiny?utm_source=rss",
+        "summary": "A controversy over Interior Minister nominee Han Jun-ho's use of parental leave to study abroad is drawing attention to gaps in the parental leave system and raising questions over how well it guards against misuse. Current regulations are vague about what counts as child care, making it difficult to establish benefit fraud even when parents study abroad without their children. Han came under scrutiny after it emerged that he had spent about four months studying in Singapore while on parental leave in 2010, when he worked as an announcer at Korean broadcaster MBC. He continued to receive parental leave benefits while studying abroad, leaving his wife and children in Korea. At the time Han took parental leave, employees were required to end their leave if they no longer lived with their children, raising questions over whether he had improperly received benefits. However, the regulations...",
+        "fullText": [
+          "A controversy over Interior Minister nominee Han Jun-ho's use of parental leave to study abroad is drawing attention to gaps in the parental leave system and raising questions over how well it guards against misuse. Current regulations are vague about what counts as child care, making it difficult to establish benefit fraud even when parents study abroad without their children.",
+          "Han came under scrutiny after it emerged that he had spent about four months studying in Singapore while on parental leave in 2010, when he worked as an announcer at Korean broadcaster MBC. He continued to receive parental leave benefits while studying abroad, leaving his wife and children in Korea.",
+          "At the time Han took parental leave, employees were required to end their leave if they no longer lived with their children, raising questions over whether he had improperly received benefits. However, the regulations..."
+        ],
+        "words": [
+          "minister",
+          "nominee",
+          "overseas"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Economy",
+        "source": "The Korea Times",
+        "title": "Uniqlo's S. Korea sales top $1.5 bil. in fiscal 2026",
+        "url": "https://www.koreatimes.co.kr/business/20261211/uniqlos-s-korea-sales-top-15-bil-in-fiscal-2026?utm_source=rss",
+        "summary": "Japanese casual clothing retailer Uniqlo said Friday its sales in South Korea exceeded 2 trillion won ($1.5 billion) for the first time in the 2026 fiscal year, marking a milestone two decades after entering the market. Sales jumped 49.3 percent from a year earlier to 2.018 trillion won in the 12 months that ended in August, according to a regulatory filing. Net profit surged 75.2 percent to 365.1 billion won, while operating profit rose 71.4 percent to 463.4 billion won over the same period. Uniqlo entered the South Korean market in 2005 but suffered a sharp drop in sales in 2019 amid a trade dispute between Seoul and Tokyo. South Korean consumers launched a boycott of Japanese products and travel to Japan in July 2019 after Tokyo imposed export restrictions on three materials used in the production of semiconductors and displays, amid a dispute over Seoul's handling of wartime forced l...",
+        "fullText": [
+          "Japanese casual clothing retailer Uniqlo said Friday its sales in South Korea exceeded 2 trillion won ($1. 5 billion) for the first time in the 2026 fiscal year, marking a milestone two decades after entering the market.",
+          "Sales jumped 49. 3 percent from a year earlier to 2.",
+          "018 trillion won in the 12 months that ended in August, according to a regulatory filing. Net profit surged 75.",
+          "2 percent to 365. 1 billion won, while operating profit rose 71.",
+          "4 percent to 463. 4 billion won over the same period.",
+          "Uniqlo entered the South Korean market in 2005 but suffered a sharp drop in sales in 2019 amid a trade dispute between Seoul and Tokyo. South Korean consumers launched a boycott of Japanese products and travel to Japan in July 2019 after Tokyo imposed export restrictions on three materials used in the production of semiconductors and displays, amid a dispute over Seoul's handling of wartime forced l..."
+        ],
+        "words": [
+          "uniqlo",
+          "fiscal",
+          "japanese"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "Constitutional Court vows 'swift, fair trial' in chief justice impeachment case",
+        "url": "https://www.koreatimes.co.kr/southkorea/politics/20261211/constitutional-court-vows-swift-fair-trial-in-chief-justice-impeachment-case?utm_source=rss",
+        "summary": "The Constitutional Court said it would ensure a \"swift and fair trial\" in the impeachment proceedings against Supreme Court Chief Justice Jo Hee-de. The remarks came during its first press briefing on the case on Friday at the court's annex building in central Seoul. After receiving the impeachment resolution from the National Assembly on Thursday afternoon, the court assigned the case the number “2026Hun-Na1” and named it “Impeachment of Supreme Court Chief Justice Jo Hee-de.” “The case was assigned this morning through a random electronic allocation process, and the presiding justice will remain undisclosed,” said the court's Senior Rapporteur Judge, Cheon Jae-hyun. The presiding justice is responsible for reviewing the key issues and evidence in a case and leading the preparation for a draft ruling. Constitutional Court President Kim Sang-hwan held a 30-minute meeting with fellow just...",
+        "fullText": [
+          "The Constitutional Court said it would ensure a \"swift and fair trial\" in the impeachment proceedings against Supreme Court Chief Justice Jo Hee-de. The remarks came during its first press briefing on the case on Friday at the court's annex building in central Seoul.",
+          "After receiving the impeachment resolution from the National Assembly on Thursday afternoon, the court assigned the case the number “2026Hun-Na1” and named it “Impeachment of Supreme Court Chief Justice Jo Hee-de. ” “The case was assigned this morning through a random electronic allocation process, and the presiding justice will remain undisclosed,” said the court's Senior Rapporteur Judge, Cheon Jae-hyun.",
+          "The presiding justice is responsible for reviewing the key issues and evidence in a case and leading the preparation for a draft ruling. Constitutional Court President Kim Sang-hwan held a 30-minute meeting with fellow just..."
+        ],
+        "words": [
+          "constitutional",
+          "justice",
+          "impeachment"
+        ],
+        "question": "What is the main point of this story?"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "label": "Thursday, December 10, 2026",
     "title": "Korea News Brief",
