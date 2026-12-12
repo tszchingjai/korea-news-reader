@@ -1,5 +1,142 @@
 window.NEWS_ARCHIVE = [
   {
+    "date": "2026-12-12",
+    "label": "Saturday, December 12, 2026",
+    "title": "Korea News Brief",
+    "primarySource": "https://world.kbs.co.kr/service/news_main.htm?lang=e",
+    "summary": "Today’s Korea news covers Korea, Law, Weather, Politics. This free edition uses public news feeds, so it updates without paid API credits.",
+    "stories": [
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well",
+        "url": "https://www.koreatimes.co.kr/world/20261212/alice-boss-huang-ran-a-megaspeed-linked-chinese-firm-for-months-after-her-official-departure-it-didnt-end-well?utm_source=rss",
+        "summary": "BEIJING — Alice Huang, the Chinese businesswoman at the center of the sprawling Nvidia scandal, left her executive job at cloud-computing firm Megaspeed in August of 2025 – shortly after U.S. investigators interviewed her about allegations of smuggling of advanced Nvidia artificial-intelligence chips into China. But Huang stayed deeply involved in Singapore-based Megaspeed's business for months while running a closely affiliated company in Shanghai, according to two people with direct knowledge of the matter and company records reviewed by Reuters. Employees at the firm, Shanghai Longteng Zhisuan Data Group, called her \"Boss Huang,\" one of the people said, and daily handled customers and orders for Megaspeed servers and cloud-computing services. While she had no official title, Huang effectively controlled Longteng until May, when she was ousted by a rival in a power struggle, according...",
+        "fullText": [
+          "BEIJING — Alice Huang, the Chinese businesswoman at the center of the sprawling Nvidia scandal, left her executive job at cloud-computing firm Megaspeed in August of 2025 – shortly after U. S.",
+          "investigators interviewed her about allegations of smuggling of advanced Nvidia artificial-intelligence chips into China. But Huang stayed deeply involved in Singapore-based Megaspeed's business for months while running a closely affiliated company in Shanghai, according to two people with direct knowledge of the matter and company records reviewed by Reuters.",
+          "Employees at the firm, Shanghai Longteng Zhisuan Data Group, called her \"Boss Huang,\" one of the people said, and daily handled customers and orders for Megaspeed servers and cloud-computing services. While she had no official title, Huang effectively controlled Longteng until May, when she was ousted by a rival in a power struggle, according..."
+        ],
+        "words": [
+          "megaspeed-linked",
+          "chinese",
+          "months"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Gwangju FC staying put in K League 1 for '27 after winning playoffs",
+        "url": "https://www.koreatimes.co.kr/sports/20261212/gwangju-fc-staying-put-in-k-league-1-for-27-after-winning-playoffs?utm_source=rss",
+        "summary": "Gwangju FC will stay put in the top league in South Korean football next year thanks to a dramatic playoff victory Saturday. Gwangju FC defeated Seoul E-Land FC 2-1 in the second leg of the K League promotion-relegation playoffs at Gwangju World Cup Stadium in the southwestern city of Gwangju. The teams had a 1-1 draw in the opening leg on Wednesday and Gwangju FC prevailed 3-2 in the aggregate score to book their spot in the K League 1 for the 2027 season. Gwangju FC were within mere minutes of losing Saturday and falling to the K League 2 for the first time since 2022, as Seoul E-Land FC clung to a 1-0 lead. But about a minute into stoppage time in the second half, Teun van Grunsven's header ricocheted off the top of defender Baek Ji-ung's head and floated into the net for the improbable equalizer. And some 2 1/2 minutes into the 30-minute extra session, John Iredale slotted home the g...",
+        "fullText": [
+          "Gwangju FC will stay put in the top league in South Korean football next year thanks to a dramatic playoff victory Saturday. Gwangju FC defeated Seoul E-Land FC 2-1 in the second leg of the K League promotion-relegation playoffs at Gwangju World Cup Stadium in the southwestern city of Gwangju.",
+          "The teams had a 1-1 draw in the opening leg on Wednesday and Gwangju FC prevailed 3-2 in the aggregate score to book their spot in the K League 1 for the 2027 season. Gwangju FC were within mere minutes of losing Saturday and falling to the K League 2 for the first time since 2022, as Seoul E-Land FC clung to a 1-0 lead.",
+          "But about a minute into stoppage time in the second half, Teun van Grunsven's header ricocheted off the top of defender Baek Ji-ung's head and floated into the net for the improbable equalizer. And some 2 1/2 minutes into the 30-minute extra session, John Iredale slotted home the g..."
+        ],
+        "words": [
+          "gwangju",
+          "staying",
+          "league"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Law",
+        "source": "The Korea Times",
+        "title": "A huge blast at a Serbian explosives factory injures many, forcing evacuations",
+        "url": "https://www.koreatimes.co.kr/world/20261212/a-huge-blast-at-a-serbian-explosives-factory-injures-many-forcing-evacuations?utm_source=rss",
+        "summary": "BELGRADE, Serbia — A huge blast early Saturday at an explosives factory about 18 miles (29 kilometers) from the Serbian capital caused multiple injuries, damaged houses and forced the evacuation of residents. The blast occurred around 3:30 a.m. local time at a Prva Iskra Baric factory in the town of Baric. Several smaller explosions followed the first. Local media published photos of a huge fire at the scene. Serbian police said in a statement that the explosion and a series of detonations in the Prva Iskra Baric factory damaged parts of the town, home to some 6,000 people. Police said in a statement that there are many injuries, some possibly fatal. A doctor at a hospital in Belgrade, where the injured were transported, told RTS state television that hundreds of people sought medical help. Authorities ordered the evacuation of the entire town because of fears that there could be more ex...",
+        "fullText": [
+          "BELGRADE, Serbia — A huge blast early Saturday at an explosives factory about 18 miles (29 kilometers) from the Serbian capital caused multiple injuries, damaged houses and forced the evacuation of residents. The blast occurred around 3:30 a.",
+          "m. local time at a Prva Iskra Baric factory in the town of Baric.",
+          "Several smaller explosions followed the first. Local media published photos of a huge fire at the scene.",
+          "Serbian police said in a statement that the explosion and a series of detonations in the Prva Iskra Baric factory damaged parts of the town, home to some 6,000 people. Police said in a statement that there are many injuries, some possibly fatal.",
+          "A doctor at a hospital in Belgrade, where the injured were transported, told RTS state television that hundreds of people sought medical help. Authorities ordered the evacuation of the entire town because of fears that there could be more ex..."
+        ],
+        "words": [
+          "serbian",
+          "explosives",
+          "factory"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Isaac Toast delivery apps booming after viral video by hardworking part timer",
+        "url": "https://www.koreatimes.co.kr/lifestyle/20261212/isaac-toast-delivery-apps-booming-after-viral-video-by-hardworking-part-timer?utm_source=rss",
+        "summary": "A video showing a part-time worker preparing toast and carrying out other tasks at work has gone viral, drawing a surge of delivery orders and in-store customers to Isaac Toast outlets across Korea. The rush has left some stores unable to accept additional delivery orders. As of Saturday, some Isaac Toast outlets were listed as \"preparing\" on major delivery apps, including Baedal Minjok and Coupang Eats. While these stores were not accepting delivery orders through the apps, customers could still visit in person and place pickup orders, according to the platforms. An Isaac Toast outlet in Seoul visited on Friday was listed as \"preparing\" on delivery apps but remained open to walk-in customers. A number of outlets, including this one, were reportedly overwhelmed by a simultaneous influx of delivery orders and in-store customers, leaving them unable to take additional delivery orders throu...",
+        "fullText": [
+          "A video showing a part-time worker preparing toast and carrying out other tasks at work has gone viral, drawing a surge of delivery orders and in-store customers to Isaac Toast outlets across Korea. The rush has left some stores unable to accept additional delivery orders.",
+          "As of Saturday, some Isaac Toast outlets were listed as \"preparing\" on major delivery apps, including Baedal Minjok and Coupang Eats. While these stores were not accepting delivery orders through the apps, customers could still visit in person and place pickup orders, according to the platforms.",
+          "An Isaac Toast outlet in Seoul visited on Friday was listed as \"preparing\" on delivery apps but remained open to walk-in customers. A number of outlets, including this one, were reportedly overwhelmed by a simultaneous influx of delivery orders and in-store customers, leaving them unable to take additional delivery orders throu..."
+        ],
+        "words": [
+          "delivery",
+          "booming",
+          "hardworking"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Weather",
+        "source": "The Korea Times",
+        "title": "Protesters urge Japan to extend free education policy to Korean schools for 13th straight year",
+        "url": "https://www.koreatimes.co.kr/foreignaffairs/20261212/protesters-urge-japan-to-extend-free-education-policy-to-korean-schools-for-13th-straight-year?utm_source=rss",
+        "summary": "\"Japan must extend its free education policy to Korean schools!\" \"The right to education for students at Korean schools, too.\" At noon on Friday, members of the civic group Mongdang Pencil, which supports Korean schools in Japan, staged the 595th weekly relay-style, one-person protest in front of the Japanese Embassy in Seoul's Jongno District, calling on the Japanese government to extend its free tuition program for high schools and free early childhood education and childcare to Korean schools. As the winter rain subsided and temperatures dropped, participants held placards and signs, appealing to passersby during the lunch hour to recognize the discrimination faced by Korean schools. Korean schools in Japan are schools established by ethnic Koreans who remained in Japan after Korea's liberation from Japanese colonial rule in 1945, with the aim of teaching their children the Korean lan...",
+        "fullText": [
+          "\"Japan must extend its free education policy to Korean schools! \" \"The right to education for students at Korean schools, too.",
+          "\" At noon on Friday, members of the civic group Mongdang Pencil, which supports Korean schools in Japan, staged the 595th weekly relay-style, one-person protest in front of the Japanese Embassy in Seoul's Jongno District, calling on the Japanese government to extend its free tuition program for high schools and free early childhood education and childcare to Korean schools. As the winter rain subsided and temperatures dropped, participants held placards and signs, appealing to passersby during the lunch hour to recognize the discrimination faced by Korean schools.",
+          "Korean schools in Japan are schools established by ethnic Koreans who remained in Japan after Korea's liberation from Japanese colonial rule in 1945, with the aim of teaching their children the Korean lan..."
+        ],
+        "words": [
+          "protesters",
+          "extend",
+          "education"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Did you know Syngman Rhee's first Cabinet included a woman commerce minister?",
+        "url": "https://www.koreatimes.co.kr/southkorea/20261212/did-you-know-syngman-rhees-first-cabinet-included-a-woman-commerce-minister?utm_source=rss",
+        "summary": "The establishment of the First Republic in 1948 was an epoch-making event that brought an end to the Korean Peninsula's centuries-old monarchical system and ushered in a democratic republic for the first time. The series of steps that laid the foundation for a new nation — drafting a constitution, forming a government and establishing a National Assembly on the impoverished ruins of a country that had just emerged from Japanese colonial rule — marked the beginning of the Republic of Korea. Looking back on and understanding the arduous process is no easy task, even for a country that has since risen to join the ranks of advanced economies. In his book \"The Republic's First Steps,\" author Sung Si-young, who holds a doctorate in public administration from Seoul National University and currently serves as a senior editor at the Hankook Ilbo, examines the politics and administration of the ea...",
+        "fullText": [
+          "The establishment of the First Republic in 1948 was an epoch-making event that brought an end to the Korean Peninsula's centuries-old monarchical system and ushered in a democratic republic for the first time. The series of steps that laid the foundation for a new nation — drafting a constitution, forming a government and establishing a National Assembly on the impoverished ruins of a country that had just emerged from Japanese colonial rule — marked the beginning of the Republic of Korea.",
+          "Looking back on and understanding the arduous process is no easy task, even for a country that has since risen to join the ranks of advanced economies. In his book \"The Republic's First Steps,\" author Sung Si-young, who holds a doctorate in public administration from Seoul National University and currently serves as a senior editor at the Hankook Ilbo, examines the politics and administration of the ea..."
+        ],
+        "words": [
+          "syngman",
+          "cabinet",
+          "included"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "US Congress passes funding bill to avert Christmas shutdown",
+        "url": "https://www.koreatimes.co.kr/world/20261212/us-congress-passes-funding-bill-to-avert-christmas-shutdown?utm_source=rss",
+        "summary": "WASHINGTON — The U.S. Congress passed legislation Friday to avert a holiday-season government shutdown, clearing the final legislative hurdle just hours before a midnight deadline following days of acrimonious negotiations. The Senate approved the House-passed measure to keep most federal agencies funded until March 19, with President Donald Trump expected to sign it before or shortly after the funding cutoff, ensuring any lapse would be brief. The vote brought Washington to the brink of avoiding another disruptive shutdown, barely a year after a record 43-day closure left hundreds of thousands of federal workers without pay and disrupted public services. Trump had signaled his support hours before the vote, easing fears of prolonged disruption to federal services and holiday travel. A brief lapse in funding need not interrupt government operations. The White House budget office can dela...",
+        "fullText": [
+          "WASHINGTON — The U. S.",
+          "Congress passed legislation Friday to avert a holiday-season government shutdown, clearing the final legislative hurdle just hours before a midnight deadline following days of acrimonious negotiations. The Senate approved the House-passed measure to keep most federal agencies funded until March 19, with President Donald Trump expected to sign it before or shortly after the funding cutoff, ensuring any lapse would be brief.",
+          "The vote brought Washington to the brink of avoiding another disruptive shutdown, barely a year after a record 43-day closure left hundreds of thousands of federal workers without pay and disrupted public services. Trump had signaled his support hours before the vote, easing fears of prolonged disruption to federal services and holiday travel.",
+          "A brief lapse in funding need not interrupt government operations. The White House budget office can dela..."
+        ],
+        "words": [
+          "congress",
+          "passes",
+          "funding"
+        ],
+        "question": "What is the main point of this story?"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "label": "Friday, December 11, 2026",
     "title": "Korea News Brief",
