@@ -1,5 +1,142 @@
 window.NEWS_ARCHIVE = [
   {
+    "date": "2026-12-13",
+    "label": "Sunday, December 13, 2026",
+    "title": "Korea News Brief",
+    "primarySource": "https://world.kbs.co.kr/service/news_main.htm?lang=e",
+    "summary": "Today’s Korea news covers Korea, Politics. This free edition uses public news feeds, so it updates without paid API credits.",
+    "stories": [
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Saudi minister sees ties with Korea as 'great foundation' for defense localization goal",
+        "url": "https://www.koreatimes.co.kr/foreignaffairs/20261213/saudi-minister-sees-ties-with-korea-as-great-foundation-for-defense-localization-goal?utm_source=rss",
+        "summary": "A Saudi Arabian minister of state has said strong partnership with Korea will lay a \"great foundation\" to help achieve his country's key goal to localize more than 50 percent of its military equipment spending by 2030. Bandar Alkhorayef, who also serves as the acting chief of the General Authority for Military Industries (GAMI), made the remarks in an interview with Yonhap News Agency on Wednesday, as the oil-rich country seeks to reduce dependence on foreign defense suppliers as part of a national defense reform plan. \"We believe that working together with countries like Korea, building on the strong relationship between the two governments, which will be a great foundation for the private sector to have the partnership needed to achieve our localization,\" Alkhorayef said. He visited Seoul last week to attend the Korea International Army Defense Exhibition (K-DEX), known as the largest...",
+        "fullText": [
+          "A Saudi Arabian minister of state has said strong partnership with Korea will lay a \"great foundation\" to help achieve his country's key goal to localize more than 50 percent of its military equipment spending by 2030. Bandar Alkhorayef, who also serves as the acting chief of the General Authority for Military Industries (GAMI), made the remarks in an interview with Yonhap News Agency on Wednesday, as the oil-rich country seeks to reduce dependence on foreign defense suppliers as part of a national defense reform plan.",
+          "\"We believe that working together with countries like Korea, building on the strong relationship between the two governments, which will be a great foundation for the private sector to have the partnership needed to achieve our localization,\" Alkhorayef said. He visited Seoul last week to attend the Korea International Army Defense Exhibition (K-DEX), known as the largest..."
+        ],
+        "words": [
+          "minister",
+          "foundation",
+          "defense"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Can NH NongHyup Financial chairman secure another term?",
+        "url": "https://www.koreatimes.co.kr/business/banking-finance/20261213/can-nh-nonghyup-financial-chairman-secure-another-term?utm_source=rss",
+        "summary": "A short list for the next chairman of NH NongHyup Financial Group has put the incumbent’s chances of securing another term under scrutiny, while raising questions about a potential conflict of interest involving the financial watchdog. The three-person list, finalized Friday by NH Financial’s executive candidate recommendation committee, includes incumbent Chairman Lee Chan-woo and Lee Se-hoon, the Financial Supervisory Service’s (FSS) first senior deputy governor. Lee Chan-woo is seeking reappointment, but second terms have been relatively uncommon at NH Financial. Since the group was established in 2012, only two of its seven previous chairmen have been reappointed. Meanwhile, the FSS deputy governor's candidacy raises questions about the potential conflict of interest as he is considered for the top job at an institution subject to his agency’s oversight. The issue comes as financial...",
+        "fullText": [
+          "A short list for the next chairman of NH NongHyup Financial Group has put the incumbent’s chances of securing another term under scrutiny, while raising questions about a potential conflict of interest involving the financial watchdog. The three-person list, finalized Friday by NH Financial’s executive candidate recommendation committee, includes incumbent Chairman Lee Chan-woo and Lee Se-hoon, the Financial Supervisory Service’s (FSS) first senior deputy governor.",
+          "Lee Chan-woo is seeking reappointment, but second terms have been relatively uncommon at NH Financial. Since the group was established in 2012, only two of its seven previous chairmen have been reappointed.",
+          "Meanwhile, the FSS deputy governor's candidacy raises questions about the potential conflict of interest as he is considered for the top job at an institution subject to his agency’s oversight. The issue comes as financial..."
+        ],
+        "words": [
+          "nonghyup",
+          "financial",
+          "chairman"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "Prince William, new asset for UK diplomacy",
+        "url": "https://www.koreatimes.co.kr/world/20261213/prince-william-new-asset-for-uk-diplomacy?utm_source=rss",
+        "summary": "LONDON — From welcoming Ukrainian President Volodymyr Zelenskyy to courting ties in Saudi Arabia and meeting Indian leader Narendra Modi, Prince William is emerging as an increasingly important diplomatic figure for Britain. \"A pleasure to welcome President Zelenskyy to Kensington Palace today,\" the U.K.'s heir to the throne wrote on social media alongside a photograph of himself with the Ukrainian leader on Monday. It marked the first time that Zelenskyy, a regular guest of King Charles III, had been received by William, known by his title as the Prince of Wales. The meeting was arranged at the request of the Ukrainian president and Britain's foreign ministry. \"This is part of the role of the Prince of Wales. We saw his father do this for Elizabeth II. And William is playing his role to support his father as king,\" said Craig Prescott, a constitutional law lecturer at Royal Holloway, Un...",
+        "fullText": [
+          "LONDON — From welcoming Ukrainian President Volodymyr Zelenskyy to courting ties in Saudi Arabia and meeting Indian leader Narendra Modi, Prince William is emerging as an increasingly important diplomatic figure for Britain. \"A pleasure to welcome President Zelenskyy to Kensington Palace today,\" the U.",
+          "K. 's heir to the throne wrote on social media alongside a photograph of himself with the Ukrainian leader on Monday.",
+          "It marked the first time that Zelenskyy, a regular guest of King Charles III, had been received by William, known by his title as the Prince of Wales. The meeting was arranged at the request of the Ukrainian president and Britain's foreign ministry.",
+          "\"This is part of the role of the Prince of Wales. We saw his father do this for Elizabeth II.",
+          "And William is playing his role to support his father as king,\" said Craig Prescott, a constitutional law lecturer at Royal Holloway, Un..."
+        ],
+        "words": [
+          "prince",
+          "william",
+          "diplomacy"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "Chief justice impeachment is about individual wrongdoing, not judiciary: liberal parties",
+        "url": "https://www.koreatimes.co.kr/southkorea/politics/20261213/chief-justice-impeachment-is-about-individual-wrongdoing-not-judiciary-liberal-parties?utm_source=rss",
+        "summary": "The impeachment of Supreme Court Chief Justice Jo Hee-de aims to address his alleged individual wrongdoings, not to target the judicial system or justices, according to the ruling Democratic Party of Korea (DPK) and four minor liberal parties, Sunday. In a press conference held three days after the National Assembly passed Jo's impeachment motion, representatives from the five parties, which spearheaded the motion, said they sought the measure due to Jo's alleged violation of the Constitution and multiple laws. Their defense came as criticism is escalating over the impeachment, which critics say violated the principle of separation of the three branches of government. Not only conservative political parties and civic groups but also dozens of university student groups issued statements denouncing the Assembly's move over the weekend. “The subject of this impeachment motion is not the ent...",
+        "fullText": [
+          "The impeachment of Supreme Court Chief Justice Jo Hee-de aims to address his alleged individual wrongdoings, not to target the judicial system or justices, according to the ruling Democratic Party of Korea (DPK) and four minor liberal parties, Sunday. In a press conference held three days after the National Assembly passed Jo's impeachment motion, representatives from the five parties, which spearheaded the motion, said they sought the measure due to Jo's alleged violation of the Constitution and multiple laws.",
+          "Their defense came as criticism is escalating over the impeachment, which critics say violated the principle of separation of the three branches of government. Not only conservative political parties and civic groups but also dozens of university student groups issued statements denouncing the Assembly's move over the weekend.",
+          "“The subject of this impeachment motion is not the ent..."
+        ],
+        "words": [
+          "justice",
+          "impeachment",
+          "individual"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "'My Secret Friend Hechi' to stream on Netflix starting Tuesday in Seoul's global push",
+        "url": "https://www.koreatimes.co.kr/entertainment/others/20261213/my-secret-friend-hechi-to-stream-on-netflix-starting-tuesday-in-seouls-global-push?utm_source=rss",
+        "summary": "Seoul's official mascot Hechi will be introduced to viewers around the world on Netflix, marking the city's push to grow the character into an international brand. The Seoul Metropolitan Government said Sunday that \"My Secret Friend Hechi,\" an animated series starring the character, will begin streaming on the platform Tuesday. The global debut comes a year after the show premiered on Korea Educational Broadcasting System last December. The 26-episode 3D TV series centers on Hechi, a mysterious guardian who descends from the celestial realm to the human world. The guardian befriends elementary school student Yunho and sets off on adventures across Seoul. The storyline weaves in the city's landmarks such as Dongdaemun Design Plaza (DDP) and Gyeongbok Palace, as well as its streetscapes, letting viewers discover its charms as they follow Hechi. As of November, the show had drawn 21.76 mill...",
+        "fullText": [
+          "Seoul's official mascot Hechi will be introduced to viewers around the world on Netflix, marking the city's push to grow the character into an international brand. The Seoul Metropolitan Government said Sunday that \"My Secret Friend Hechi,\" an animated series starring the character, will begin streaming on the platform Tuesday.",
+          "The global debut comes a year after the show premiered on Korea Educational Broadcasting System last December. The 26-episode 3D TV series centers on Hechi, a mysterious guardian who descends from the celestial realm to the human world.",
+          "The guardian befriends elementary school student Yunho and sets off on adventures across Seoul. The storyline weaves in the city's landmarks such as Dongdaemun Design Plaza (DDP) and Gyeongbok Palace, as well as its streetscapes, letting viewers discover its charms as they follow Hechi.",
+          "As of November, the show had drawn 21. 76 mill..."
+        ],
+        "words": [
+          "secret",
+          "friend",
+          "stream"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "Samsung considers $226 mil. investment in Korean chipmaker Rebellions",
+        "url": "https://www.koreatimes.co.kr/business/tech-science/20261213/samsung-considers-226-mil-investment-in-korean-chipmaker-rebellions?utm_source=rss",
+        "summary": "Samsung Electronics is considering a 300 billion won ($226 million) investment in Korean neural processing unit (NPU) maker Rebellions, pushing the chip startup's value to 5 trillion won before its planned initial public offering (IPO) next year. The Seoul Economic Daily reported Sunday that Samsung Catalyst Fund, an investment vehicle of Samsung Electronics, is behind the investment and is working out the details of the deal. According to the report, the investment is expected to be made through the fund’s acquisition of newly issued Rebellions shares in a third-party allotment. If the investment materializes, Samsung Electronics is expected to secure a stake of approximately 5 to 6 percent in Rebellions. Samsung Electronics declined to confirm the investment, while Rebellions was not immediately available for comment. Samsung Electronics has previously invested in Rebellions through it...",
+        "fullText": [
+          "Samsung Electronics is considering a 300 billion won ($226 million) investment in Korean neural processing unit (NPU) maker Rebellions, pushing the chip startup's value to 5 trillion won before its planned initial public offering (IPO) next year. The Seoul Economic Daily reported Sunday that Samsung Catalyst Fund, an investment vehicle of Samsung Electronics, is behind the investment and is working out the details of the deal.",
+          "According to the report, the investment is expected to be made through the fund’s acquisition of newly issued Rebellions shares in a third-party allotment. If the investment materializes, Samsung Electronics is expected to secure a stake of approximately 5 to 6 percent in Rebellions.",
+          "Samsung Electronics declined to confirm the investment, while Rebellions was not immediately available for comment. Samsung Electronics has previously invested in Rebellions through it..."
+        ],
+        "words": [
+          "samsung",
+          "considers",
+          "investment"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Korean author disputes publisher's use of AI-assisted illustrations",
+        "url": "https://www.koreatimes.co.kr/lifestyle/books/20261213/korean-author-disputes-publishers-use-of-ai-assisted-illustrations?utm_source=rss",
+        "summary": "Less than a week after a Korean publisher came under fire for using artificial intelligence (AI) to translate an English-language book into Korean and crediting a fake translator, the Korean publishing industry is facing another controversy, this time over AI-generated illustrations. According to Korean-language daily JoongAng Ilbo on Friday, novelist Kim Keum-hee has been embroiled in a dispute with Catholic Book, a publishing house affiliated with the Catholic Archdiocese of Seoul, over the use of AI-generated illustrations in her upcoming book of essays. “Because the illustration looked so obviously AI-generated, I asked whether it had been made using AI,” she told the newspaper. “The publisher replied that AI had indeed been used to create it.” Since making her literary debut in 2009, Kim has become known for works including “Your Document” and “Gyungae’s Heart.” Her books have been...",
+        "fullText": [
+          "Less than a week after a Korean publisher came under fire for using artificial intelligence (AI) to translate an English-language book into Korean and crediting a fake translator, the Korean publishing industry is facing another controversy, this time over AI-generated illustrations. According to Korean-language daily JoongAng Ilbo on Friday, novelist Kim Keum-hee has been embroiled in a dispute with Catholic Book, a publishing house affiliated with the Catholic Archdiocese of Seoul, over the use of AI-generated illustrations in her upcoming book of essays.",
+          "“Because the illustration looked so obviously AI-generated, I asked whether it had been made using AI,” she told the newspaper. “The publisher replied that AI had indeed been used to create it.",
+          "” Since making her literary debut in 2009, Kim has become known for works including “Your Document” and “Gyungae’s Heart. ” Her books have been..."
+        ],
+        "words": [
+          "author",
+          "disputes",
+          "publisher"
+        ],
+        "question": "What is the main point of this story?"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "label": "Saturday, December 12, 2026",
     "title": "Korea News Brief",
