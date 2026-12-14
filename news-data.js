@@ -1,5 +1,148 @@
 window.NEWS_ARCHIVE = [
   {
+    "date": "2026-12-14",
+    "label": "Monday, December 14, 2026",
+    "title": "Korea News Brief",
+    "primarySource": "https://world.kbs.co.kr/service/news_main.htm?lang=e",
+    "summary": "Today’s Korea news covers Korea, Politics, Economy. This free edition uses public news feeds, so it updates without paid API credits.",
+    "stories": [
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "BOK purchases 350 kg of domestically produced gold for 1st time",
+        "url": "https://www.koreatimes.co.kr/economy/20261214/bok-purchases-350-kg-of-domestically-produced-gold-for-1st-time?utm_source=rss",
+        "summary": "The Bank of Korea (BOK) said Monday it has purchased 350 kilograms of domestically produced gold for the first time, marking its first gold purchase in 13 years. The purchase raised the BOK's total gold holdings to 104.75 tons, while the newly acquired gold is set to be included in the country's foreign reserves after the transaction process is completed. The move came after the BOK established a partnership with local gold producer LS MnM Co., the Korea Exchange (KRX) and the Korea Securities Depository (KSD) in August. LS MnM, a copper smelting and refining company, is one of South Korea's two major gold producers, along with Korea Zinc Co. Both companies produce gold as a byproduct of copper, brass and zinc smelting. The two companies produce approximately 40 to 45 tons of gold annually and export about 10 percent of that amount, according to the BOK. Under the partnership, the BOK pu...",
+        "fullText": [
+          "The Bank of Korea (BOK) said Monday it has purchased 350 kilograms of domestically produced gold for the first time, marking its first gold purchase in 13 years. The purchase raised the BOK's total gold holdings to 104.",
+          "75 tons, while the newly acquired gold is set to be included in the country's foreign reserves after the transaction process is completed. The move came after the BOK established a partnership with local gold producer LS MnM Co.",
+          ", the Korea Exchange (KRX) and the Korea Securities Depository (KSD) in August. LS MnM, a copper smelting and refining company, is one of South Korea's two major gold producers, along with Korea Zinc Co.",
+          "Both companies produce gold as a byproduct of copper, brass and zinc smelting. The two companies produce approximately 40 to 45 tons of gold annually and export about 10 percent of that amount, according to the BOK.",
+          "Under the partnership, the BOK pu..."
+        ],
+        "words": [
+          "purchases",
+          "domestically",
+          "produced"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "Trump says he may veto defense spending bill if it restricts military action in Iran",
+        "url": "https://www.koreatimes.co.kr/world/20261214/trump-says-he-may-veto-defense-spending-bill-if-it-restricts-military-action-in-iran?utm_source=rss",
+        "summary": "DORAL, Florida — U.S. President Donald Trump said on Sunday he may veto a defense authorization bill if it were to include restrictions on the use of money for the war against Iran. This year's National Defense Authorization Act authorizes an unprecedented $1.15 trillion in military spending, an amount roughly equal to the annual GDP of Switzerland. Trump had appealed for a huge increase in the Pentagon budget. Democrats in the House of Representatives last week introduced an amendment to the defense bill that would bar funds for \"uses of military force\" in or against Iran without congressional authorization or a formal declaration of war. Asked about whether he would veto the legislation if it included such restrictions, Trump said he might. “Well, I think you'd have to because we may go offensive and just finish it all up,\" he said. Trump spoke to reporters at his Doral golf club at th...",
+        "fullText": [
+          "DORAL, Florida — U. S.",
+          "President Donald Trump said on Sunday he may veto a defense authorization bill if it were to include restrictions on the use of money for the war against Iran. This year's National Defense Authorization Act authorizes an unprecedented $1.",
+          "15 trillion in military spending, an amount roughly equal to the annual GDP of Switzerland. Trump had appealed for a huge increase in the Pentagon budget.",
+          "Democrats in the House of Representatives last week introduced an amendment to the defense bill that would bar funds for \"uses of military force\" in or against Iran without congressional authorization or a formal declaration of war. Asked about whether he would veto the legislation if it included such restrictions, Trump said he might.",
+          "“Well, I think you'd have to because we may go offensive and just finish it all up,\" he said. Trump spoke to reporters at his Doral golf club at th..."
+        ],
+        "words": [
+          "defense",
+          "spending",
+          "restricts"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Industry minister to meet Lutnick for trade talks",
+        "url": "https://www.koreatimes.co.kr/foreignaffairs/20261214/industry-minister-to-meet-lutnick-for-trade-talks?utm_source=rss",
+        "summary": "Korean Industry Minister Kim Jung-kwan will meet U.S. Commerce Secretary Howard Lutnick in Washington this week to discuss follow-up measures under Seoul's $350 billion investment pledge to the United States, the industry ministry said Monday. Kim is scheduled to meet Lutnick during a visit to Washington from Tuesday to Thursday to discuss the broader investment plan, according to the Ministry of Trade, Industry and Resources. The talks are also expected to cover tariff issues and ways to support the U.S. shipbuilding industry under Seoul's \"Make American Shipbuilding Great Again\" (MASGA) initiative, the ministry said. \"We have yet to finalize whether Kim will meet officials from the Office of the U.S. Trade Representative (USTR). We are coordinating schedules with officials from the Commerce Department and Congress,\" a ministry official said. Kim is scheduled to visit Japan on Friday af...",
+        "fullText": [
+          "Korean Industry Minister Kim Jung-kwan will meet U. S.",
+          "Commerce Secretary Howard Lutnick in Washington this week to discuss follow-up measures under Seoul's $350 billion investment pledge to the United States, the industry ministry said Monday. Kim is scheduled to meet Lutnick during a visit to Washington from Tuesday to Thursday to discuss the broader investment plan, according to the Ministry of Trade, Industry and Resources.",
+          "The talks are also expected to cover tariff issues and ways to support the U. S.",
+          "shipbuilding industry under Seoul's \"Make American Shipbuilding Great Again\" (MASGA) initiative, the ministry said. \"We have yet to finalize whether Kim will meet officials from the Office of the U.",
+          "S. Trade Representative (USTR).",
+          "We are coordinating schedules with officials from the Commerce Department and Congress,\" a ministry official said. Kim is scheduled to visit Japan on Friday af..."
+        ],
+        "words": [
+          "industry",
+          "minister",
+          "lutnick"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "Constitutional Court holds 1st formal meeting on chief justice's impeachment case",
+        "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20261214/constitutional-court-holds-1st-formal-meeting-on-chief-justices-impeachment-case?utm_source=rss",
+        "summary": "The Constitutional Court held its first formal meeting Monday to discuss the logistical details of Supreme Court Chief Justice Jo Hee-de's unprecedented impeachment trial. The meeting brought together all nine Constitutional Court justices — including three who had to cut short their business trips — to discuss the next steps after the National Assembly, led by the ruling Democratic Party of Korea (DPK), voted Thursday to impeach Jo. The DPK led the passage of the impeachment motion, citing six grounds, including Jo's alleged failure to take appropriate measures to protect judicial authority during former President Yoon Suk Yeol's failed martial law bid in 2024. Decisions expected to be made during Monday's meeting include which of the nine justices will be responsible for organizing the key arguments in the case, details of a research task force, and the date of the trial's first prepar...",
+        "fullText": [
+          "The Constitutional Court held its first formal meeting Monday to discuss the logistical details of Supreme Court Chief Justice Jo Hee-de's unprecedented impeachment trial. The meeting brought together all nine Constitutional Court justices — including three who had to cut short their business trips — to discuss the next steps after the National Assembly, led by the ruling Democratic Party of Korea (DPK), voted Thursday to impeach Jo.",
+          "The DPK led the passage of the impeachment motion, citing six grounds, including Jo's alleged failure to take appropriate measures to protect judicial authority during former President Yoon Suk Yeol's failed martial law bid in 2024. Decisions expected to be made during Monday's meeting include which of the nine justices will be responsible for organizing the key arguments in the case, details of a research task force, and the date of the trial's first prepar..."
+        ],
+        "words": [
+          "constitutional",
+          "formal",
+          "meeting"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Economy",
+        "source": "The Korea Times",
+        "title": "Korea's business community opposes ruling party's push to raise retirement age",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261214/koreas-business-community-opposes-ruling-partys-push-to-raise-retirement-age?utm_source=rss",
+        "summary": "Korea’s six major business lobby groups on Monday issued a joint statement expressing their strong opposition to the ruling Democratic Party of Korea’s (DPK) push to raise the country’s statutory retirement age from 60 to 65. The Korea Enterprises Federation, the Korea Chamber of Commerce and Industry, the Federation of Korean Industries, the Korea International Trade Association, the Korea Federation of Small and Medium Enterprises and the Federation of Middle Market Enterprises of Korea held a joint press conference at the National Assembly in Seoul, arguing that the extension would reduce job opportunities for young people and deepen the divide in the labor market. “The business community so far has repeatedly warned that raising the statutory retirement age without wage system reform and other complementary measures would deprive young people of job opportunities and deepen the divid...",
+        "fullText": [
+          "Korea’s six major business lobby groups on Monday issued a joint statement expressing their strong opposition to the ruling Democratic Party of Korea’s (DPK) push to raise the country’s statutory retirement age from 60 to 65. The Korea Enterprises Federation, the Korea Chamber of Commerce and Industry, the Federation of Korean Industries, the Korea International Trade Association, the Korea Federation of Small and Medium Enterprises and the Federation of Middle Market Enterprises of Korea held a joint press conference at the National Assembly in Seoul, arguing that the extension would reduce job opportunities for young people and deepen the divide in the labor market.",
+          "“The business community so far has repeatedly warned that raising the statutory retirement age without wage system reform and other complementary measures would deprive young people of job opportunities and deepen the divid..."
+        ],
+        "words": [
+          "business",
+          "community",
+          "opposes"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "Jo impeachment tests ruling party's appeal to young voters",
+        "url": "https://www.koreatimes.co.kr/southkorea/politics/20261214/jo-impeachment-tests-ruling-partys-appeal-to-young-voters?utm_source=rss",
+        "summary": "University students are speaking out against the National Assembly's impeachment of Supreme Court Chief Justice Jo Hee-de as a new poll shows support for the ruling Democratic Party of Korea (DPK) remains low among young voters. Political observers say the backlash over the impeachment adds to frustration with the party over infighting and recent policy decisions. Support for the DPK fell to 31.5 percent in the second week of December from 32.2 percent a week earlier, according to a Realmeter survey commissioned by Asia Business Daily. It was the party’s lowest level since the second week of January 2022, when its support stood at 31.3 percent. The poll surveyed 1,012 adults nationwide on Thursday and Friday. The Assembly passed the impeachment motion after polling ended on the first day. Among respondents aged 18 to 29, support for the DPK slipped from 21.8 percent to 20.2 percent, putt...",
+        "fullText": [
+          "University students are speaking out against the National Assembly's impeachment of Supreme Court Chief Justice Jo Hee-de as a new poll shows support for the ruling Democratic Party of Korea (DPK) remains low among young voters. Political observers say the backlash over the impeachment adds to frustration with the party over infighting and recent policy decisions.",
+          "Support for the DPK fell to 31. 5 percent in the second week of December from 32.",
+          "2 percent a week earlier, according to a Realmeter survey commissioned by Asia Business Daily. It was the party’s lowest level since the second week of January 2022, when its support stood at 31.",
+          "3 percent. The poll surveyed 1,012 adults nationwide on Thursday and Friday.",
+          "The Assembly passed the impeachment motion after polling ended on the first day. Among respondents aged 18 to 29, support for the DPK slipped from 21.",
+          "8 percent to 20. 2 percent, putt..."
+        ],
+        "words": [
+          "impeachment",
+          "ruling",
+          "appeal"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Seoul ranks 5th in global competitiveness: annual index",
+        "url": "https://www.koreatimes.co.kr/southkorea/20261214/seoul-ranks-5th-in-global-competitiveness-annual-index?utm_source=rss",
+        "summary": "Seoul has ranked among the world's top five cities for the first time in an annual global city competitiveness index released by a Japanese research institute, trailing London, Tokyo, New York and Paris, the city government said Monday. In the 2026 Global Power City Index (GPCI), published by the Tokyo-based Mori Memorial Foundation's Institute for Urban Strategies, Korea's capital ranked fifth among 48 major cities worldwide. The foundation attributed Seoul's rise to improvements in key indicators such as top-ranked universities and the number of international conferences hosted. Seoul achieved its highest-ever rankings in three of the index's six categories since the GPCI's launch in 2008: third in research and development (R&D), sixth in cultural interaction and ninth in environment. R&D, a traditional strength for Seoul, climbed from fifth last year to third this year, surpassing Tok...",
+        "fullText": [
+          "Seoul has ranked among the world's top five cities for the first time in an annual global city competitiveness index released by a Japanese research institute, trailing London, Tokyo, New York and Paris, the city government said Monday. In the 2026 Global Power City Index (GPCI), published by the Tokyo-based Mori Memorial Foundation's Institute for Urban Strategies, Korea's capital ranked fifth among 48 major cities worldwide.",
+          "The foundation attributed Seoul's rise to improvements in key indicators such as top-ranked universities and the number of international conferences hosted. Seoul achieved its highest-ever rankings in three of the index's six categories since the GPCI's launch in 2008: third in research and development (R&D), sixth in cultural interaction and ninth in environment.",
+          "R&D, a traditional strength for Seoul, climbed from fifth last year to third this year, surpassing Tok..."
+        ],
+        "words": [
+          "global",
+          "competitiveness",
+          "annual"
+        ],
+        "question": "What is the main point of this story?"
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "label": "Sunday, December 13, 2026",
     "title": "Korea News Brief",
