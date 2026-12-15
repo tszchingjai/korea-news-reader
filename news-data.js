@@ -1,5 +1,138 @@
 window.NEWS_ARCHIVE = [
   {
+    "date": "2026-12-16",
+    "label": "Wednesday, December 16, 2026",
+    "title": "Korea News Brief",
+    "primarySource": "https://world.kbs.co.kr/service/news_main.htm?lang=e",
+    "summary": "Today’s Korea news covers Korea, Domestic, Politics, Sports. This free edition uses public news feeds, so it updates without paid API credits.",
+    "stories": [
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Beyond K-pop and instant noodles: Author explores philosophy of 'rice, soup and sides'",
+        "url": "https://www.koreatimes.co.kr/lifestyle/travel-food/20261216/beyond-k-pop-and-instant-noodles-author-explores-philosophy-of-rice-soup-and-sides?utm_source=rss",
+        "summary": "\"It's refreshing.\" That is how world-renowned chef Edward Lee, a runner-up on Season 1 of the Netflix cooking competition show \"Culinary Class Wars,\" summed up his thoughts after reading a single book. He said it finally solved the mystery of why Koreans describe foods with extremely hot broth as \"refreshing.\" Chef Lee Dong-jun, from the show's second season, echoed the praise, saying, \"This book finally helped me understand the grammar of the Korean dining table.\" Surprisingly, the person who answered these lingering questions for top culinary professionals is not a chef but a humanities scholar. Hong Dae-sun, who previously explored the correlation between the Korean Peninsula's geographical environment and the Korean temperament in his book, \"The Birth of Koreans,\" has now turned his gaze to the Korean dining table. The Hankook Ilbo recently sat down with Hong, who just published \"Ric...",
+        "fullText": [
+          "\"It's refreshing. \" That is how world-renowned chef Edward Lee, a runner-up on Season 1 of the Netflix cooking competition show \"Culinary Class Wars,\" summed up his thoughts after reading a single book.",
+          "He said it finally solved the mystery of why Koreans describe foods with extremely hot broth as \"refreshing. \" Chef Lee Dong-jun, from the show's second season, echoed the praise, saying, \"This book finally helped me understand the grammar of the Korean dining table.",
+          "\" Surprisingly, the person who answered these lingering questions for top culinary professionals is not a chef but a humanities scholar. Hong Dae-sun, who previously explored the correlation between the Korean Peninsula's geographical environment and the Korean temperament in his book, \"The Birth of Koreans,\" has now turned his gaze to the Korean dining table.",
+          "The Hankook Ilbo recently sat down with Hong, who just published \"Ric..."
+        ],
+        "words": [
+          "beyond",
+          "instant",
+          "noodles"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Domestic",
+        "source": "KBS World",
+        "title": "Seoul Bankruptcy Court Judges Oppose Chief Justice's Impeachment Motion",
+        "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206221",
+        "summary": "[Domestic] : Judges affiliated with the Seoul Bankruptcy Court opposed the ruling bloc's push to impeach Supreme Court Chief Justice Jo Hee-de. A joint opinion adopted on Tuesday after a meeting of the court's judges expressed deep regret over the parliamentary passage of Jo's impeachment motion, and ... [more...]",
+        "fullText": [
+          "[Domestic] : Judges affiliated with the Seoul Bankruptcy Court opposed the ruling bloc's push to impeach Supreme Court Chief Justice Jo Hee-de. A joint opinion adopted on Tuesday after a meeting of the court's judges expressed deep regret over the parliamentary passage of Jo's impeachment motion, and ...",
+          "[more... ]"
+        ],
+        "words": [
+          "bankruptcy",
+          "judges",
+          "oppose"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "KBS World",
+        "title": "Lee Holds Talks with Leaders of Italy, Poland on Margins of G20 Summit in Miami",
+        "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206220",
+        "summary": "[Politics] : President Lee Jae Myung held talks with the leaders of Italy and Poland on the margins of the Group of 20 summit in Miami, seeking cooperation to support South Korean businesses operating across Europe. In a post on social media after meeting Italian Prime Minister Giorgia Meloni on Monday, local time, Lee ... [more...]",
+        "fullText": [
+          "[Politics] : President Lee Jae Myung held talks with the leaders of Italy and Poland on the margins of the Group of 20 summit in Miami, seeking cooperation to support South Korean businesses operating across Europe. In a post on social media after meeting Italian Prime Minister Giorgia Meloni on Monday, local time, Lee ...",
+          "[more... ]"
+        ],
+        "words": [
+          "leaders",
+          "poland",
+          "margins"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Domestic",
+        "source": "KBS World",
+        "title": "Rain, Snow Forecast throughout Country until Thursday",
+        "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206219",
+        "summary": "[Domestic] : Overcast skies are in the forecast nationwide, with rain expected throughout the country. The Korea Meteorological Administration says rain will likely be seen in the eastern areas of South Chungcheong Province and the southeastern cities of Busan and Ulsan until Tuesday night, and until early Wednesday ... [more...]",
+        "fullText": [
+          "[Domestic] : Overcast skies are in the forecast nationwide, with rain expected throughout the country. The Korea Meteorological Administration says rain will likely be seen in the eastern areas of South Chungcheong Province and the southeastern cities of Busan and Ulsan until Tuesday night, and until early Wednesday ...",
+          "[more... ]"
+        ],
+        "words": [
+          "forecast",
+          "throughout",
+          "country"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Sports",
+        "source": "KBS World",
+        "title": "Legendary Pitcher Choi Dong-won Inducted into Korean Sports Heroes",
+        "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206218",
+        "summary": "[Sports] : The late Choi Dong-won, often called the \"Immortal Pitcher\" of South Korean baseball, was inducted into Korean Sports Heroes, a Hall of Fame run by the Korean Sport & Olympic Committee. The committee on Tuesday inducted the late legendary sportsman, the first baseball player to receive the honor, ... [more...]",
+        "fullText": [
+          "[Sports] : The late Choi Dong-won, often called the \"Immortal Pitcher\" of South Korean baseball, was inducted into Korean Sports Heroes, a Hall of Fame run by the Korean Sport & Olympic Committee. The committee on Tuesday inducted the late legendary sportsman, the first baseball player to receive the honor, ...",
+          "[more... ]"
+        ],
+        "words": [
+          "legendary",
+          "pitcher",
+          "dong-won"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Domestic",
+        "source": "KBS World",
+        "title": "1 Dead, 2 Injured after Bus Rams into Vehicles in Seoul's Yeongdeungpo District",
+        "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206217",
+        "summary": "[Domestic] : An intra-city bus crashed into vehicles at an intersection in Seoul's Yeongdeungpo District on Tuesday, killing one person and injuring two others. Police said the bus collided with a van near a fresh produce market at around 1:15 p.m., before ramming into an SUV and a motorcycle. In the process, three ... [more...]",
+        "fullText": [
+          "[Domestic] : An intra-city bus crashed into vehicles at an intersection in Seoul's Yeongdeungpo District on Tuesday, killing one person and injuring two others. Police said the bus collided with a van near a fresh produce market at around 1:15 p.",
+          "m. , before ramming into an SUV and a motorcycle.",
+          "In the process, three ... [more...",
+          "]"
+        ],
+        "words": [
+          "injured",
+          "vehicles",
+          "yeongdeungpo"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Domestic",
+        "source": "KBS World",
+        "title": "Top Court to Rule Dec. 24 in Ex-President Yoon’s Free Polling Case",
+        "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206216",
+        "summary": "[Domestic] : The Supreme Court is set to rule next week on allegations that former President Yoon Suk Yeol violated the Political Funds Act by receiving free polling from political operative Myung Tae-kyun. According to sources in the legal community on Tuesday, the top court will deliver its verdict at 11 a.m. on ... [more...]",
+        "fullText": [
+          "[Domestic] : The Supreme Court is set to rule next week on allegations that former President Yoon Suk Yeol violated the Political Funds Act by receiving free polling from political operative Myung Tae-kyun. According to sources in the legal community on Tuesday, the top court will deliver its verdict at 11 a.",
+          "m. on ...",
+          "[more... ]"
+        ],
+        "words": [
+          "ex-president",
+          "polling",
+          "domestic"
+        ],
+        "question": "What is the main point of this story?"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "label": "Monday, December 14, 2026",
     "title": "Korea News Brief",
