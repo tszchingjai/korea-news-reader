@@ -1,5 +1,152 @@
 window.NEWS_ARCHIVE = [
   {
+    "date": "2026-12-17",
+    "label": "Thursday, December 17, 2026",
+    "title": "Korea News Brief",
+    "primarySource": "https://world.kbs.co.kr/service/news_main.htm?lang=e",
+    "summary": "Today’s Korea news covers Korea, Weather, Politics, Economy. This free edition uses public news feeds, so it updates without paid API credits.",
+    "stories": [
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "TWS caps 2026 with wave of global K-pop honors",
+        "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261217/tws-caps-2026-with-wave-of-global-k-pop-honors?utm_source=rss",
+        "summary": "TWS is closing out 2026 with critical acclaim from international music publications, strong year-end chart performance and a growing collection of awards, underscoring the group's expanding presence in global K-pop. The British magazine Dazed included “Call My Name,” the title track from TWS' second single album, “TO US,” in its “The 20 Best K-pop Songs of 2026” list, praising the song for finding depth without sacrificing the group's youthful brightness and portraying the enduring bond between artists and fans. U.S. publication Stardust also selected “You, You,” the lead track from TWS' fifth mini-album, “NO TRAGEDY,” for its “The 26 Best K-pop Songs of 2026” roundup, describing the song as a showcase for the group's confident delivery and its catchy, house-influenced production. The recognition extends beyond this year's releases, with “OVERDRIVE,” the title track of the group's fourth...",
+        "fullText": [
+          "TWS is closing out 2026 with critical acclaim from international music publications, strong year-end chart performance and a growing collection of awards, underscoring the group's expanding presence in global K-pop. The British magazine Dazed included “Call My Name,” the title track from TWS' second single album, “TO US,” in its “The 20 Best K-pop Songs of 2026” list, praising the song for finding depth without sacrificing the group's youthful brightness and portraying the enduring bond between artists and fans.",
+          "U. S.",
+          "publication Stardust also selected “You, You,” the lead track from TWS' fifth mini-album, “NO TRAGEDY,” for its “The 26 Best K-pop Songs of 2026” roundup, describing the song as a showcase for the group's confident delivery and its catchy, house-influenced production. The recognition extends beyond this year's releases, with “OVERDRIVE,” the title track of the group's fourth..."
+        ],
+        "words": [
+          "global",
+          "honors",
+          "closing"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Weather",
+        "source": "The Korea Times",
+        "title": "California police chase uncovers more than $200 mil. worth of stolen Nvidia chips",
+        "url": "https://www.koreatimes.co.kr/world/20261217/california-police-chase-uncovers-more-than-200-mil-worth-of-stolen-nvidia-chips?utm_source=rss",
+        "summary": "LOS ANGELES — A freeway chase involving a tractor-trailer in Southern California netted an estimated $200 million in stolen Nvidia computing chips, marking the latest major theft near one of the nation's biggest cargo hubs, police said. Investigators are trying to determine whether the heist near Los Angeles was part of a wider scheme and who else may have been involved. Officers in Ontario, California, pulled over the big rig on a freeway a week ago after it was reported stolen from a truck stop, police said Tuesday. The investigation led to a second stolen truck and so far has resulted in two arrests. Authorities have not said what type of chips were stolen. Prices vary widely and can reach as much as hundreds of thousands of dollars for a single chip. Nvidia is the dominant maker of computer chips used to train and run artificial intelligence models. U.S.-led restrictions have barred...",
+        "fullText": [
+          "LOS ANGELES — A freeway chase involving a tractor-trailer in Southern California netted an estimated $200 million in stolen Nvidia computing chips, marking the latest major theft near one of the nation's biggest cargo hubs, police said. Investigators are trying to determine whether the heist near Los Angeles was part of a wider scheme and who else may have been involved.",
+          "Officers in Ontario, California, pulled over the big rig on a freeway a week ago after it was reported stolen from a truck stop, police said Tuesday. The investigation led to a second stolen truck and so far has resulted in two arrests.",
+          "Authorities have not said what type of chips were stolen. Prices vary widely and can reach as much as hundreds of thousands of dollars for a single chip.",
+          "Nvidia is the dominant maker of computer chips used to train and run artificial intelligence models. U.",
+          "S. -led restrictions have barred..."
+        ],
+        "words": [
+          "california",
+          "police",
+          "uncovers"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "Cliff-hanger vote by Philippine senators to oust or acquit VP Duterte will have far-reaching impact",
+        "url": "https://www.koreatimes.co.kr/world/20261217/cliff-hanger-vote-by-philippine-senators-to-oust-or-acquit-vp-duterte-will-have-far-reaching-impact?utm_source=rss",
+        "summary": "MANILA, Philippines — Philippine senators, acting as impeachment trial judges, will vote Thursday to acquit or convict Vice President Sara Duterte for alleged unexplained wealth in a cliff-hanger verdict that’s expected to be closely watched, including by Washington and Beijing. Government troops have been placed on full alert in metropolitan Manila and more than 3,500 anti-riot police were deployed in the Senate, the venue of the afternoon voting, and other areas where anti- and pro-Duterte protesters will hold rallies. The outcome is crucial for the Philippines’ political future because the 48-year-old former city mayor and daughter of former President Rodrigo Duterte has said she will seek the presidency in 2028 . Duterte is regarded as a front-runner, but if convicted, she will be removed from her position and could be permanently barred from public office. She faces a separate crimi...",
+        "fullText": [
+          "MANILA, Philippines — Philippine senators, acting as impeachment trial judges, will vote Thursday to acquit or convict Vice President Sara Duterte for alleged unexplained wealth in a cliff-hanger verdict that’s expected to be closely watched, including by Washington and Beijing. Government troops have been placed on full alert in metropolitan Manila and more than 3,500 anti-riot police were deployed in the Senate, the venue of the afternoon voting, and other areas where anti- and pro-Duterte protesters will hold rallies.",
+          "The outcome is crucial for the Philippines’ political future because the 48-year-old former city mayor and daughter of former President Rodrigo Duterte has said she will seek the presidency in 2028 . Duterte is regarded as a front-runner, but if convicted, she will be removed from her position and could be permanently barred from public office.",
+          "She faces a separate crimi..."
+        ],
+        "words": [
+          "cliff-hanger",
+          "philippine",
+          "senators"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "Lee says Korea, Peru expanding cooperation into energy, science, defense industry",
+        "url": "https://www.koreatimes.co.kr/foreignaffairs/others/20261217/lee-says-korea-peru-expanding-cooperation-into-energy-science-defense-industry?utm_source=rss",
+        "summary": "Korean President Lee Jae Myung on Wednesday highlighted growing cooperation with Peru, saying the two countries are expanding their partnership into the energy, science and defense industries. Lee made the remarks during a meeting with members of the 1,000-strong Korean community in Peru on the first day of his two-day official visit. The Korean president is set to hold his first bilateral summit with Peruvian President Keiko Fujimori on Thursday. Lee said Peru is the only country in Central and South America with which Korea has established a comprehensive strategic partnership. \"Since signing a free trade agreement in 2011, the two countries have significantly broadened the scope of their cooperation to include the minerals, energy, science and technology, and defense industries,\" he told the meeting. The president also highlighted the growing popularity of Korean culture in Peru. \"Tod...",
+        "fullText": [
+          "Korean President Lee Jae Myung on Wednesday highlighted growing cooperation with Peru, saying the two countries are expanding their partnership into the energy, science and defense industries. Lee made the remarks during a meeting with members of the 1,000-strong Korean community in Peru on the first day of his two-day official visit.",
+          "The Korean president is set to hold his first bilateral summit with Peruvian President Keiko Fujimori on Thursday. Lee said Peru is the only country in Central and South America with which Korea has established a comprehensive strategic partnership.",
+          "\"Since signing a free trade agreement in 2011, the two countries have significantly broadened the scope of their cooperation to include the minerals, energy, science and technology, and defense industries,\" he told the meeting. The president also highlighted the growing popularity of Korean culture in Peru.",
+          "\"Tod..."
+        ],
+        "words": [
+          "expanding",
+          "cooperation",
+          "energy"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Economy",
+        "source": "The Korea Times",
+        "title": "Seoul stocks open sharply higher on revived hopes for AI trade",
+        "url": "https://www.koreatimes.co.kr/economy/20261217/seoul-stocks-open-sharply-higher-on-revived-hopes-for-ai-trade?utm_source=rss",
+        "summary": "Seoul stocks opened sharply higher Thursday, as sentiment improved around artificial intelligence (AI) trade, notably semiconductors. After opening over 3 percent higher, the benchmark Korea Composite Stock Price Index (KOSPI) advanced 78.17 points, or 1.55 percent, to 5,117.86, as of 9:15 a.m. Overnight, major U.S. stock indexes closed sharply higher amid expectations that the United States may be open to export more chips to China, following a meeting between President Donald Trump and Chinese leader Xi Jinping. The S&P 500 added 1.17 percent, while the tech-heavy Nasdaq strengthened 1.48 percent. China's foreign ministry said the two sides agreed to \"cooperate in the chip sector for mutual benefit,\" without elaborating further. Further boosting sentiment was the latest deal between Apple and Micron Technologies. The iPhone manufacturer said it plans to commit $8.5 billion to buy Ameri...",
+        "fullText": [
+          "Seoul stocks opened sharply higher Thursday, as sentiment improved around artificial intelligence (AI) trade, notably semiconductors. After opening over 3 percent higher, the benchmark Korea Composite Stock Price Index (KOSPI) advanced 78.",
+          "17 points, or 1. 55 percent, to 5,117.",
+          "86, as of 9:15 a. m.",
+          "Overnight, major U. S.",
+          "stock indexes closed sharply higher amid expectations that the United States may be open to export more chips to China, following a meeting between President Donald Trump and Chinese leader Xi Jinping. The S&P 500 added 1.",
+          "17 percent, while the tech-heavy Nasdaq strengthened 1. 48 percent.",
+          "China's foreign ministry said the two sides agreed to \"cooperate in the chip sector for mutual benefit,\" without elaborating further. Further boosting sentiment was the latest deal between Apple and Micron Technologies.",
+          "The iPhone manufacturer said it plans to commit $8. 5 billion to buy Ameri..."
+        ],
+        "words": [
+          "stocks",
+          "sharply",
+          "higher"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Economy",
+        "source": "The Korea Times",
+        "title": "Credit Fed Chair Kevin Warsh for defying Donald Trump's interest-rate bluster",
+        "url": "https://www.koreatimes.co.kr/opinion/20261217/credit-fed-chair-kevin-warsh-for-defying-donald-trumps-interest-rate-bluster?utm_source=rss",
+        "summary": "President Donald Trump went to great trouble to appoint Kevin Warsh as chairman of the Federal Reserve. Unhappy with previous Chair Jerome Powell, Trump’s Justice Department took the remarkable step of opening a criminal investigation into Powell’s handling of renovations of the Fed’s Washington, D.C., headquarters in a transparent effort to pressure Powell into resigning. It didn’t work. Still, Powell’s term ended in May and Trump’s nominee Warsh became the 17th chair of the Federal Reserve. The president made no secret of his hope that Warsh would reverse the Powell Fed’s campaign to attack persistent inflation by raising interest rates. As if there was any other solution. Ratings agencies, economists and market watchers, not to mention lawmakers on Capitol Hill, worried Warsh would try to move the Fed in directions Trump favors. Those aren’t subtle. Trump, like most presidents, wants...",
+        "fullText": [
+          "President Donald Trump went to great trouble to appoint Kevin Warsh as chairman of the Federal Reserve. Unhappy with previous Chair Jerome Powell, Trump’s Justice Department took the remarkable step of opening a criminal investigation into Powell’s handling of renovations of the Fed’s Washington, D.",
+          "C. , headquarters in a transparent effort to pressure Powell into resigning.",
+          "It didn’t work. Still, Powell’s term ended in May and Trump’s nominee Warsh became the 17th chair of the Federal Reserve.",
+          "The president made no secret of his hope that Warsh would reverse the Powell Fed’s campaign to attack persistent inflation by raising interest rates. As if there was any other solution.",
+          "Ratings agencies, economists and market watchers, not to mention lawmakers on Capitol Hill, worried Warsh would try to move the Fed in directions Trump favors. Those aren’t subtle.",
+          "Trump, like most presidents, wants..."
+        ],
+        "words": [
+          "credit",
+          "defying",
+          "donald"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Economy",
+        "source": "The Korea Times",
+        "title": "The moral case for ending the war in Ukraine",
+        "url": "https://www.koreatimes.co.kr/opinion/20261217/the-moral-case-for-ending-the-war-in-ukraine?utm_source=rss",
+        "summary": "Many outside Russia struggle to understand why so many Russians appear to support the assault on Ukraine. Part of the answer, I think, lies in a century of ideological confrontation, recurring isolation and resentment over Russia’s standing in the world. Under Soviet rule and after the Soviet collapse, confrontation alternated with engagement. The experience of exclusion, reinforced by economic hardship and limits on political freedom at home, kept alive a desire for restored respect and international standing. I saw a different possibility up close. Working with one of the deputy ministers of economy in Moscow, I took part in the economic opening of Russia that ran from the late 1990s into the mid-2010s. The negotiations and changes I witnessed gave us hope for a more open and prosperous Russia. I remember sitting with colleagues in a Kremlin dining hall in the summer of 1998 when we he...",
+        "fullText": [
+          "Many outside Russia struggle to understand why so many Russians appear to support the assault on Ukraine. Part of the answer, I think, lies in a century of ideological confrontation, recurring isolation and resentment over Russia’s standing in the world.",
+          "Under Soviet rule and after the Soviet collapse, confrontation alternated with engagement. The experience of exclusion, reinforced by economic hardship and limits on political freedom at home, kept alive a desire for restored respect and international standing.",
+          "I saw a different possibility up close. Working with one of the deputy ministers of economy in Moscow, I took part in the economic opening of Russia that ran from the late 1990s into the mid-2010s.",
+          "The negotiations and changes I witnessed gave us hope for a more open and prosperous Russia. I remember sitting with colleagues in a Kremlin dining hall in the summer of 1998 when we he..."
+        ],
+        "words": [
+          "ending",
+          "ukraine",
+          "outside"
+        ],
+        "question": "What is the main point of this story?"
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "label": "Wednesday, December 16, 2026",
     "title": "Korea News Brief",
