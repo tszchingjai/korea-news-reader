@@ -1,5 +1,151 @@
 window.NEWS_ARCHIVE = [
   {
+    "date": "2026-12-18",
+    "label": "Friday, December 18, 2026",
+    "title": "Korea News Brief",
+    "primarySource": "https://world.kbs.co.kr/service/news_main.htm?lang=e",
+    "summary": "Today’s Korea news covers Politics, Korea, Economy, Inter-Korea. This free edition uses public news feeds, so it updates without paid API credits.",
+    "stories": [
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "Ukraine's Zelenskyy speaks to new Israeli PM Eisenkot",
+        "url": "https://www.koreatimes.co.kr/world/20261218/ukraines-zelenskyy-speaks-to-new-israeli-pm-eisenkot?utm_source=rss",
+        "summary": "Ukrainian President Volodymyr Zelenskyy said he had a good first conversation with new Israeli Prime Minister Gadi Eisenkot on Thursday and that strong nations should work together on security issues. Zelenskyy, writing on X, said Eisenkot's background as a former military chief of staff meant he had \"a very good understanding of what is happening in Ukraine, the challenges we deal with and the security capabilities we have gained through the development of our defences.\" \"Strong countries should cooperate, especially in the field of security,\" he said. Eisenkot's predecessor, Benjamin Netanyahu, sought to maintain good relations with both Zelenskyy and Russian President Vladimir Putin. Ukraine has used its capabilities in countering Iranian-designed drones in more than 4-1/2 years of war with Russia to offer its expertise to several Middle Eastern countries.",
+        "fullText": [
+          "Ukrainian President Volodymyr Zelenskyy said he had a good first conversation with new Israeli Prime Minister Gadi Eisenkot on Thursday and that strong nations should work together on security issues. Zelenskyy, writing on X, said Eisenkot's background as a former military chief of staff meant he had \"a very good understanding of what is happening in Ukraine, the challenges we deal with and the security capabilities we have gained through the development of our defences.",
+          "\" \"Strong countries should cooperate, especially in the field of security,\" he said. Eisenkot's predecessor, Benjamin Netanyahu, sought to maintain good relations with both Zelenskyy and Russian President Vladimir Putin.",
+          "Ukraine has used its capabilities in countering Iranian-designed drones in more than 4-1/2 years of war with Russia to offer its expertise to several Middle Eastern countries."
+        ],
+        "words": [
+          "ukraine",
+          "zelenskyy",
+          "speaks"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Blue Jays announce signings of 2 Korean prospects",
+        "url": "https://www.koreatimes.co.kr/sports/20261218/blue-jays-announce-signings-of-2-korean-prospects?utm_source=rss",
+        "summary": "The Toronto Blue Jays have announced their signings of two Korean pitching prospects. The Blue Jays said Wednesday (local time) they had signed nine international free agents, including Korean right-handers Kwon Si-woo and Cho Woo-jin. The Blue Jays also signed players coming out of Taiwan, Mexico, the Netherlands and the Dominican Republic. Kwon's signing had first been announced in September, when he received a signing bonus of $330,000. It turned out to be the second-largest amount in this group of nine players, behind only the right-hander Jackson Miller, who signed for $412,500. Cho signed for $10,000. Kwon, 18, pitched to a 1.96 ERA and a 1-3 record in 12 appearances this year for Jangchung High School in Seoul. He struck out 60 batters and walked 22 in 46 innings and did not surrender a home run. Kwon is the second pitcher out of Jangchung to sign with the Blue Jays in two years,...",
+        "fullText": [
+          "The Toronto Blue Jays have announced their signings of two Korean pitching prospects. The Blue Jays said Wednesday (local time) they had signed nine international free agents, including Korean right-handers Kwon Si-woo and Cho Woo-jin.",
+          "The Blue Jays also signed players coming out of Taiwan, Mexico, the Netherlands and the Dominican Republic. Kwon's signing had first been announced in September, when he received a signing bonus of $330,000.",
+          "It turned out to be the second-largest amount in this group of nine players, behind only the right-hander Jackson Miller, who signed for $412,500. Cho signed for $10,000.",
+          "Kwon, 18, pitched to a 1. 96 ERA and a 1-3 record in 12 appearances this year for Jangchung High School in Seoul.",
+          "He struck out 60 batters and walked 22 in 46 innings and did not surrender a home run. Kwon is the second pitcher out of Jangchung to sign with the Blue Jays in two years,..."
+        ],
+        "words": [
+          "announce",
+          "signings",
+          "prospects"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Economy",
+        "source": "The Korea Times",
+        "title": "Seoul shares open lower on Micron's downbeat sales outlook",
+        "url": "https://www.koreatimes.co.kr/economy/20261218/seoul-shares-open-lower-on-microns-downbeat-sales-outlook?utm_source=rss",
+        "summary": "Korean stocks turned slightly higher Friday after a weak opening as chipmaker Micron Technology's sales outlook failed to meet market expectations. After opening 0.16 percent lower, the benchmark Korea Composite Stock Price Index (KOSPI) added 17.05 points, or 0.33 percent, to 5,170.71 as of 9:15 a.m. Overnight U.S. stocks finished higher as investors scooped up artificial intelligence (AI)-related shares, with a series of financing deals and technology partnerships among major AI companies boosting investor sentiment. The Dow Jones Industrial Average rose 2.21 percent, the S&P 500 gained 3.19 percent, and the Nasdaq composite jumped 4.14 percent. The PHLX semiconductor index jumped 8.7 percent. In particular, Nvidia surged 11.9 percent, and Micron jumped 7.24 percent before announcing its better-than-expected quarterly results. Micron, the largest memory chipmaker in the United States,...",
+        "fullText": [
+          "Korean stocks turned slightly higher Friday after a weak opening as chipmaker Micron Technology's sales outlook failed to meet market expectations. After opening 0.",
+          "16 percent lower, the benchmark Korea Composite Stock Price Index (KOSPI) added 17. 05 points, or 0.",
+          "33 percent, to 5,170. 71 as of 9:15 a.",
+          "m. Overnight U.",
+          "S. stocks finished higher as investors scooped up artificial intelligence (AI)-related shares, with a series of financing deals and technology partnerships among major AI companies boosting investor sentiment.",
+          "The Dow Jones Industrial Average rose 2. 21 percent, the S&P 500 gained 3.",
+          "19 percent, and the Nasdaq composite jumped 4. 14 percent.",
+          "The PHLX semiconductor index jumped 8. 7 percent.",
+          "In particular, Nvidia surged 11. 9 percent, and Micron jumped 7.",
+          "24 percent before announcing its better-than-expected quarterly results. Micron, the largest memory chipmaker in the United States,..."
+        ],
+        "words": [
+          "shares",
+          "micron",
+          "downbeat"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "A day of Republican defiance exposes the limits of Trump's power",
+        "url": "https://www.koreatimes.co.kr/world/20261218/a-day-of-republican-defiance-exposes-the-limits-of-trumps-power?utm_source=rss",
+        "summary": "WASHINGTON — President Donald Trump spent years bending Republicans to his will. But two rebukes on Capitol Hill on Thursday laid bare his weakening grip on the party and the limits of his power with two years left in office. Republicans joined Democrats in overwhelmingly voting to override Trump's veto of legislation involving convicted sex offender Jeffrey Epstein, a rare act by Congress and the first override of Trump's second term. Lawmakers from both parties also subjected Commerce Secretary Howard Lutnick, one of Trump's closest allies, to a relentless grilling over the Nvidia chip scandal. The split-screen drama underscored how dramatically the power dynamics in Washington have shifted since Democrats trounced Republicans in November's midterm elections. With Trump's political influence diminished and the race to succeed him in 2028 beginning to take shape, Republicans showed a ne...",
+        "fullText": [
+          "WASHINGTON — President Donald Trump spent years bending Republicans to his will. But two rebukes on Capitol Hill on Thursday laid bare his weakening grip on the party and the limits of his power with two years left in office.",
+          "Republicans joined Democrats in overwhelmingly voting to override Trump's veto of legislation involving convicted sex offender Jeffrey Epstein, a rare act by Congress and the first override of Trump's second term. Lawmakers from both parties also subjected Commerce Secretary Howard Lutnick, one of Trump's closest allies, to a relentless grilling over the Nvidia chip scandal.",
+          "The split-screen drama underscored how dramatically the power dynamics in Washington have shifted since Democrats trounced Republicans in November's midterm elections. With Trump's political influence diminished and the race to succeed him in 2028 beginning to take shape, Republicans showed a ne..."
+        ],
+        "words": [
+          "republican",
+          "defiance",
+          "exposes"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say",
+        "url": "https://www.koreatimes.co.kr/world/20261218/trump-envoy-witkoff-stalls-wrongful-detention-designations-for-americans-in-russia-sources-say?utm_source=rss",
+        "summary": "WASHINGTON — U.S. President Donald Trump's special envoy Steve Witkoff has been stalling wrongful detention designations of Americans jailed in Russia, according to three people familiar with the matter, as he presses Moscow to negotiate an end to its war in Ukraine. Witkoff is holding up the designations — which boost U.S. efforts to free detainees — out of concern that such action could anger Moscow and make it less willing to cooperate in his peace effort, said the people, who spoke on condition of anonymity. White House spokeswoman Anna Kelly called the Reuters report \"totally false\" on Thursday. Russian President Vladimir Putin has shown little sign of softening his stance on a deal. More than a year after Witkoff and Jared Kushner, Trump’s son-in-law, began working on a peace plan, the Russian leader has stuck to demands that include Ukraine surrendering land his forces do not hold...",
+        "fullText": [
+          "WASHINGTON — U. S.",
+          "President Donald Trump's special envoy Steve Witkoff has been stalling wrongful detention designations of Americans jailed in Russia, according to three people familiar with the matter, as he presses Moscow to negotiate an end to its war in Ukraine. Witkoff is holding up the designations — which boost U.",
+          "S. efforts to free detainees — out of concern that such action could anger Moscow and make it less willing to cooperate in his peace effort, said the people, who spoke on condition of anonymity.",
+          "White House spokeswoman Anna Kelly called the Reuters report \"totally false\" on Thursday. Russian President Vladimir Putin has shown little sign of softening his stance on a deal.",
+          "More than a year after Witkoff and Jared Kushner, Trump’s son-in-law, began working on a peace plan, the Russian leader has stuck to demands that include Ukraine surrendering land his forces do not hold..."
+        ],
+        "words": [
+          "witkoff",
+          "stalls",
+          "wrongful"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Inter-Korea",
+        "source": "The Korea Times",
+        "title": "N. Korea's Kim pays tribute to late father at family mausoleum on death anniv.",
+        "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261218/n-koreas-kim-pays-tribute-to-late-father-at-family-mausoleum-on-death-anniv?utm_source=rss",
+        "summary": "North Korean leader Kim Jong-un has paid his respects to the late former leader and his father, Kim Jong-il, at the family mausoleum on the 15th anniversary of his death, state media said Friday. Kim visited the Kumsusan Palace of the Sun in Pyongyang the previous day and paid \"high tribute\" to the late leader, the Korean Central News Agency (KCNA) said. He was accompanied by senior officials of the Central Committee of North Korea's ruling Workers' Party of Korea, the standing committee of the Supreme People's Assembly, as well as military leadership personnel. The incumbent leader bowed before the hall where his father lies, \"praying for his immortality,\" the KCNA said. \"All the participants hardened their solemn will to remain more intensely loyal to the ideology and leadership of comrade Kim Jong-un, who is ushering in a new era of the comprehensive development of socialism true to t...",
+        "fullText": [
+          "North Korean leader Kim Jong-un has paid his respects to the late former leader and his father, Kim Jong-il, at the family mausoleum on the 15th anniversary of his death, state media said Friday. Kim visited the Kumsusan Palace of the Sun in Pyongyang the previous day and paid \"high tribute\" to the late leader, the Korean Central News Agency (KCNA) said.",
+          "He was accompanied by senior officials of the Central Committee of North Korea's ruling Workers' Party of Korea, the standing committee of the Supreme People's Assembly, as well as military leadership personnel. The incumbent leader bowed before the hall where his father lies, \"praying for his immortality,\" the KCNA said.",
+          "\"All the participants hardened their solemn will to remain more intensely loyal to the ideology and leadership of comrade Kim Jong-un, who is ushering in a new era of the comprehensive development of socialism true to t..."
+        ],
+        "words": [
+          "tribute",
+          "father",
+          "family"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "Lee pledges support for Peru's naval modernization",
+        "url": "https://www.koreatimes.co.kr/foreignaffairs/20261218/lee-pledges-support-for-perus-naval-modernization?utm_source=rss",
+        "summary": "LIMA — President Lee Jae Myung pledged Korea’s unwavering support for strengthening Peru’s naval capabilities and enhancing the competitiveness of its defense industry during a visit to the Callao naval base, Thursday (local time). Accompanied by Peruvian President Keiko Fujimori, Lee celebrated the delivery of two landing support vessels jointly built by HD Hyundai Heavy Industries and Peru’s state-run naval shipyard SIMA to the Peruvian Navy, Monday. “A strong navy, or the ability to defend the seas, comes from the ability to build ships,” Lee said. “As a global shipbuilding powerhouse, Korea can contribute significantly to developing Peru’s naval capabilities and enhancing the competitiveness of its defense industry through the technology and experience it has accumulated.” Lee described the two vessels, Chimbote and Talara, as symbols of friendship between the two countries, noting t...",
+        "fullText": [
+          "LIMA — President Lee Jae Myung pledged Korea’s unwavering support for strengthening Peru’s naval capabilities and enhancing the competitiveness of its defense industry during a visit to the Callao naval base, Thursday (local time). Accompanied by Peruvian President Keiko Fujimori, Lee celebrated the delivery of two landing support vessels jointly built by HD Hyundai Heavy Industries and Peru’s state-run naval shipyard SIMA to the Peruvian Navy, Monday.",
+          "“A strong navy, or the ability to defend the seas, comes from the ability to build ships,” Lee said. “As a global shipbuilding powerhouse, Korea can contribute significantly to developing Peru’s naval capabilities and enhancing the competitiveness of its defense industry through the technology and experience it has accumulated.",
+          "” Lee described the two vessels, Chimbote and Talara, as symbols of friendship between the two countries, noting t..."
+        ],
+        "words": [
+          "pledges",
+          "support",
+          "modernization"
+        ],
+        "question": "What is the main point of this story?"
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "label": "Thursday, December 17, 2026",
     "title": "Korea News Brief",
