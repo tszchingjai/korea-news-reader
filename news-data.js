@@ -1,5 +1,149 @@
 window.NEWS_ARCHIVE = [
   {
+    "date": "2026-12-19",
+    "label": "Saturday, December 19, 2026",
+    "title": "Korea News Brief",
+    "primarySource": "https://world.kbs.co.kr/service/news_main.htm?lang=e",
+    "summary": "Today’s Korea news covers Inter-Korea, Politics, Economy, Korea. This free edition uses public news feeds, so it updates without paid API credits.",
+    "stories": [
+      {
+        "category": "Inter-Korea",
+        "source": "The Korea Times",
+        "title": "N. Korea denounces UN human rights resolution as 'political provocation'",
+        "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261219/n-korea-denounces-un-human-rights-resolution-as-political-provocation?utm_source=rss",
+        "summary": "North Korea on Saturday denounced the latest U.N. resolution condemning its human rights situation as a politically motivated move aimed at undermining its sovereignty, accusing the United States and European countries of double standards. According to the Korean Central News Agency (KCNA), a spokesperson for the North's foreign ministry made such assertions in a released statement, following the U.N. General Assembly's adoption of a resolution Wednesday (U.S. time) condemning the North's systematic and widespread human rights violations. \"The 'human rights resolution' the dishonest forces have invented against the DPRK on an annual basis is nothing but the most politically motivated plot-breeding document aimed at tarnishing the dignified image of our state and justifying their hostile policy toward it,\" the statement said. The resolution was a \"serious violation of the dignity and sove...",
+        "fullText": [
+          "North Korea on Saturday denounced the latest U. N.",
+          "resolution condemning its human rights situation as a politically motivated move aimed at undermining its sovereignty, accusing the United States and European countries of double standards. According to the Korean Central News Agency (KCNA), a spokesperson for the North's foreign ministry made such assertions in a released statement, following the U.",
+          "N. General Assembly's adoption of a resolution Wednesday (U.",
+          "S. time) condemning the North's systematic and widespread human rights violations.",
+          "\"The 'human rights resolution' the dishonest forces have invented against the DPRK on an annual basis is nothing but the most politically motivated plot-breeding document aimed at tarnishing the dignified image of our state and justifying their hostile policy toward it,\" the statement said. The resolution was a \"serious violation of the dignity and sove..."
+        ],
+        "words": [
+          "denounces",
+          "rights",
+          "resolution"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Inter-Korea",
+        "source": "The Korea Times",
+        "title": "N. Korean leader presides over key party meeting to set 2027 policy direction: state media",
+        "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261219/n-korean-leader-presides-over-key-party-meeting-to-set-2027-policy-direction-state-media?utm_source=rss",
+        "summary": "North Korean leader Kim Jong-un has presided over a key ruling party meeting in Pyongyang to set the direction of the country's state and party affairs for next year, state media reported Saturday. The third enlarged plenary meeting of the ninth central committee of the Workers' Party of Korea was convened Friday, with senior party, government and military officials in attendance, according to the Korean Central News Agency (KCNA). \"The enlarged plenary meeting will discuss and confirm the orientation of the party and state work in 2027 after examining the report on the implementation of the party and state policies in 2026,\" the report said. Other agenda items included measures to ensure the \"stable and solid development\" of the party through a stronger system of discipline, as well as steps to improve the protection of people with disabilities, strengthen the functions and role of law...",
+        "fullText": [
+          "North Korean leader Kim Jong-un has presided over a key ruling party meeting in Pyongyang to set the direction of the country's state and party affairs for next year, state media reported Saturday. The third enlarged plenary meeting of the ninth central committee of the Workers' Party of Korea was convened Friday, with senior party, government and military officials in attendance, according to the Korean Central News Agency (KCNA).",
+          "\"The enlarged plenary meeting will discuss and confirm the orientation of the party and state work in 2027 after examining the report on the implementation of the party and state policies in 2026,\" the report said. Other agenda items included measures to ensure the \"stable and solid development\" of the party through a stronger system of discipline, as well as steps to improve the protection of people with disabilities, strengthen the functions and role of law..."
+        ],
+        "words": [
+          "leader",
+          "presides",
+          "meeting"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "Trump threatens to pull US troops from South Korea if no trade deal is reached",
+        "url": "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-threatens-to-pull-us-troops-from-south-korea-if-no-trade-deal-is-reached?utm_source=rss",
+        "summary": "U.S. President Donald Trump warned Friday (local time) that he could withdraw American troops from South Korea if the two countries fail to reach a deal on trade and military costs, citing what he described as a $90 billion U.S. trade deficit with the country, at the start of his summit with President Lee Jae Myung at Mar-a-Lago in Florida. Trump said he was working on a deal to keep U.S. troops in South Korea, claiming the country had received military protection essentially for free for years while running a large trade surplus with the U.S. Trump argued that Washington could not continue to bear the cost of protecting a wealthy country while running a large trade deficit with it. “Over the years, they ended up getting essentially free military — and massive deficits for the United States. So we have to get that straight,” Trump said. “We can’t do business with a country that’s going t...",
+        "fullText": [
+          "U. S.",
+          "President Donald Trump warned Friday (local time) that he could withdraw American troops from South Korea if the two countries fail to reach a deal on trade and military costs, citing what he described as a $90 billion U. S.",
+          "trade deficit with the country, at the start of his summit with President Lee Jae Myung at Mar-a-Lago in Florida. Trump said he was working on a deal to keep U.",
+          "S. troops in South Korea, claiming the country had received military protection essentially for free for years while running a large trade surplus with the U.",
+          "S. Trump argued that Washington could not continue to bear the cost of protecting a wealthy country while running a large trade deficit with it.",
+          "“Over the years, they ended up getting essentially free military — and massive deficits for the United States. So we have to get that straight,” Trump said.",
+          "“We can’t do business with a country that’s going t..."
+        ],
+        "words": [
+          "threatens",
+          "troops",
+          "reached"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Economy",
+        "source": "The Korea Times",
+        "title": "P&G Korea pivots to bet on people in AI era",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261219/pg-korea-pivots-to-bet-on-people-in-ai-era?utm_source=rss",
+        "summary": "Rohini Venkateswaran, who took the helm of P&G Korea in August, is still familiarizing herself with the country’s consumer market and Korean culture. With 22 years of experience at the global household product company and a career of leadership at regional offices in India, the United States and Dubai, she understands how to cope with different environments and set guidelines for local employees of different backgrounds. Artificial intelligence (AI), meanwhile, has further complicated her view towards corporate manpower. The technology has begun replacing workers while raising the bar for job-seekers as companies increasingly seek experienced workers with skills that go beyond what AI can offer. Korean companies are no exception, reducing the number of jobs for early-career professionals. But Venkateswaran is defying trends that seemingly value AI more than human input, maintaining the c...",
+        "fullText": [
+          "Rohini Venkateswaran, who took the helm of P&G Korea in August, is still familiarizing herself with the country’s consumer market and Korean culture. With 22 years of experience at the global household product company and a career of leadership at regional offices in India, the United States and Dubai, she understands how to cope with different environments and set guidelines for local employees of different backgrounds.",
+          "Artificial intelligence (AI), meanwhile, has further complicated her view towards corporate manpower. The technology has begun replacing workers while raising the bar for job-seekers as companies increasingly seek experienced workers with skills that go beyond what AI can offer.",
+          "Korean companies are no exception, reducing the number of jobs for early-career professionals. But Venkateswaran is defying trends that seemingly value AI more than human input, maintaining the c..."
+        ],
+        "words": [
+          "pivots",
+          "people",
+          "rohini"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "White House highlights S. Korean investment commitments ahead of Lee-Trump summit",
+        "url": "https://www.koreatimes.co.kr/foreignaffairs/20261219/white-house-highlights-s-korean-investment-commitments-ahead-of-lee-trump-summit?utm_source=rss",
+        "summary": "WASHINGTON — The White House on Friday highlighted South Korea's investment commitments in the United States, including those in the energy, semiconductor and shipbuilding sectors, ahead of a summit between Presidents Lee Jae Myung and Donald Trump. In a press release touting Trump's economic achievements through deals with South Korea, the White House reiterated Seoul's $350 billion investment commitment under a bilateral trade deal, saying Trump has secured investments to \"rebuild and expand critical industries\" in the United States. \"These investments expand the U.S. power supply needed for SI and strategic industries,\" the White House said, referring to super intelligence, or artificial intelligence. It also highlighted Samsung Electronics' recently announced additional chip investment of nearly $96 billion in Texas and Hanwha's $5 billion investment to expand its shipyard in Philade...",
+        "fullText": [
+          "WASHINGTON — The White House on Friday highlighted South Korea's investment commitments in the United States, including those in the energy, semiconductor and shipbuilding sectors, ahead of a summit between Presidents Lee Jae Myung and Donald Trump. In a press release touting Trump's economic achievements through deals with South Korea, the White House reiterated Seoul's $350 billion investment commitment under a bilateral trade deal, saying Trump has secured investments to \"rebuild and expand critical industries\" in the United States.",
+          "\"These investments expand the U. S.",
+          "power supply needed for SI and strategic industries,\" the White House said, referring to super intelligence, or artificial intelligence. It also highlighted Samsung Electronics' recently announced additional chip investment of nearly $96 billion in Texas and Hanwha's $5 billion investment to expand its shipyard in Philade..."
+        ],
+        "words": [
+          "highlights",
+          "investment",
+          "commitments"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Inter-Korea",
+        "source": "The Korea Times",
+        "title": "Trump says he may meet Kim Jong-un next year",
+        "url": "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-says-he-may-meet-kim-jong-un-next-year?utm_source=rss",
+        "summary": "U.S. President Donald Trump said Friday (local time) he may meet North Korean leader Kim Jong-un next year, speaking at the start of his summit with President Lee Jae Myung at Mar-a-Lago in Florida. \"I have a very good relationship with Kim Jong-un, and it's a very good thing. It's a very positive thing, and I guess a meeting is going to be scheduled sometime next year,\" Trump said. \"The fact that I get along so well with Kim Jong-un and President Xi is very good for South Korea,\" he said, referring to Chinese President Xi Jinping. The U.S. president added that he did not know where it might take place. He also said he hoped talks between Lee and Kim would take place as well. Asked by Trump whether there had been any dialogue between the two Koreas, Lee replied, “Not at all.” If a meeting between Washington and Pyongyang really takes place, it will be the first of its kind in Trump's sec...",
+        "fullText": [
+          "U. S.",
+          "President Donald Trump said Friday (local time) he may meet North Korean leader Kim Jong-un next year, speaking at the start of his summit with President Lee Jae Myung at Mar-a-Lago in Florida. \"I have a very good relationship with Kim Jong-un, and it's a very good thing.",
+          "It's a very positive thing, and I guess a meeting is going to be scheduled sometime next year,\" Trump said. \"The fact that I get along so well with Kim Jong-un and President Xi is very good for South Korea,\" he said, referring to Chinese President Xi Jinping.",
+          "The U. S.",
+          "president added that he did not know where it might take place. He also said he hoped talks between Lee and Kim would take place as well.",
+          "Asked by Trump whether there had been any dialogue between the two Koreas, Lee replied, “Not at all. ” If a meeting between Washington and Pyongyang really takes place, it will be the first of its kind in Trump's sec..."
+        ],
+        "words": [
+          "jong-un",
+          "president",
+          "donald"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices",
+        "url": "https://www.koreatimes.co.kr/world/20261219/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices?utm_source=rss",
+        "summary": "OpenAI on Friday said its researchers often could not tell what their own AI tools had decided while running experiments on their behalf, even on choices the researchers rated most important. The findings point to what could be a growing problem in the industry. As autonomous agents take on more of the work of building AI, machines may end up making more of the key decisions about the technology. In an internal survey, 94 researchers answered 540 multiple-choice questions about what Codex had done in one of their recent work sessions. Codex is OpenAI's AI tool for writing software. On questions about decisions they rated most important, researchers answered correctly 51 percent of the time when they attempted an answer, compared with 33 percent for a random guess. OpenAI noted that important results undergo additional checks. Excluding large automated jobs, the number of research design...",
+        "fullText": [
+          "OpenAI on Friday said its researchers often could not tell what their own AI tools had decided while running experiments on their behalf, even on choices the researchers rated most important. The findings point to what could be a growing problem in the industry.",
+          "As autonomous agents take on more of the work of building AI, machines may end up making more of the key decisions about the technology. In an internal survey, 94 researchers answered 540 multiple-choice questions about what Codex had done in one of their recent work sessions.",
+          "Codex is OpenAI's AI tool for writing software. On questions about decisions they rated most important, researchers answered correctly 51 percent of the time when they attempted an answer, compared with 33 percent for a random guess.",
+          "OpenAI noted that important results undergo additional checks. Excluding large automated jobs, the number of research design..."
+        ],
+        "words": [
+          "openai",
+          "researchers",
+          "decided"
+        ],
+        "question": "What is the main point of this story?"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "label": "Friday, December 18, 2026",
     "title": "Korea News Brief",
