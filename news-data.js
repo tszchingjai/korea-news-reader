@@ -1,5 +1,148 @@
 window.NEWS_ARCHIVE = [
   {
+    "date": "2026-12-20",
+    "label": "Sunday, December 20, 2026",
+    "title": "Korea News Brief",
+    "primarySource": "https://world.kbs.co.kr/service/news_main.htm?lang=e",
+    "summary": "Today’s Korea news covers Law, Inter-Korea, Korea, Weather, Economy. This free edition uses public news feeds, so it updates without paid API credits.",
+    "stories": [
+      {
+        "category": "Law",
+        "source": "The Korea Times",
+        "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+        "url": "https://www.koreatimes.co.kr/world/20261220/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office?utm_source=rss",
+        "summary": "TEL AVIV, Israel — Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens. For days, Israeli cities have seen scattered protests against Eisenkot’s government, with some participants shouting “Death to Arabs.” A historic turnout by Arab citizens in the Oct. 27 election helped oust previous Prime Minister Benjamin Netanyahu , who has encouraged the protests. He now leads the opposition. “What has been happening over the past week is a new and dangerous phenomenon. Mob attacks on innocent Arab citizens are not protest,” the minister of national security, Yair Golan, said on X shortly before the protest began. Police said 11 people were arrested The protest sp...",
+        "fullText": [
+          "TEL AVIV, Israel — Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens. For days, Israeli cities have seen scattered protests against Eisenkot’s government, with some participants shouting “Death to Arabs.",
+          "” A historic turnout by Arab citizens in the Oct. 27 election helped oust previous Prime Minister Benjamin Netanyahu , who has encouraged the protests.",
+          "He now leads the opposition. “What has been happening over the past week is a new and dangerous phenomenon.",
+          "Mob attacks on innocent Arab citizens are not protest,” the minister of national security, Yair Golan, said on X shortly before the protest began. Police said 11 people were arrested The protest sp..."
+        ],
+        "words": [
+          "thousands",
+          "gather",
+          "israel"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Inter-Korea",
+        "source": "The Korea Times",
+        "title": "N. Korea's key party meeting enters 2nd day, no mention yet of military, foreign policy",
+        "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261220/n-koreas-key-party-meeting-enters-2nd-day-no-mention-yet-of-military-foreign-policy?utm_source=rss",
+        "summary": "North Korea's ruling party has held a second day of its plenary meeting in Pyongyang, where leader Kim Jong-un delivered what state media called an \"important speech\" on the party's priorities for 2027, state media reported Sunday. The Third Enlarged Plenary Meeting of the Ninth Central Committee of the Workers' Party of Korea (WPK) entered its second day Saturday, the Korean Central News Agency (KCNA) said. Kim spoke on the direction of work in the coming year and urged the party to build the ability and potential to advance faster and more substantially, according to the report. He also addressed the tasks of strengthening the party, developing the state and drawing on the advantages of the socialist system, through the party's line of \"building discipline in the new era.\" The meeting is meant to review how party and state policies fared this year and set the course for the next year,...",
+        "fullText": [
+          "North Korea's ruling party has held a second day of its plenary meeting in Pyongyang, where leader Kim Jong-un delivered what state media called an \"important speech\" on the party's priorities for 2027, state media reported Sunday. The Third Enlarged Plenary Meeting of the Ninth Central Committee of the Workers' Party of Korea (WPK) entered its second day Saturday, the Korean Central News Agency (KCNA) said.",
+          "Kim spoke on the direction of work in the coming year and urged the party to build the ability and potential to advance faster and more substantially, according to the report. He also addressed the tasks of strengthening the party, developing the state and drawing on the advantages of the socialist system, through the party's line of \"building discipline in the new era.",
+          "\" The meeting is meant to review how party and state policies fared this year and set the course for the next year,..."
+        ],
+        "words": [
+          "meeting",
+          "enters",
+          "mention"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Priest-turned-civil servant pens memoir ahead of World Youth Day Seoul 2027",
+        "url": "https://www.koreatimes.co.kr/lifestyle/books/20261220/priest-turned-civil-servant-pens-memoir-ahead-of-world-youth-day-seoul-2027?utm_source=rss",
+        "summary": "“Nu-ri, what are you doing here?” The startled question came from a priest who spotted Kim Nu-ri at the Archdiocese of Seoul's headquarters in 2025, where priests had gathered to discuss preparations for the 2027 World Youth Day (WYD). Kim was there not as a priest, but as a government official assigned to help the Catholic Church organize the global youth gathering. The meeting also brought him familiar people, including a priest who had been his friend during his seminary days in Rome. Kim, an official at the Ministry of Culture, Sports and Tourism, was an ordained priest but left the priesthood in 2019. Now, he has returned to the Catholic community in a different capacity, helping prepare for one of the church's largest international gatherings. The bishop's question stayed with him. In his recently published essay collection, “Missing Rome, Missing Home More: From Priest to Civil Se...",
+        "fullText": [
+          "“Nu-ri, what are you doing here? ” The startled question came from a priest who spotted Kim Nu-ri at the Archdiocese of Seoul's headquarters in 2025, where priests had gathered to discuss preparations for the 2027 World Youth Day (WYD).",
+          "Kim was there not as a priest, but as a government official assigned to help the Catholic Church organize the global youth gathering. The meeting also brought him familiar people, including a priest who had been his friend during his seminary days in Rome.",
+          "Kim, an official at the Ministry of Culture, Sports and Tourism, was an ordained priest but left the priesthood in 2019. Now, he has returned to the Catholic community in a different capacity, helping prepare for one of the church's largest international gatherings.",
+          "The bishop's question stayed with him. In his recently published essay collection, “Missing Rome, Missing Home More: From Priest to Civil Se..."
+        ],
+        "words": [
+          "priest-turned-civil",
+          "servant",
+          "memoir"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Weather",
+        "source": "The Korea Times",
+        "title": "K-beauty showdown in Seongsu: Musinsa bets on indie brands, Olive Young on scale",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261220/k-beauty-showdown-in-seongsu-musinsa-bets-on-indie-brands-olive-young-on-scale?utm_source=rss",
+        "summary": "Exit 4 from Seongsu Station in Seoul leads to Olive Young N Seongsu in less than five minutes on foot. Inside the largest outlet of the largest K-beauty retailer in Korea, visitors find themselves in what amounts to a small-size beauty-focused department store instead of an average mortar-and-brick cosmetics shop. Its three floors, each filled with distinctive product categories and a staggeringly large selection of items, were physically spacious and unimaginably lively and crowded despite the rainy weather when this reporter visited on Wednesday. Given the sheer size of the flagship store, visitors may wonder where to begin. The first floor of Olive Young N Seongsu serves as a “trend fountain” where visitors can play games to win prizes and wander around booths decorated with flamboyant banners and constantly changing images on LED screens. Staging seasonal pop-ups and displaying items...",
+        "fullText": [
+          "Exit 4 from Seongsu Station in Seoul leads to Olive Young N Seongsu in less than five minutes on foot. Inside the largest outlet of the largest K-beauty retailer in Korea, visitors find themselves in what amounts to a small-size beauty-focused department store instead of an average mortar-and-brick cosmetics shop.",
+          "Its three floors, each filled with distinctive product categories and a staggeringly large selection of items, were physically spacious and unimaginably lively and crowded despite the rainy weather when this reporter visited on Wednesday. Given the sheer size of the flagship store, visitors may wonder where to begin.",
+          "The first floor of Olive Young N Seongsu serves as a “trend fountain” where visitors can play games to win prizes and wander around booths decorated with flamboyant banners and constantly changing images on LED screens. Staging seasonal pop-ups and displaying items..."
+        ],
+        "words": [
+          "k-beauty",
+          "showdown",
+          "seongsu"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Economy",
+        "source": "The Korea Times",
+        "title": "Korean carmakers brace for Chinese competition, tariff pressures in 2027: KIS",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261220/korean-carmakers-brace-for-chinese-competition-tariff-pressures-in-2027-kis?utm_source=rss",
+        "summary": "Korean automakers face a tougher business environment in 2027 as tariffs, sluggish demand and competition from low-cost Chinese rivals weigh on profits, even as their financial positions remain sound, according to Korea Investors Service (KIS). The credit rating agency rated the auto industry's 2027 outlook as \"unfavorable\" but maintained a \"stable\" credit outlook for both automakers and parts suppliers. It expects Hyundai Motor and affiliate Kia to finance rising investments through their strong cash-generating capacity and existing liquidity. KIS estimates global vehicle sales will fall 1.4 percent to 97.6 million units this year, as gains in Europe and emerging markets fail to offset declines in the United States and China. Sales are projected to edge up 0.4 percent to 98 million in 2027, with inflation, protectionist trade policies and high interest rates likely to limit the recovery...",
+        "fullText": [
+          "Korean automakers face a tougher business environment in 2027 as tariffs, sluggish demand and competition from low-cost Chinese rivals weigh on profits, even as their financial positions remain sound, according to Korea Investors Service (KIS). The credit rating agency rated the auto industry's 2027 outlook as \"unfavorable\" but maintained a \"stable\" credit outlook for both automakers and parts suppliers.",
+          "It expects Hyundai Motor and affiliate Kia to finance rising investments through their strong cash-generating capacity and existing liquidity. KIS estimates global vehicle sales will fall 1.",
+          "4 percent to 97. 6 million units this year, as gains in Europe and emerging markets fail to offset declines in the United States and China.",
+          "Sales are projected to edge up 0. 4 percent to 98 million in 2027, with inflation, protectionist trade policies and high interest rates likely to limit the recovery..."
+        ],
+        "words": [
+          "carmakers",
+          "chinese",
+          "competition"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Weather",
+        "source": "The Korea Times",
+        "title": "Why slow jogging is gaining increasing popularity for weight loss",
+        "url": "https://www.koreatimes.co.kr/lifestyle/20261220/why-slow-jogging-is-gaining-increasing-popularity-for-weight-loss?utm_source=rss",
+        "summary": "I was 37. As an exercise physiologist, I decided to use my own body as a test subject. My challenge was to complete a full marathon. I ran frequently and fast, subjecting myself to one grueling training session after another. My finishing time in my first full marathon was four hours, 11 minutes and one second. People said it was a decent result for a beginner, but I had no desire to run another one. The training had been too exhausting. About 10 years later, I had an opportunity to help develop a training program for an ekiden relay team. Ekiden is a long-distance relay race in which runners representing universities and other institutions compete for their respective regions. The most famous event, the Hakone Ekiden, involves 10 runners covering a total distance of approximately 210 kilometers. I joined the track team as a staff member and was surprised to observe the athletes' trainin...",
+        "fullText": [
+          "I was 37. As an exercise physiologist, I decided to use my own body as a test subject.",
+          "My challenge was to complete a full marathon. I ran frequently and fast, subjecting myself to one grueling training session after another.",
+          "My finishing time in my first full marathon was four hours, 11 minutes and one second. People said it was a decent result for a beginner, but I had no desire to run another one.",
+          "The training had been too exhausting. About 10 years later, I had an opportunity to help develop a training program for an ekiden relay team.",
+          "Ekiden is a long-distance relay race in which runners representing universities and other institutions compete for their respective regions. The most famous event, the Hakone Ekiden, involves 10 runners covering a total distance of approximately 210 kilometers.",
+          "I joined the track team as a staff member and was surprised to observe the athletes' trainin..."
+        ],
+        "words": [
+          "jogging",
+          "gaining",
+          "increasing"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Mother with dementia falls for apartment security guard — daughter feels sad, but grateful",
+        "url": "https://www.koreatimes.co.kr/lifestyle/books/20261220/mother-with-dementia-falls-for-apartment-security-guard-daughter-feels-sad-but-grateful?utm_source=rss",
+        "summary": "She was a daughter who said she did not love her mother. She was embarrassed by a mother who could not read or write, who remained poor despite working until her back was bent and who had become an expert at worrying about what others thought. As a women's studies scholar, translator and university professor, she left all the housework and caregiving to her mother without ever feeling grateful. She scolded her and made her lonely. Now, that same daughter has spent six years caring for her mother at home, tending to her every need, including cleaning up after her. It all began after her mother was diagnosed with dementia. This is the story of 90-year-old Park Sang-yeol and her 71-year-old daughter, Im Ok-hee. In a society where 1 million people are living with dementia, 2.77 million are unpaid family caregivers and single-person households account for 38 percent of households headed by pe...",
+        "fullText": [
+          "She was a daughter who said she did not love her mother. She was embarrassed by a mother who could not read or write, who remained poor despite working until her back was bent and who had become an expert at worrying about what others thought.",
+          "As a women's studies scholar, translator and university professor, she left all the housework and caregiving to her mother without ever feeling grateful. She scolded her and made her lonely.",
+          "Now, that same daughter has spent six years caring for her mother at home, tending to her every need, including cleaning up after her. It all began after her mother was diagnosed with dementia.",
+          "This is the story of 90-year-old Park Sang-yeol and her 71-year-old daughter, Im Ok-hee. In a society where 1 million people are living with dementia, 2.",
+          "77 million are unpaid family caregivers and single-person households account for 38 percent of households headed by pe..."
+        ],
+        "words": [
+          "mother",
+          "dementia",
+          "apartment"
+        ],
+        "question": "What is the main point of this story?"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "label": "Saturday, December 19, 2026",
     "title": "Korea News Brief",
