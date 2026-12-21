@@ -1,5 +1,152 @@
 window.NEWS_ARCHIVE = [
   {
+    "date": "2026-12-21",
+    "label": "Monday, December 21, 2026",
+    "title": "Korea News Brief",
+    "primarySource": "https://world.kbs.co.kr/service/news_main.htm?lang=e",
+    "summary": "Today’s Korea news covers Politics, Korea, Inter-Korea, Economy. This free edition uses public news feeds, so it updates without paid API credits.",
+    "stories": [
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "Constitutional Court set to hold full-bench deliberations amid Jo's impeachment trial",
+        "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20261221/constitutional-court-set-to-hold-full-bench-deliberations-amid-jos-impeachment-trial?utm_source=rss",
+        "summary": "The Constitutional Court was set Monday to hold full-bench deliberations amid expectations the unprecedented impeachment trial of Supreme Court Chief Justice Jo Hee-de will be formally discussed for the first time. The session is scheduled for 3 p.m. and will bring together all nine justices to deliberate on pending cases. A key focus of attention is whether Jo's case will be addressed as the court awaits his response to the National Assembly's impeachment resolution passed Dec. 10. The deadline to submit the response is Monday. The case has emerged as one of the biggest national controversies as the ruling Democratic Party has defended its passage of the impeachment motion against Jo as an exercise of justice, while the main opposition People Power Party and other critics have slammed it as political retaliation and a bid to shield President Lee Jae Myung from his legal troubles. In the...",
+        "fullText": [
+          "The Constitutional Court was set Monday to hold full-bench deliberations amid expectations the unprecedented impeachment trial of Supreme Court Chief Justice Jo Hee-de will be formally discussed for the first time. The session is scheduled for 3 p.",
+          "m. and will bring together all nine justices to deliberate on pending cases.",
+          "A key focus of attention is whether Jo's case will be addressed as the court awaits his response to the National Assembly's impeachment resolution passed Dec. 10.",
+          "The deadline to submit the response is Monday. The case has emerged as one of the biggest national controversies as the ruling Democratic Party has defended its passage of the impeachment motion against Jo as an exercise of justice, while the main opposition People Power Party and other critics have slammed it as political retaliation and a bid to shield President Lee Jae Myung from his legal troubles.",
+          "In the..."
+        ],
+        "words": [
+          "constitutional",
+          "full-bench",
+          "deliberations"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Exports up 83.5% in first 20 days of December",
+        "url": "https://www.koreatimes.co.kr/economy/20261221/exports-up-835-in-first-20-days-of-december?utm_source=rss",
+        "summary": "Korea's exports jumped 83.5 percent from a year earlier during the first 20 days of December, data showed Monday. Outbound shipments reached $78.9 billion in the Dec. 1-20 period, according to the data from the Korea Customs Service. Imports went up 27.8 percent year-on-year to $50.1 billion over the cited period, resulting in a trade surplus of $28.8 billion.",
+        "fullText": [
+          "Korea's exports jumped 83. 5 percent from a year earlier during the first 20 days of December, data showed Monday.",
+          "Outbound shipments reached $78. 9 billion in the Dec.",
+          "1-20 period, according to the data from the Korea Customs Service. Imports went up 27.",
+          "8 percent year-on-year to $50. 1 billion over the cited period, resulting in a trade surplus of $28.",
+          "8 billion."
+        ],
+        "words": [
+          "exports",
+          "december",
+          "jumped"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Inter-Korea",
+        "source": "The Korea Times",
+        "title": "N. Korea holds key party meeting for 3rd day, to deliberate draft decisions",
+        "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261221/n-korea-holds-key-party-meeting-for-3rd-day-to-deliberate-draft-decisions?utm_source=rss",
+        "summary": "North Korea's ruling Workers' Party of Korea (WPK) has held its key year-end meeting for the third day, with plans for final deliberations on draft decisions for ratification, state media reported Monday. The Third Enlarged Plenary Meeting of the WPK's central committee entered its third day Sunday for discussions on state and party policies for 2027, according to the Korean Central News Agency (KCNA). \"Sector-specific consultative meetings were held to take scientific and meticulous measures for implementing the party and state policies for 2027,\" it reported, noting the party's politburo guided the meetings. The meetings will amend and supplement draft decisions based on the discussions before they are submitted to the politburo for deliberation. An enlarged politburo meeting, led by North Korean leader Kim Jong-un, will take place Monday, to deliberate on the draft decisions for ratif...",
+        "fullText": [
+          "North Korea's ruling Workers' Party of Korea (WPK) has held its key year-end meeting for the third day, with plans for final deliberations on draft decisions for ratification, state media reported Monday. The Third Enlarged Plenary Meeting of the WPK's central committee entered its third day Sunday for discussions on state and party policies for 2027, according to the Korean Central News Agency (KCNA).",
+          "\"Sector-specific consultative meetings were held to take scientific and meticulous measures for implementing the party and state policies for 2027,\" it reported, noting the party's politburo guided the meetings. The meetings will amend and supplement draft decisions based on the discussions before they are submitted to the politburo for deliberation.",
+          "An enlarged politburo meeting, led by North Korean leader Kim Jong-un, will take place Monday, to deliberate on the draft decisions for ratif..."
+        ],
+        "words": [
+          "meeting",
+          "deliberate",
+          "decisions"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Economy",
+        "source": "The Korea Times",
+        "title": "Seoul shares open sharply higher on tech gains",
+        "url": "https://www.koreatimes.co.kr/economy/20261221/seoul-shares-open-sharply-higher-on-tech-gains?utm_source=rss",
+        "summary": "South Korean stocks started sharply higher Monday, driven by strong gains in semiconductor shares. The benchmark Korea Composite Stock Price Index (KOSPI) added 62.46 points, or 1.21 percent, to 5,212.94 at the opening bell. This comes as U.S. stocks closed higher last Friday. The Dow Jones Industrial Average climbed 1.2 percent, the S&P 500 rose 1.5 percent and the Nasdaq composite gained 1.9 percent.",
+        "fullText": [
+          "South Korean stocks started sharply higher Monday, driven by strong gains in semiconductor shares. The benchmark Korea Composite Stock Price Index (KOSPI) added 62.",
+          "46 points, or 1. 21 percent, to 5,212.",
+          "94 at the opening bell. This comes as U.",
+          "S. stocks closed higher last Friday.",
+          "The Dow Jones Industrial Average climbed 1. 2 percent, the S&P 500 rose 1.",
+          "5 percent and the Nasdaq composite gained 1. 9 percent."
+        ],
+        "words": [
+          "shares",
+          "sharply",
+          "higher"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "My unforgettable years in Seoul, 1963-76",
+        "url": "https://www.koreatimes.co.kr/opinion/20261221/my-unforgettable-years-in-seoul-1963-76?utm_source=rss",
+        "summary": "Looking back on my life, it is clear that my 13-year (1973-76) adventure in Seoul was the highlight. As an advertising pioneer and CBS News radio correspondent, the energy level was high and constant. I was a big fish in a little pond, and the work was singularly rewarding. Like Forrest Gump, I found myself at unlikely but significant events. When I separated from the U.S. Army in 1964 and could legally wear civilian clothes, I ran a little ad in the Korea Times. My mention of Yale University, advertising, and the Peace Corps brought forth several responses leading to a summer position in Pusan with the Bishop of Busan, assisting with his fundraising program run by Father Aloysius Schwartz. Little did I know that my boss was later to be nominated for beatification. He was already so successful that trans-Pacific mail ships were scheduled to accommodate his huge direct mail dumps to prosp...",
+        "fullText": [
+          "Looking back on my life, it is clear that my 13-year (1973-76) adventure in Seoul was the highlight. As an advertising pioneer and CBS News radio correspondent, the energy level was high and constant.",
+          "I was a big fish in a little pond, and the work was singularly rewarding. Like Forrest Gump, I found myself at unlikely but significant events.",
+          "When I separated from the U. S.",
+          "Army in 1964 and could legally wear civilian clothes, I ran a little ad in the Korea Times. My mention of Yale University, advertising, and the Peace Corps brought forth several responses leading to a summer position in Pusan with the Bishop of Busan, assisting with his fundraising program run by Father Aloysius Schwartz.",
+          "Little did I know that my boss was later to be nominated for beatification. He was already so successful that trans-Pacific mail ships were scheduled to accommodate his huge direct mail dumps to prosp..."
+        ],
+        "words": [
+          "unforgettable",
+          "looking",
+          "adventure"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Samsung Display's QD-OLED earns UL Solutions verification for color performance",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261221/samsung-displays-qd-oled-earns-ul-solutions-verification-for-color-performance?utm_source=rss",
+        "summary": "Samsung Display said Monday that its quantum dot organic light-emitting diode (QD-OLED) panels for TVs and monitors have received QuantumChroma verification from global safety science company UL Solutions, recognizing their strong color performance. The verification evaluates four aspects of color performance: color luminance, color volume, color consistency and color uniformity. Samsung Display said its QD-OLED panels exceeded the required standards in all four categories. QD-OLED showed particularly strong performance in color luminance, which measures the brightness of individual red, green and blue (RGB) colors. Unlike white OLED (WOLED), which uses an additional white subpixel to boost brightness, QD-OLED uses quantum dots to convert blue OLED light into pure red and green light. This allows it to produce brighter images without sacrificing color vividness. This advantage is particu...",
+        "fullText": [
+          "Samsung Display said Monday that its quantum dot organic light-emitting diode (QD-OLED) panels for TVs and monitors have received QuantumChroma verification from global safety science company UL Solutions, recognizing their strong color performance. The verification evaluates four aspects of color performance: color luminance, color volume, color consistency and color uniformity.",
+          "Samsung Display said its QD-OLED panels exceeded the required standards in all four categories. QD-OLED showed particularly strong performance in color luminance, which measures the brightness of individual red, green and blue (RGB) colors.",
+          "Unlike white OLED (WOLED), which uses an additional white subpixel to boost brightness, QD-OLED uses quantum dots to convert blue OLED light into pure red and green light. This allows it to produce brighter images without sacrificing color vividness.",
+          "This advantage is particu..."
+        ],
+        "words": [
+          "samsung",
+          "display",
+          "qd-oled"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "Lee returns home after visits to US, Peru",
+        "url": "https://www.koreatimes.co.kr/southkorea/politics/20261221/lee-returns-home-after-visits-to-us-peru?utm_source=rss",
+        "summary": "President Lee Jae Myung returned home Monday from visits to the United States and Peru, where he held summits with the U.S. and Peruvian leaders. Following his participation in the Group of 20 summit in Miami last Monday and Tuesday, Lee paid a two-day official visit to Peru and held a summit with Peruvian President Keiko Fujimori. Lee then returned to the U.S. for a summit with U.S. President Donald Trump on Friday at his Mar-a-Lago resort in Florida, where the two leaders broadly agreed to accelerate bilateral consultations on key security issues.",
+        "fullText": [
+          "President Lee Jae Myung returned home Monday from visits to the United States and Peru, where he held summits with the U. S.",
+          "and Peruvian leaders. Following his participation in the Group of 20 summit in Miami last Monday and Tuesday, Lee paid a two-day official visit to Peru and held a summit with Peruvian President Keiko Fujimori.",
+          "Lee then returned to the U. S.",
+          "for a summit with U. S.",
+          "President Donald Trump on Friday at his Mar-a-Lago resort in Florida, where the two leaders broadly agreed to accelerate bilateral consultations on key security issues."
+        ],
+        "words": [
+          "returns",
+          "visits",
+          "president"
+        ],
+        "question": "What is the main point of this story?"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "label": "Sunday, December 20, 2026",
     "title": "Korea News Brief",
