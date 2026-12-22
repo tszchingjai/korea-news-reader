@@ -1,5 +1,145 @@
 window.NEWS_ARCHIVE = [
   {
+    "date": "2026-12-22",
+    "label": "Tuesday, December 22, 2026",
+    "title": "Korea News Brief",
+    "primarySource": "https://world.kbs.co.kr/service/news_main.htm?lang=e",
+    "summary": "Today’s Korea news covers Politics, Korea, Economy. This free edition uses public news feeds, so it updates without paid API credits.",
+    "stories": [
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "Lee says criticizing gov't over foreign tensions hurts national interest",
+        "url": "https://www.koreatimes.co.kr/economy/20261222/lee-says-criticizing-govt-over-foreign-tensions-hurts-national-interest?utm_source=rss",
+        "summary": "President Lee Jae Myung rejected criticism that his administration has been subjected to unfair demands from other countries Tuesday, saying such attacks are not in the national interest. “Taking issue with and attacking the government by asking, ‘Why is there conflict?’ or ‘Why were you subjected to unfair demands?’ is by no means in the national interest,” Lee said while presiding over a Cabinet meeting at Cheong Wa Dae. Although Lee did not explicitly mention U.S. President Donald Trump, his remarks were widely seen as a response to criticism over the outcome of their summit at the Mar-a-Lago resort in Florida on Friday (local time) Critics have argued that Seoul returned from the summit with a list of demands from Washington while failing to make sufficient headway on its own priorities.",
+        "fullText": [
+          "President Lee Jae Myung rejected criticism that his administration has been subjected to unfair demands from other countries Tuesday, saying such attacks are not in the national interest. “Taking issue with and attacking the government by asking, ‘Why is there conflict?",
+          "’ or ‘Why were you subjected to unfair demands? ’ is by no means in the national interest,” Lee said while presiding over a Cabinet meeting at Cheong Wa Dae.",
+          "Although Lee did not explicitly mention U. S.",
+          "President Donald Trump, his remarks were widely seen as a response to criticism over the outcome of their summit at the Mar-a-Lago resort in Florida on Friday (local time) Critics have argued that Seoul returned from the summit with a list of demands from Washington while failing to make sufficient headway on its own priorities."
+        ],
+        "words": [
+          "criticizing",
+          "foreign",
+          "tensions"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "5 Japanese companies recognized for promoting K-content in Japan",
+        "url": "https://www.koreatimes.co.kr/lifestyle/people-events/20261222/5-japanese-companies-recognized-for-promoting-k-content-in-japan?utm_source=rss",
+        "summary": "Five Japanese companies have been recognized for helping Korean entertainment expand its reach in Japan, reflecting a growing partnership that is moving beyond content distribution into joint production, investment and intellectual property development. The Korea Creative Content Agency (KOCCA) and the Korean Cultural Center in Japan held the ninth KoCoLo Awards 2026 ceremony on Dec. 15 at KOCCA CKL Tokyo in Tokyo's Toranomon district, drawing about 140 industry representatives, buyers and journalists. This year's recipients were KDDI, TV Osaka, Nippon TV Network Corp., Bandai and LINE Digital Frontier, recognized for their contributions to expanding Korean films, television dramas, webtoons and character businesses in Japan. KDDI was honored for distributing Korean films through its KDDI Pictures label, including \"Project Y,\" \"It's Okay!\" and \"What If We.\" TV Osaka received recognition...",
+        "fullText": [
+          "Five Japanese companies have been recognized for helping Korean entertainment expand its reach in Japan, reflecting a growing partnership that is moving beyond content distribution into joint production, investment and intellectual property development. The Korea Creative Content Agency (KOCCA) and the Korean Cultural Center in Japan held the ninth KoCoLo Awards 2026 ceremony on Dec.",
+          "15 at KOCCA CKL Tokyo in Tokyo's Toranomon district, drawing about 140 industry representatives, buyers and journalists. This year's recipients were KDDI, TV Osaka, Nippon TV Network Corp.",
+          ", Bandai and LINE Digital Frontier, recognized for their contributions to expanding Korean films, television dramas, webtoons and character businesses in Japan. KDDI was honored for distributing Korean films through its KDDI Pictures label, including \"Project Y,\" \"It's Okay!",
+          "\" and \"What If We. \" TV Osaka received recognition..."
+        ],
+        "words": [
+          "japanese",
+          "companies",
+          "recognized"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "National Palace Museum revamps online platform with virtual palace tours",
+        "url": "https://www.koreatimes.co.kr/lifestyle/koreanheritage/20261222/national-palace-museum-revamps-online-platform-with-virtual-palace-tours?utm_source=rss",
+        "summary": "The National Palace Museum of Korea has revamped its online platform to let users explore royal palaces in virtual reality and play games based on royal artifacts, the museum said Tuesday. The platform, called Digital Gogung, now offers 12 programs under four themes: artifacts, games, learning and palace exploration. \"Gogung\" means \"old palace\" in Korean. The museum, in central Seoul, specializes in the royal culture of the 1392-1910 Joseon Dynasty. In the palace section, users can take virtual tours of three sites in Seoul. They are Geunjeongjeon, the throne hall of Gyeongbok Palace; the rear garden of Changdeok Palace, where kings rested; and Seokjojeon, a Western-style stone building at Deoksu Palace that symbolizes Korea's early modernization. One new program, \"Taejeongtaese,\" presents artifacts linked to Joseon's 27 kings as digital cards. The title comes from a mnemonic Korean stud...",
+        "fullText": [
+          "The National Palace Museum of Korea has revamped its online platform to let users explore royal palaces in virtual reality and play games based on royal artifacts, the museum said Tuesday. The platform, called Digital Gogung, now offers 12 programs under four themes: artifacts, games, learning and palace exploration.",
+          "\"Gogung\" means \"old palace\" in Korean. The museum, in central Seoul, specializes in the royal culture of the 1392-1910 Joseon Dynasty.",
+          "In the palace section, users can take virtual tours of three sites in Seoul. They are Geunjeongjeon, the throne hall of Gyeongbok Palace; the rear garden of Changdeok Palace, where kings rested; and Seokjojeon, a Western-style stone building at Deoksu Palace that symbolizes Korea's early modernization.",
+          "One new program, \"Taejeongtaese,\" presents artifacts linked to Joseon's 27 kings as digital cards. The title comes from a mnemonic Korean stud..."
+        ],
+        "words": [
+          "national",
+          "palace",
+          "museum"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Ceragem reimagines home as personalized wellness destination at CES 2027",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261222/ceragem-reimagines-home-as-personalized-wellness-destination-at-ces-2027?utm_source=rss",
+        "summary": "Ceragem is betting that the future of health care begins at home, unveiling an expanded vision of artificial intelligence (AI)-powered living spaces at CES 2027 that turns personalized wellness into a subscription service. The Korean health care company said Tuesday it will participate in CES for the fourth consecutive year, presenting its upgraded AI Wellness Home at the global technology exhibition scheduled for Jan. 6-9 in Las Vegas. Under the theme \"Subscribe to Your Wellness Space,\" Ceragem plans to demonstrate how homes can adapt to residents' health conditions, lifestyles and changing needs by connecting health care products, personalized services and interior design. Rather than focusing primarily on automating household appliances, the concept places human health at the center of the living environment, extending the company's vision of homes functioning as integrated health man...",
+        "fullText": [
+          "Ceragem is betting that the future of health care begins at home, unveiling an expanded vision of artificial intelligence (AI)-powered living spaces at CES 2027 that turns personalized wellness into a subscription service. The Korean health care company said Tuesday it will participate in CES for the fourth consecutive year, presenting its upgraded AI Wellness Home at the global technology exhibition scheduled for Jan.",
+          "6-9 in Las Vegas. Under the theme \"Subscribe to Your Wellness Space,\" Ceragem plans to demonstrate how homes can adapt to residents' health conditions, lifestyles and changing needs by connecting health care products, personalized services and interior design.",
+          "Rather than focusing primarily on automating household appliances, the concept places human health at the center of the living environment, extending the company's vision of homes functioning as integrated health man..."
+        ],
+        "words": [
+          "ceragem",
+          "reimagines",
+          "personalized"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "KT, AI startup Pickle to develop system to flag AI-generated phone calls",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261222/kt-ai-startup-pickle-to-develop-system-to-flag-ai-generated-phone-calls?utm_source=rss",
+        "summary": "KT, one of Korea's three major mobile carriers, said Tuesday it has teamed up with artificial intelligence (AI) startup Pickle to develop a system that identifies and labels phone calls made by AI agents, helping recipients distinguish them from calls made by humans. The companies signed a memorandum of understanding at KT's West Building in Gwanghwamun, central Seoul. Lee Jin-hyung, head of KT's AI transformation solutions business division, and Pickle CEO Daniel Park attended the ceremony. Pickle, a Silicon Valley startup, operates a personal AI agent, software that carries out everyday tasks on a user's behalf. It can book restaurants, place online orders and make phone calls using an AI-generated voice. The service has spread quickly in Korea since its beta launch in October. Under the agreement, the companies will work toward a certification and display system for AI agent calls tha...",
+        "fullText": [
+          "KT, one of Korea's three major mobile carriers, said Tuesday it has teamed up with artificial intelligence (AI) startup Pickle to develop a system that identifies and labels phone calls made by AI agents, helping recipients distinguish them from calls made by humans. The companies signed a memorandum of understanding at KT's West Building in Gwanghwamun, central Seoul.",
+          "Lee Jin-hyung, head of KT's AI transformation solutions business division, and Pickle CEO Daniel Park attended the ceremony. Pickle, a Silicon Valley startup, operates a personal AI agent, software that carries out everyday tasks on a user's behalf.",
+          "It can book restaurants, place online orders and make phone calls using an AI-generated voice. The service has spread quickly in Korea since its beta launch in October.",
+          "Under the agreement, the companies will work toward a certification and display system for AI agent calls tha..."
+        ],
+        "words": [
+          "startup",
+          "pickle",
+          "develop"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "Ailee, Choi Si-hun divorce after 1 year and 8 months",
+        "url": "https://www.koreatimes.co.kr/entertainment/20261222/ailee-choi-si-hun-divorce-after-1-year-and-8-months?utm_source=rss",
+        "summary": "Singer Ailee and actor-turned-businessman Choi Si-hun have divorced, ending their marriage one year and eight months after their wedding. The two said they decided to go their separate ways after extensive discussions and agreed to remain friends. Ailee's agency, A2Z Entertainment, said Tuesday that the couple had recently finalized their divorce by mutual agreement. \"After lengthy and careful discussions, the two completed the divorce proceedings by mutual agreement while respecting each other's opinions,\" the agency said. \"Although their marriage has come to an end, they have agreed to sincerely support each other's future endeavors.\" The agency did not disclose the specific reason for their divorce. In a phone interview with the Hankook Ilbo on Tuesday morning, Choi made it clear that neither party was to blame for the breakup. \"Our marriage did not end because of either person's wron...",
+        "fullText": [
+          "Singer Ailee and actor-turned-businessman Choi Si-hun have divorced, ending their marriage one year and eight months after their wedding. The two said they decided to go their separate ways after extensive discussions and agreed to remain friends.",
+          "Ailee's agency, A2Z Entertainment, said Tuesday that the couple had recently finalized their divorce by mutual agreement. \"After lengthy and careful discussions, the two completed the divorce proceedings by mutual agreement while respecting each other's opinions,\" the agency said.",
+          "\"Although their marriage has come to an end, they have agreed to sincerely support each other's future endeavors. \" The agency did not disclose the specific reason for their divorce.",
+          "In a phone interview with the Hankook Ilbo on Tuesday morning, Choi made it clear that neither party was to blame for the breakup. \"Our marriage did not end because of either person's wron..."
+        ],
+        "words": [
+          "si-hun",
+          "divorce",
+          "months"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Economy",
+        "source": "The Korea Times",
+        "title": "APR sets sights on CES 2027 with new MAXTRI beauty device",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261222/apr-sets-sights-on-ces-2027-with-new-maxtri-beauty-device?utm_source=rss",
+        "summary": "K-beauty company APR is taking its ambitions beyond cosmetics and home beauty gadgets, preparing to unveil its first energy-based medical aesthetics device, Medicube MAXTRI, on one of the world's biggest technology stages. APR said Tuesday it will participate in CES 2027 in Las Vegas in January, marking its fourth appearance at the annual consumer technology exhibition since 2024. The centerpiece of its exhibition will be MAXTRI, a high-intensity focused ultrasound lifting device introduced earlier this month under its Medicube brand. The device is APR's first energy-based device, or EBD, for medical aesthetics developed through an in-house operation covering product planning, research and development, and manufacturing. MAXTRI features technology designed to create thermal coagulation areas, which the company says improves treatment effectiveness and procedural efficiency. APR plans to...",
+        "fullText": [
+          "K-beauty company APR is taking its ambitions beyond cosmetics and home beauty gadgets, preparing to unveil its first energy-based medical aesthetics device, Medicube MAXTRI, on one of the world's biggest technology stages. APR said Tuesday it will participate in CES 2027 in Las Vegas in January, marking its fourth appearance at the annual consumer technology exhibition since 2024.",
+          "The centerpiece of its exhibition will be MAXTRI, a high-intensity focused ultrasound lifting device introduced earlier this month under its Medicube brand. The device is APR's first energy-based device, or EBD, for medical aesthetics developed through an in-house operation covering product planning, research and development, and manufacturing.",
+          "MAXTRI features technology designed to create thermal coagulation areas, which the company says improves treatment effectiveness and procedural efficiency. APR plans to..."
+        ],
+        "words": [
+          "sights",
+          "maxtri",
+          "beauty"
+        ],
+        "question": "What is the main point of this story?"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "label": "Monday, December 21, 2026",
     "title": "Korea News Brief",
