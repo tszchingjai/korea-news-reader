@@ -1,5 +1,142 @@
 window.NEWS_ARCHIVE = [
   {
+    "date": "2026-12-23",
+    "label": "Wednesday, December 23, 2026",
+    "title": "Korea News Brief",
+    "primarySource": "https://world.kbs.co.kr/service/news_main.htm?lang=e",
+    "summary": "Today’s Korea news covers Weather, Korea, Politics. This free edition uses public news feeds, so it updates without paid API credits.",
+    "stories": [
+      {
+        "category": "Weather",
+        "source": "The Korea Times",
+        "title": "Sung Si-kyung returns with winter ballad by singer-songwriter Jukjae",
+        "url": "https://www.koreatimes.co.kr/entertainment/music/20261223/sung-si-kyung-returns-with-winter-ballad-by-singer-songwriter-jukjae?utm_source=rss",
+        "summary": "Singer Sung Si-kyung is set to bring a quiet warmth to the winter music scene with a new ballad that explores how love can be closer than it appears. Sung will release “Love is closer than it appears” at 6 p.m. Thursday through major music streaming platforms, returning to the understated romantic style that earned him the nicknames “Sung Ballad” and “Prince of Ballads.” The song captures feelings that gradually take hold without notice, suggesting that love often lies much nearer than people realize. Composed by singer-songwriter Jukjae, the track pairs a restrained melody with Sung’s delicate vocal delivery and emotional depth, promising a reflective addition to the season’s music releases. A teaser video released Tuesday offered just one line from the song, “Love is closer than it appears,” but Sung’s signature smooth voice was enough to spark anticipation among fans for the full rele...",
+        "fullText": [
+          "Singer Sung Si-kyung is set to bring a quiet warmth to the winter music scene with a new ballad that explores how love can be closer than it appears. Sung will release “Love is closer than it appears” at 6 p.",
+          "m. Thursday through major music streaming platforms, returning to the understated romantic style that earned him the nicknames “Sung Ballad” and “Prince of Ballads.",
+          "” The song captures feelings that gradually take hold without notice, suggesting that love often lies much nearer than people realize. Composed by singer-songwriter Jukjae, the track pairs a restrained melody with Sung’s delicate vocal delivery and emotional depth, promising a reflective addition to the season’s music releases.",
+          "A teaser video released Tuesday offered just one line from the song, “Love is closer than it appears,” but Sung’s signature smooth voice was enough to spark anticipation among fans for the full rele..."
+        ],
+        "words": [
+          "si-kyung",
+          "returns",
+          "winter"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "SM Classics expands global reach with Sumi Jo, international tours",
+        "url": "https://www.koreatimes.co.kr/entertainment/music/20261223/sm-classics-expands-global-reach-with-sumi-jo-international-tours?utm_source=rss",
+        "summary": "SM Entertainment’s classical and jazz label SM Classics is broadening its international footprint, bringing soprano Sumi Jo into its roster, staging performances across Europe and Asia, and expanding its original music catalog as it positions itself as a global classical and jazz brand. The label is now in its sixth year and marked a new phase of growth in 2026, moving beyond orchestral arrangements of K-pop hits to encompass traditional classical music, jazz and original recordings. In April, SM Classics signed world-renowned soprano Sumi Jo as its first exclusive recording artist, followed in May by the release of “Continuum,” an album marking the 40th anniversary of her international debut. The album combines classical arias, new works by contemporary composers and a duet with Suho of K-pop boy band EXO, showcasing the label’s ambition to bridge classical tradition and popular music....",
+        "fullText": [
+          "SM Entertainment’s classical and jazz label SM Classics is broadening its international footprint, bringing soprano Sumi Jo into its roster, staging performances across Europe and Asia, and expanding its original music catalog as it positions itself as a global classical and jazz brand. The label is now in its sixth year and marked a new phase of growth in 2026, moving beyond orchestral arrangements of K-pop hits to encompass traditional classical music, jazz and original recordings.",
+          "In April, SM Classics signed world-renowned soprano Sumi Jo as its first exclusive recording artist, followed in May by the release of “Continuum,” an album marking the 40th anniversary of her international debut. The album combines classical arias, new works by contemporary composers and a duet with Suho of K-pop boy band EXO, showcasing the label’s ambition to bridge classical tradition and popular music...."
+        ],
+        "words": [
+          "classics",
+          "expands",
+          "global"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "LG Innotek's camera module succeeds in capturing Earth image from space",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261223/lg-innoteks-camera-module-succeeds-in-capturing-earth-image-from-space?utm_source=rss",
+        "summary": "LG Innotek said Wednesday its camera module installed on a CubeSat launched aboard Korea’s Nuri space rocket successfully captured an image of Earth from space. The company’s 5-megapixel space-grade camera module was installed on the UEL-Y-Sys satellite carried by the Nuri on its fifth flight on Oct. 7. The photograph showed clear images of Earth’s oceans, the contours of land and long stretches of cloud above them. UEL-Y-Sys is a CubeSat developed by Unmanned Exploration Laboratory, a Korean startup specializing in lunar exploration rovers. The satellite carries components including LG Innotek’s camera module, LG Energy Solution’s battery pack and LG Electronics’ power module, attitude control actuator and communications antenna to validate their performance in the space environment. This is the first time that an LG Innotek camera module has demonstrated its performance in space. About...",
+        "fullText": [
+          "LG Innotek said Wednesday its camera module installed on a CubeSat launched aboard Korea’s Nuri space rocket successfully captured an image of Earth from space. The company’s 5-megapixel space-grade camera module was installed on the UEL-Y-Sys satellite carried by the Nuri on its fifth flight on Oct.",
+          "7. The photograph showed clear images of Earth’s oceans, the contours of land and long stretches of cloud above them.",
+          "UEL-Y-Sys is a CubeSat developed by Unmanned Exploration Laboratory, a Korean startup specializing in lunar exploration rovers. The satellite carries components including LG Innotek’s camera module, LG Energy Solution’s battery pack and LG Electronics’ power module, attitude control actuator and communications antenna to validate their performance in the space environment.",
+          "This is the first time that an LG Innotek camera module has demonstrated its performance in space. About..."
+        ],
+        "words": [
+          "innotek",
+          "camera",
+          "module"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "Gadi Eisenkot and Israel's fresh beginning",
+        "url": "https://www.koreatimes.co.kr/opinion/20261223/gadi-eisenkot-and-israels-fresh-beginning?utm_source=rss",
+        "summary": "For Israel, the ascendancy of Gadi Eisenkot to prime minister represents a new start. Little positive for that nation could have happened while Benjamin Netanyahu was prime minister. Even those who fully understood the brutality of the Oct. 7, 2023, Hamas attacks, not to mention the fiendish subsequent difficulty in rescuing hostages from that terrorist organization’s shrewdly positioned network of tunnels in Gaza, have to acknowledge that Netanyahu presided over a catastrophic diminishment of his country’s global reputation. Netanyahu’s disproportionate response in Gaza and his failure to rein in the West Bank settlers meant he lost his war of propaganda waged against an increasingly sophisticated set of oppositional players. His country’s enemies now are ascendant in the United States. Israel exists in a tough neighborhood. It cannot thrive there as a global pariah with fewer U.S. frie...",
+        "fullText": [
+          "For Israel, the ascendancy of Gadi Eisenkot to prime minister represents a new start. Little positive for that nation could have happened while Benjamin Netanyahu was prime minister.",
+          "Even those who fully understood the brutality of the Oct. 7, 2023, Hamas attacks, not to mention the fiendish subsequent difficulty in rescuing hostages from that terrorist organization’s shrewdly positioned network of tunnels in Gaza, have to acknowledge that Netanyahu presided over a catastrophic diminishment of his country’s global reputation.",
+          "Netanyahu’s disproportionate response in Gaza and his failure to rein in the West Bank settlers meant he lost his war of propaganda waged against an increasingly sophisticated set of oppositional players. His country’s enemies now are ascendant in the United States.",
+          "Israel exists in a tough neighborhood. It cannot thrive there as a global pariah with fewer U.",
+          "S. frie..."
+        ],
+        "words": [
+          "eisenkot",
+          "israel",
+          "beginning"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "BOK to be relocated to Sejong under regional development plan",
+        "url": "https://www.koreatimes.co.kr/economy/20261223/govt-to-relocate-bok-to-sejong-under-regional-development-plan?utm_source=rss",
+        "summary": "The government plans to relocate the Bank of Korea’s (BOK) headquarters to Sejong as part of a broader plan to promote balanced regional development, Prime Minister Han Seong-sook announced Wednesday. The BOK is among the 27 institutions slated for relocation to Sejong, along with the Korea Deposit Insurance Corporation and the Korea Inclusive Finance Agency. Han said the relocation of institutions involved in financial policymaking, international exchange, administrative support and media would reinforce Sejong’s role as the administrative capital and a hub for national policy planning, research and coordination. Meanwhile, three state-run banks previously mentioned as potential candidates for relocation — Korea Development Bank, the Export-Import Bank of Korea and the Industrial Bank of Korea — as well as the Financial Supervisory Service, will remain in Seoul. \"The government will det...",
+        "fullText": [
+          "The government plans to relocate the Bank of Korea’s (BOK) headquarters to Sejong as part of a broader plan to promote balanced regional development, Prime Minister Han Seong-sook announced Wednesday. The BOK is among the 27 institutions slated for relocation to Sejong, along with the Korea Deposit Insurance Corporation and the Korea Inclusive Finance Agency.",
+          "Han said the relocation of institutions involved in financial policymaking, international exchange, administrative support and media would reinforce Sejong’s role as the administrative capital and a hub for national policy planning, research and coordination. Meanwhile, three state-run banks previously mentioned as potential candidates for relocation — Korea Development Bank, the Export-Import Bank of Korea and the Industrial Bank of Korea — as well as the Financial Supervisory Service, will remain in Seoul.",
+          "\"The government will det..."
+        ],
+        "words": [
+          "relocated",
+          "sejong",
+          "regional"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability",
+        "url": "https://www.koreatimes.co.kr/world/20261223/spacex-scores-its-first-double-catch-of-starship-in-elon-musks-drive-for-full-rocket-reusability?utm_source=rss",
+        "summary": "SpaceX’s Starship returned from orbit into the embrace of its immense launch pad arms Tuesday, adding another first for Elon Musk’s rocket repertoire: full reusability. The dramatic grab came 22 hours after the first-stage booster accomplished the same feat, flying back to the Texas pad following Monday's liftoff . The unprecedented double catch represents the first time that every major part of an orbital launch system has been recovered, a huge step in Musk’s quest to increase launches while lowering costs. Starship — the world's biggest and most powerful rocket — is key to NASA's ambitious moon plans. No other rocket has come close to achieving 100% reusability, including NASA's space shuttles which junked their external fuel tanks every time. Even SpaceX’s smaller Falcons routinely ditch their upper stages following liftoff. “Both ship and booster are in good shape and will be reflow...",
+        "fullText": [
+          "SpaceX’s Starship returned from orbit into the embrace of its immense launch pad arms Tuesday, adding another first for Elon Musk’s rocket repertoire: full reusability. The dramatic grab came 22 hours after the first-stage booster accomplished the same feat, flying back to the Texas pad following Monday's liftoff .",
+          "The unprecedented double catch represents the first time that every major part of an orbital launch system has been recovered, a huge step in Musk’s quest to increase launches while lowering costs. Starship — the world's biggest and most powerful rocket — is key to NASA's ambitious moon plans.",
+          "No other rocket has come close to achieving 100% reusability, including NASA's space shuttles which junked their external fuel tanks every time. Even SpaceX’s smaller Falcons routinely ditch their upper stages following liftoff.",
+          "“Both ship and booster are in good shape and will be reflow..."
+        ],
+        "words": [
+          "spacex",
+          "scores",
+          "double"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Data center gifted to Americans",
+        "url": "https://www.koreatimes.co.kr/opinion/20261223/data-center-gifted-to-americans?utm_source=rss",
+        "summary": "This story reports on data center gifted to americans.",
+        "fullText": [
+          "This story reports on data center gifted to americans."
+        ],
+        "words": [
+          "center",
+          "gifted",
+          "americans"
+        ],
+        "question": "What is the main point of this story?"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "label": "Tuesday, December 22, 2026",
     "title": "Korea News Brief",
