@@ -1,5 +1,151 @@
 window.NEWS_ARCHIVE = [
   {
+    "date": "2026-12-24",
+    "label": "Thursday, December 24, 2026",
+    "title": "Korea News Brief",
+    "primarySource": "https://world.kbs.co.kr/service/news_main.htm?lang=e",
+    "summary": "Today’s Korea news covers Politics, Law, Korea, Inter-Korea, Economy. This free edition uses public news feeds, so it updates without paid API credits.",
+    "stories": [
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "Supreme Court finalizes Chey Tae-won's $706 mil. divorce settlement",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261224/supreme-court-finalizes-chey-tae-wons-706-mil-divorce-settlement?utm_source=rss",
+        "summary": "The Supreme Court dismissed SK Group Chairman Chey Tae-won’s appeal in his high-profile divorce settlement with ex-wife Roh Soh-yeong, Thursday, finalizing an order for Chey to pay 944 billion won ($706 million) in property division. The decision marks the end of a nine-year legal saga that captivated Korea, turning one of the country's most closely-watched divorces into a landmark battle over wealth, family ties and corporate ownership. The top court upheld the July retrial ruling by the Seoul High Court, which set the property division ratio at two-thirds for Chey and one-third for Roh, director of Art Center Nabi. The legal dispute dates back to July 2017, when Chey filed for divorce mediation with Roh, the daughter of former President Roh Tae-woo, whom he married in September 1988. Roh filed a countersuit in December 2019, triggering years of litigation over whether Chey’s shares in...",
+        "fullText": [
+          "The Supreme Court dismissed SK Group Chairman Chey Tae-won’s appeal in his high-profile divorce settlement with ex-wife Roh Soh-yeong, Thursday, finalizing an order for Chey to pay 944 billion won ($706 million) in property division. The decision marks the end of a nine-year legal saga that captivated Korea, turning one of the country's most closely-watched divorces into a landmark battle over wealth, family ties and corporate ownership.",
+          "The top court upheld the July retrial ruling by the Seoul High Court, which set the property division ratio at two-thirds for Chey and one-third for Roh, director of Art Center Nabi. The legal dispute dates back to July 2017, when Chey filed for divorce mediation with Roh, the daughter of former President Roh Tae-woo, whom he married in September 1988.",
+          "Roh filed a countersuit in December 2019, triggering years of litigation over whether Chey’s shares in..."
+        ],
+        "words": [
+          "supreme",
+          "finalizes",
+          "tae-won"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Law",
+        "source": "The Korea Times",
+        "title": "Community-built regional war cemetery designated for state management",
+        "url": "https://www.koreatimes.co.kr/southkorea/others/20261224/community-built-regional-war-cemetery-designated-for-state-management?utm_source=rss",
+        "summary": "A community-built Korean War cemetery in southern Korea will be placed under state management to better honor the soldiers and police killed during the conflict, the veterans ministry said Thursday. The cemetery, located in Yeosu, about 317 kilometers south of Seoul, has been designated as a site to be managed by the South Jeolla-Gwangju Special Metropolitan City, the Ministry of Patriots and Veterans Affairs said in a release. The Yeosu cemetery was built in August 1954 through the collective efforts of bereaved families, citizens and the local government. It currently holds 50 fallen soldiers and police officers killed in the three-year war. With the designation, the government plans to work with Yeosu city authorities to carry out overhaul and maintenance work at the cemetery, such as replacing old gravestones and information boards, the ministry said. The Yeosu war cemetery is the fi...",
+        "fullText": [
+          "A community-built Korean War cemetery in southern Korea will be placed under state management to better honor the soldiers and police killed during the conflict, the veterans ministry said Thursday. The cemetery, located in Yeosu, about 317 kilometers south of Seoul, has been designated as a site to be managed by the South Jeolla-Gwangju Special Metropolitan City, the Ministry of Patriots and Veterans Affairs said in a release.",
+          "The Yeosu cemetery was built in August 1954 through the collective efforts of bereaved families, citizens and the local government. It currently holds 50 fallen soldiers and police officers killed in the three-year war.",
+          "With the designation, the government plans to work with Yeosu city authorities to carry out overhaul and maintenance work at the cemetery, such as replacing old gravestones and information boards, the ministry said. The Yeosu war cemetery is the fi..."
+        ],
+        "words": [
+          "community-built",
+          "regional",
+          "cemetery"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Former NEC chief questioned over official overseas trips with wife",
+        "url": "https://www.koreatimes.co.kr/southkorea/politics/20261224/former-nec-chief-questioned-over-official-overseas-trips-with-wife?utm_source=rss",
+        "summary": "A special counsel team on Thursday questioned a former National Election Commission (NEC) chief over suspicions that he spent state funds to have his wife accompany him on official overseas trips during his time in office. Rho Tae-ak, who headed the NEC from May 2022 to June this year, appeared at special counsel Lee Tae-han's office in southern Seoul over allegations of embezzlement and falsification of official documents. He did not answer any questions from the press. It marked the first time the special counsel team has summoned him since it was launched in September to investigate an unprecedented ballot shortage in the June local elections and other suspicions surrounding the election watchdog. Rho is accused of bringing his wife along on three official overseas trips between 2022 and last year — to Australia and New Zealand, Germany and Estonia, and Denmark and Sweden. Investigato...",
+        "fullText": [
+          "A special counsel team on Thursday questioned a former National Election Commission (NEC) chief over suspicions that he spent state funds to have his wife accompany him on official overseas trips during his time in office. Rho Tae-ak, who headed the NEC from May 2022 to June this year, appeared at special counsel Lee Tae-han's office in southern Seoul over allegations of embezzlement and falsification of official documents.",
+          "He did not answer any questions from the press. It marked the first time the special counsel team has summoned him since it was launched in September to investigate an unprecedented ballot shortage in the June local elections and other suspicions surrounding the election watchdog.",
+          "Rho is accused of bringing his wife along on three official overseas trips between 2022 and last year — to Australia and New Zealand, Germany and Estonia, and Denmark and Sweden. Investigato..."
+        ],
+        "words": [
+          "former",
+          "questioned",
+          "official"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "PM calls for opposition cooperation in extending laws nearing expiration",
+        "url": "https://www.koreatimes.co.kr/southkorea/politics/20261224/pm-calls-for-opposition-cooperation-in-extending-laws-nearing-expiration?utm_source=rss",
+        "summary": "Prime Minister Han Seong-sook appealed to the National Assembly on Thursday to pass a series of bills extending laws nearing expiration, as the main opposition People Power Party (PPP) has vowed to hold filibusters in protest of the ruling Democratic Party of Korea-led impeachment of Supreme Court Chief Justice Jo Hee-de. Han made the remark during an extraordinary Cabinet meeting held to promulgate a bill extending a law on corporate debt restructuring for financially troubled companies. The bill passed the National Assembly the previous day, just two days before the law's expiration. \"The government is well aware that the ruling and opposition parties have different opinions on various pending issues and that debates are inevitable, and it respects the right to filibuster as guaranteed by the National Assembly Act,\" Han said. \"However, differences in political stance cannot take preced...",
+        "fullText": [
+          "Prime Minister Han Seong-sook appealed to the National Assembly on Thursday to pass a series of bills extending laws nearing expiration, as the main opposition People Power Party (PPP) has vowed to hold filibusters in protest of the ruling Democratic Party of Korea-led impeachment of Supreme Court Chief Justice Jo Hee-de. Han made the remark during an extraordinary Cabinet meeting held to promulgate a bill extending a law on corporate debt restructuring for financially troubled companies.",
+          "The bill passed the National Assembly the previous day, just two days before the law's expiration. \"The government is well aware that the ruling and opposition parties have different opinions on various pending issues and that debates are inevitable, and it respects the right to filibuster as guaranteed by the National Assembly Act,\" Han said.",
+          "\"However, differences in political stance cannot take preced..."
+        ],
+        "words": [
+          "opposition",
+          "cooperation",
+          "extending"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Inter-Korea",
+        "source": "The Korea Times",
+        "title": "Top diplomats of S. Korea, US reaffirm 'firm' commitment to alliance in 1st phone talks",
+        "url": "https://www.koreatimes.co.kr/foreignaffairs/20261224/top-diplomats-of-s-korea-us-reaffirm-firm-commitment-to-alliance-in-1st-phone-talks?utm_source=rss",
+        "summary": "Foreign Minister Lim Woong-soon and U.S. Secretary of State Marco Rubio on Thursday reaffirmed their \"firm\" commitment to the alliance during phone talks, with Lim set to visit Washington next month, the foreign ministry said. The countries' top diplomats also discussed follow-up measures to last week's summit between President Lee Jae Myung and U.S. President Donald Trump. Their call marked the first of its kind since Lim took office last Thursday. \"Both ministers reaffirmed the firm commitment to the ironclad South Korea-U.S. alliance based on the South Korea-U.S. mutual defense treaty, and ... agreed to build together a mutually beneficial and strengthened alliance,\" the ministry said in a release. Lim and Rubio agreed to continue in-depth discussions on key bilateral issues, such as the implementation of a joint fact sheet (JFS) stemming from their leaders' summit in October 2025 and...",
+        "fullText": [
+          "Foreign Minister Lim Woong-soon and U. S.",
+          "Secretary of State Marco Rubio on Thursday reaffirmed their \"firm\" commitment to the alliance during phone talks, with Lim set to visit Washington next month, the foreign ministry said. The countries' top diplomats also discussed follow-up measures to last week's summit between President Lee Jae Myung and U.",
+          "S. President Donald Trump.",
+          "Their call marked the first of its kind since Lim took office last Thursday. \"Both ministers reaffirmed the firm commitment to the ironclad South Korea-U.",
+          "S. alliance based on the South Korea-U.",
+          "S. mutual defense treaty, and ...",
+          "agreed to build together a mutually beneficial and strengthened alliance,\" the ministry said in a release. Lim and Rubio agreed to continue in-depth discussions on key bilateral issues, such as the implementation of a joint fact sheet (JFS) stemming from their leaders' summit in October 2025 and..."
+        ],
+        "words": [
+          "diplomats",
+          "reaffirm",
+          "commitment"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Inter-Korea",
+        "source": "The Korea Times",
+        "title": "N. Korea again accuses Japan of 'aggressive' military buildup, warns of 'countermeasures'",
+        "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261224/n-korea-again-accuses-japan-of-aggressive-military-buildup-warns-of-countermeasures?utm_source=rss",
+        "summary": "North Korea on Thursday accused Japan of using its security overhaul to pursue an ever more aggressive military policy under the wing of the United States and warned it would seek \"countermeasures.\" The criticism came in a memorandum from the North's foreign ministry, a day after it denounced Japan's recent revisions to its three key security documents — the National Security Strategy, the National Defense Strategy and the Defense Buildup Program. The revised documents outline increased defense spending and a review process on whether to acquire nuclear submarines. The memorandum argued Japan has been remaking itself into a war state since its defeat in World War II and that the revisions will allow it to expand its military power \"dramatically.\" \"Japan, which has been paving the way for political, military and legal grounds for reinvasion on the back of the U.S., the evil empire, steere...",
+        "fullText": [
+          "North Korea on Thursday accused Japan of using its security overhaul to pursue an ever more aggressive military policy under the wing of the United States and warned it would seek \"countermeasures. \" The criticism came in a memorandum from the North's foreign ministry, a day after it denounced Japan's recent revisions to its three key security documents — the National Security Strategy, the National Defense Strategy and the Defense Buildup Program.",
+          "The revised documents outline increased defense spending and a review process on whether to acquire nuclear submarines. The memorandum argued Japan has been remaking itself into a war state since its defeat in World War II and that the revisions will allow it to expand its military power \"dramatically.",
+          "\" \"Japan, which has been paving the way for political, military and legal grounds for reinvasion on the back of the U. S.",
+          ", the evil empire, steere..."
+        ],
+        "words": [
+          "accuses",
+          "aggressive",
+          "military"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Economy",
+        "source": "The Korea Times",
+        "title": "Seoul stocks open higher on eased US-China trade tensions",
+        "url": "https://www.koreatimes.co.kr/economy/20261224/seoul-stocks-open-higher-on-eased-us-china-trade-tensions?utm_source=rss",
+        "summary": "Seoul stocks opened higher Thursday, amid easing trade tensions between the United States and China, following the agreement to extend their trade truce by six months. The benchmark Korea Composite Stock Price Index (KOSPI) was up 41.3 points, or 0.79 percent, to 5,264.74 as of 9:15 a.m. Overnight, major stock indexes on Wall Street closed higher, boosted by easing trade tensions between Washington and Beijing, and the latest U.S. economic data that showed the country's growth remains strong. The S&P 500 added 0.82 percent, and the tech-heavy Nasdaq rose 1.14 percent. Treasury Secretary Scott Bessent announced that Washington is extending its trade agreement with China through July 10. Meanwhile, data showed that the U.S. economy was still strong during the third quarter of the year. But inflation remained high in November and is likely to prod the Federal Reserve to keep raising rates i...",
+        "fullText": [
+          "Seoul stocks opened higher Thursday, amid easing trade tensions between the United States and China, following the agreement to extend their trade truce by six months. The benchmark Korea Composite Stock Price Index (KOSPI) was up 41.",
+          "3 points, or 0. 79 percent, to 5,264.",
+          "74 as of 9:15 a. m.",
+          "Overnight, major stock indexes on Wall Street closed higher, boosted by easing trade tensions between Washington and Beijing, and the latest U. S.",
+          "economic data that showed the country's growth remains strong. The S&P 500 added 0.",
+          "82 percent, and the tech-heavy Nasdaq rose 1. 14 percent.",
+          "Treasury Secretary Scott Bessent announced that Washington is extending its trade agreement with China through July 10. Meanwhile, data showed that the U.",
+          "S. economy was still strong during the third quarter of the year.",
+          "But inflation remained high in November and is likely to prod the Federal Reserve to keep raising rates i..."
+        ],
+        "words": [
+          "stocks",
+          "higher",
+          "us-china"
+        ],
+        "question": "What is the main point of this story?"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "label": "Wednesday, December 23, 2026",
     "title": "Korea News Brief",
