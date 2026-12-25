@@ -1,5 +1,150 @@
 window.NEWS_ARCHIVE = [
   {
+    "date": "2026-12-25",
+    "label": "Friday, December 25, 2026",
+    "title": "Korea News Brief",
+    "primarySource": "https://world.kbs.co.kr/service/news_main.htm?lang=e",
+    "summary": "Today’s Korea news covers Inter-Korea, Politics, Korea, Weather. This free edition uses public news feeds, so it updates without paid API credits.",
+    "stories": [
+      {
+        "category": "Inter-Korea",
+        "source": "The Korea Times",
+        "title": "Santa makes stops in Seoul, Pyongyang on Christmas Eve, NORAD tracker shows",
+        "url": "https://www.koreatimes.co.kr/southkorea/society/20261225/santa-makes-stops-in-seoul-pyongyang-on-christmas-eve-norad-tracker-shows?utm_source=rss",
+        "summary": "Santa Claus made a stop in Seoul on Christmas Eve, flying over landmarks including Gyeongbok Palace, N Seoul Tower and Lotte World Tower, before heading to Pyongyang, a tracker operated by the North American Aerospace Defense Command (NORAD) showed. NORAD’s Santa Tracker posted on X, formerly Twitter, that “Santa has been spotted over Seoul, South Korea!” at 11:27 p.m., Thursday (KST), along with a video clip showing Santa’s sleigh flying over major tourist attractions in Seoul. The sleigh was pulled by nine reindeer led by Rudolph, with a sack full of presents in the back. According to the tracker, the sleigh traveled through Japan before flying past Jeju Island, Busan and Daejeon and appeared to spend about a minute in Seoul. The tracked route showed Santa visiting Pyongyang, though no separate video clip showing which landmarks he flew over in the North Korean capital was posted. As o...",
+        "fullText": [
+          "Santa Claus made a stop in Seoul on Christmas Eve, flying over landmarks including Gyeongbok Palace, N Seoul Tower and Lotte World Tower, before heading to Pyongyang, a tracker operated by the North American Aerospace Defense Command (NORAD) showed. NORAD’s Santa Tracker posted on X, formerly Twitter, that “Santa has been spotted over Seoul, South Korea!",
+          "” at 11:27 p. m.",
+          ", Thursday (KST), along with a video clip showing Santa’s sleigh flying over major tourist attractions in Seoul. The sleigh was pulled by nine reindeer led by Rudolph, with a sack full of presents in the back.",
+          "According to the tracker, the sleigh traveled through Japan before flying past Jeju Island, Busan and Daejeon and appeared to spend about a minute in Seoul. The tracked route showed Santa visiting Pyongyang, though no separate video clip showing which landmarks he flew over in the North Korean capital was posted.",
+          "As o..."
+        ],
+        "words": [
+          "pyongyang",
+          "christmas",
+          "tracker"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "Trump says weighing whether Cuba military action necessary: NBC",
+        "url": "https://www.koreatimes.co.kr/world/20261225/trump-says-weighing-whether-cuba-military-action-necessary-nbc?utm_source=rss",
+        "summary": "WASHINGTON — U.S. President Donald Trump said Thursday he would decide in the \"next couple of weeks\" whether launching military operations against Cuba was necessary, while insisting the communist-led island cannot have any offensive weapons that threaten the United States. \"We don't know, but over the next couple of weeks we'll figure it out,\" Trump told NBC News in a Christmas Eve phone call. \"We don't know if they are making weapons or anything, but we'll figure it out,\" he added. He said \"nobody knows\" whether U.S. military action in Cuba would precipitate a change in the country's communist leadership, which his administration has sought through a nearly year-long pressure campaign. The remarks suggested Trump did not expect an intervention against the island before the end of the year, a timeline media reports had said his administration may be considering. \"We'll see what happens....",
+        "fullText": [
+          "WASHINGTON — U. S.",
+          "President Donald Trump said Thursday he would decide in the \"next couple of weeks\" whether launching military operations against Cuba was necessary, while insisting the communist-led island cannot have any offensive weapons that threaten the United States. \"We don't know, but over the next couple of weeks we'll figure it out,\" Trump told NBC News in a Christmas Eve phone call.",
+          "\"We don't know if they are making weapons or anything, but we'll figure it out,\" he added. He said \"nobody knows\" whether U.",
+          "S. military action in Cuba would precipitate a change in the country's communist leadership, which his administration has sought through a nearly year-long pressure campaign.",
+          "The remarks suggested Trump did not expect an intervention against the island before the end of the year, a timeline media reports had said his administration may be considering. \"We'll see what happens...."
+        ],
+        "words": [
+          "weighing",
+          "whether",
+          "military"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+        "url": "https://www.koreatimes.co.kr/world/20261225/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation?utm_source=rss",
+        "summary": "U.S. President Donald Trump said on Thursday he would sign legislation tightening restrictions on China's access to advanced American AI chips, prompting Beijing to warn of countermeasures and raising the prospect of renewed trade tensions between the world's two biggest economies. The legislation strengthens U.S. export controls on advanced chips and chipmaking equipment amid heightened scrutiny of AI chip leader Nvidia's dealings with China. Trump announced his intention to sign the bill in an NBC interview on Thursday and repeated it later at his Mar-a-Lago club, saying he would read the legislation in the evening before signing it. In Washington, the Chinese Embassy said: \"China once again calls on the U.S. to stop politicizing and weaponizing trade and tech issues and halt the legislation process,\" adding, \"Otherwise, China will respond with resolute countermeasures.\" Asked about po...",
+        "fullText": [
+          "U. S.",
+          "President Donald Trump said on Thursday he would sign legislation tightening restrictions on China's access to advanced American AI chips, prompting Beijing to warn of countermeasures and raising the prospect of renewed trade tensions between the world's two biggest economies. The legislation strengthens U.",
+          "S. export controls on advanced chips and chipmaking equipment amid heightened scrutiny of AI chip leader Nvidia's dealings with China.",
+          "Trump announced his intention to sign the bill in an NBC interview on Thursday and repeated it later at his Mar-a-Lago club, saying he would read the legislation in the evening before signing it. In Washington, the Chinese Embassy said: \"China once again calls on the U.",
+          "S. to stop politicizing and weaponizing trade and tech issues and halt the legislation process,\" adding, \"Otherwise, China will respond with resolute countermeasures.",
+          "\" Asked about po..."
+        ],
+        "words": [
+          "restricting",
+          "access",
+          "beijing"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "S. Korea welcomes appointment of caretaker UN chief, stresses leadership continuity",
+        "url": "https://www.koreatimes.co.kr/foreignaffairs/20261225/s-korea-welcomes-appointment-of-caretaker-un-chief-stresses-leadership-continuity?utm_source=rss",
+        "summary": "WASHINGTON — South Korea has welcomed the appointment of Catherine Pollard as caretaker secretary-general of the United Nations, stressing the importance of ensuring leadership continuity at the global body amid a deadlock over the selection of its next chief. Cha Ji-hoon, South Korean ambassador to the U.N., addressed the General Assembly on behalf of the Asia-Pacific Group (APG) on Wednesday, underscoring the need for the timely appointment of the next U.N. chief, according to the South Korean mission to the U.N. \"At a time when multilateralism is increasingly tested, he stressed that the U.N. cannot afford a vacuum in its leadership, underscoring the importance of ensuring the uninterrupted functioning of the Organization and the timely appointment of the next Secretary-General,\" the mission said in a post on X. \"The Republic of Korea looks forward to working closely with Ms. Pollard...",
+        "fullText": [
+          "WASHINGTON — South Korea has welcomed the appointment of Catherine Pollard as caretaker secretary-general of the United Nations, stressing the importance of ensuring leadership continuity at the global body amid a deadlock over the selection of its next chief. Cha Ji-hoon, South Korean ambassador to the U.",
+          "N. , addressed the General Assembly on behalf of the Asia-Pacific Group (APG) on Wednesday, underscoring the need for the timely appointment of the next U.",
+          "N. chief, according to the South Korean mission to the U.",
+          "N. \"At a time when multilateralism is increasingly tested, he stressed that the U.",
+          "N. cannot afford a vacuum in its leadership, underscoring the importance of ensuring the uninterrupted functioning of the Organization and the timely appointment of the next Secretary-General,\" the mission said in a post on X.",
+          "\"The Republic of Korea looks forward to working closely with Ms. Pollard..."
+        ],
+        "words": [
+          "welcomes",
+          "appointment",
+          "caretaker"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Inter-Korea",
+        "source": "The Korea Times",
+        "title": "Russia unveils monument marking N. Korean troops' participation in war with Ukraine: KCNA",
+        "url": "https://www.koreatimes.co.kr/world/20261225/russia-unveils-monument-marking-n-korean-troops-participation-in-war-with-ukraine-kcna?utm_source=rss",
+        "summary": "North Korea's state media on Friday reported the unveiling of a monument in Kursk to honor North Korean soldiers who were killed during Russia's war with Ukraine, describing it as symbolizing \"militant fraternity\" between North Korean and Russian troops. Citing Russia's Tass news agency, the Korean Central News Agency (KCNA) said Russian Defense Minister Andrei Belousov unveiled the sculpture in Kursk in a ceremony held Tuesday. The KCNA reported Korean People's Army (KPA) soldiers \"displayed matchless bravery and indomitable fighting spirit and contributed to defending international justice in a holy war for liberating Russia's Kursk region.\" In the ceremony, Belousov was quoted as saying that the Kursk operation reaffirmed solid friendship between Russia and North Korea and the highest strategic level of their alliance and demonstrated their solidarity and unbreakable friendship. Col....",
+        "fullText": [
+          "North Korea's state media on Friday reported the unveiling of a monument in Kursk to honor North Korean soldiers who were killed during Russia's war with Ukraine, describing it as symbolizing \"militant fraternity\" between North Korean and Russian troops. Citing Russia's Tass news agency, the Korean Central News Agency (KCNA) said Russian Defense Minister Andrei Belousov unveiled the sculpture in Kursk in a ceremony held Tuesday.",
+          "The KCNA reported Korean People's Army (KPA) soldiers \"displayed matchless bravery and indomitable fighting spirit and contributed to defending international justice in a holy war for liberating Russia's Kursk region. \" In the ceremony, Belousov was quoted as saying that the Kursk operation reaffirmed solid friendship between Russia and North Korea and the highest strategic level of their alliance and demonstrated their solidarity and unbreakable friendship.",
+          "Col...."
+        ],
+        "words": [
+          "russia",
+          "unveils",
+          "monument"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Christmas in Seoul: Santa Claus, scandal and earthquakes",
+        "url": "https://www.koreatimes.co.kr/opinion/20261225/christmas-in-seoul-santa-claus-scandal-and-earthquakes?utm_source=rss",
+        "summary": "Despite the bitter cold, Christmas in 1898 was vigorously celebrated for several days by both foreigners and Koreans, each vying with the other to “most appropriately observe” the season of peace and goodwill, according to the editor of The Independent, a newspaper published in Seoul. On Dec. 23, the children of central Seoul's Jeong-dong neighborhood sang and gave recitals to their parents and friends in the comfort of the Seoul Union — the center of the city's Western community. The entertainment was “not so long as to weary either the children or their elders,” and ended when Santa suddenly appeared bearing gifts for each child as well as candy and oranges. On the following day, the 40 foreign children of Seoul gathered at the American Legation where they played games and enjoyed snacks. During the festivities, Maurice Allen, the American ambassador’s 12-year-old son, was on the verge...",
+        "fullText": [
+          "Despite the bitter cold, Christmas in 1898 was vigorously celebrated for several days by both foreigners and Koreans, each vying with the other to “most appropriately observe” the season of peace and goodwill, according to the editor of The Independent, a newspaper published in Seoul. On Dec.",
+          "23, the children of central Seoul's Jeong-dong neighborhood sang and gave recitals to their parents and friends in the comfort of the Seoul Union — the center of the city's Western community. The entertainment was “not so long as to weary either the children or their elders,” and ended when Santa suddenly appeared bearing gifts for each child as well as candy and oranges.",
+          "On the following day, the 40 foreign children of Seoul gathered at the American Legation where they played games and enjoyed snacks. During the festivities, Maurice Allen, the American ambassador’s 12-year-old son, was on the verge..."
+        ],
+        "words": [
+          "christmas",
+          "scandal",
+          "earthquakes"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Weather",
+        "source": "The Korea Times",
+        "title": "Seoul honors 5 hanok designs that make room for modern living",
+        "url": "https://www.koreatimes.co.kr/lifestyle/koreanheritage/20261225/seoul-honors-5-hanok-designs-that-make-room-for-modern-living?utm_source=rss",
+        "summary": "A traditional Korean house built around an old air-raid shelter and a multistory home squeezed onto a plot barely larger than a small apartment are among five buildings recognized by Seoul for reimagining the country's centuries-old architectural heritage. Earlier this week, the Seoul Metropolitan Government announced that the five properties had been certified under its Seoul Excellent Hanok program, which recognizes homes that preserve traditional Korean architecture while incorporating modern amenities and contemporary living features. The program, launched in 2016, has now certified 114 properties across the capital. This year's selections stood out for finding creative solutions to the constraints of Seoul's dense urban neighborhoods, including narrow access roads, uneven terrain and existing structures that owners chose to preserve. Thirteen properties applied for the 11th round of...",
+        "fullText": [
+          "A traditional Korean house built around an old air-raid shelter and a multistory home squeezed onto a plot barely larger than a small apartment are among five buildings recognized by Seoul for reimagining the country's centuries-old architectural heritage. Earlier this week, the Seoul Metropolitan Government announced that the five properties had been certified under its Seoul Excellent Hanok program, which recognizes homes that preserve traditional Korean architecture while incorporating modern amenities and contemporary living features.",
+          "The program, launched in 2016, has now certified 114 properties across the capital. This year's selections stood out for finding creative solutions to the constraints of Seoul's dense urban neighborhoods, including narrow access roads, uneven terrain and existing structures that owners chose to preserve.",
+          "Thirteen properties applied for the 11th round of..."
+        ],
+        "words": [
+          "honors",
+          "designs",
+          "modern"
+        ],
+        "question": "What is the main point of this story?"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "label": "Thursday, December 24, 2026",
     "title": "Korea News Brief",
