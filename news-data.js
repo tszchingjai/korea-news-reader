@@ -1,5 +1,153 @@
 window.NEWS_ARCHIVE = [
   {
+    "date": "2026-12-26",
+    "label": "Saturday, December 26, 2026",
+    "title": "Korea News Brief",
+    "primarySource": "https://world.kbs.co.kr/service/news_main.htm?lang=e",
+    "summary": "Today’s Korea news covers Korea, Economy, Politics. This free edition uses public news feeds, so it updates without paid API credits.",
+    "stories": [
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Korea's esports industry grows, but teams struggle financially",
+        "url": "https://www.koreatimes.co.kr/business/others/20261226/koreas-esports-industry-grows-but-teams-struggle-financially?utm_source=rss",
+        "summary": "Korea, long regarded as an esports powerhouse, saw its esports industry continue to grow steadily, though uncertainties persist as teams struggle to stay financially afloat. The 2026 Survey on the Korean Esports Industry, conducted by the Korea Creative Content Agency, covered 43 esports businesses and facilities, 393 players and coaching staff, and 1,500 viewers. The survey found that the industry expanded 11.8 percent in 2025 from the previous year to an estimated 321 billion won ($240 million), marking its third consecutive year of growth. Total prize money also rose 15.5 percent from a year earlier to 21.14 billion won. The number of tournaments jumped 58.2 percent to 356, with professional competitions nearly doubling to 101 from 52 a year earlier. Professional gamers in Korea appeared largely content with their careers, with 74.7 percent saying they were satisfied with life as a pr...",
+        "fullText": [
+          "Korea, long regarded as an esports powerhouse, saw its esports industry continue to grow steadily, though uncertainties persist as teams struggle to stay financially afloat. The 2026 Survey on the Korean Esports Industry, conducted by the Korea Creative Content Agency, covered 43 esports businesses and facilities, 393 players and coaching staff, and 1,500 viewers.",
+          "The survey found that the industry expanded 11. 8 percent in 2025 from the previous year to an estimated 321 billion won ($240 million), marking its third consecutive year of growth.",
+          "Total prize money also rose 15. 5 percent from a year earlier to 21.",
+          "14 billion won. The number of tournaments jumped 58.",
+          "2 percent to 356, with professional competitions nearly doubling to 101 from 52 a year earlier. Professional gamers in Korea appeared largely content with their careers, with 74.",
+          "7 percent saying they were satisfied with life as a pr..."
+        ],
+        "words": [
+          "esports",
+          "industry",
+          "struggle"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Economy",
+        "source": "The Korea Times",
+        "title": "3 Korean winter escapes you can reach by train",
+        "url": "https://www.koreatimes.co.kr/lifestyle/travel-food/20261226/3-korean-winter-escapes-you-can-reach-by-train?utm_source=rss",
+        "summary": "If you are still deciding where to go in Korea this winter beyond Seoul, Korea Railroad Corp. (KORAIL) has answers for you. The rail operator recommended the three winter destinations for foreign tourists to visit by train, chosen for easy access from stations so that even those unfamiliar with Korea's transportation can find their way. Here are its picks. Chuncheon, Gangwon Province The ITX-Cheongchun, the country's only double-decker train, takes just over an hour to reach Chuncheon from Yongsan or Cheongnyangni Station in Seoul. Passengers who book an upper-deck seat can take in the winter scenery along the Bukhan River from a higher vantage point. Soyanggang Skywalk, about a 20-minute walk from Chuncheon Station, lets visitors look down at the river through a transparent glass floor. The 2,000 won ($1.50) admission fee is returned as a voucher that can be spent at participating local...",
+        "fullText": [
+          "If you are still deciding where to go in Korea this winter beyond Seoul, Korea Railroad Corp. (KORAIL) has answers for you.",
+          "The rail operator recommended the three winter destinations for foreign tourists to visit by train, chosen for easy access from stations so that even those unfamiliar with Korea's transportation can find their way. Here are its picks.",
+          "Chuncheon, Gangwon Province The ITX-Cheongchun, the country's only double-decker train, takes just over an hour to reach Chuncheon from Yongsan or Cheongnyangni Station in Seoul. Passengers who book an upper-deck seat can take in the winter scenery along the Bukhan River from a higher vantage point.",
+          "Soyanggang Skywalk, about a 20-minute walk from Chuncheon Station, lets visitors look down at the river through a transparent glass floor. The 2,000 won ($1.",
+          "50) admission fee is returned as a voucher that can be spent at participating local..."
+        ],
+        "words": [
+          "winter",
+          "escapes",
+          "deciding"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Seoul puts creative spirit into 30 new souvenirs",
+        "url": "https://www.koreatimes.co.kr/lifestyle/people-events/20261226/seoul-puts-creative-spirit-into-30-new-souvenirs?utm_source=rss",
+        "summary": "Seoul is turning its streets, landmarks and everyday culture into objects people can take home, unveiling 30 new souvenirs designed by independent creators in collaboration with handmade goods platform idus. The Seoul Tourism Organization said Tuesday it launched the collection under the city's official brand, \"SEOUL MY SOUL,\" offering a fresh take on Seoul's identity through the perspectives of local artists and designers. The project aims to bring the city's branding closer to younger consumers while giving independent creators opportunities to develop products using Seoul's intellectual property without paying licensing fees. An open call held in August attracted 244 proposals, from which the organization selected 30 products based on creativity, commercial potential and practicality. The first collection of 17 items went on sale Dec. 4, featuring products such as alley-themed sticker...",
+        "fullText": [
+          "Seoul is turning its streets, landmarks and everyday culture into objects people can take home, unveiling 30 new souvenirs designed by independent creators in collaboration with handmade goods platform idus. The Seoul Tourism Organization said Tuesday it launched the collection under the city's official brand, \"SEOUL MY SOUL,\" offering a fresh take on Seoul's identity through the perspectives of local artists and designers.",
+          "The project aims to bring the city's branding closer to younger consumers while giving independent creators opportunities to develop products using Seoul's intellectual property without paying licensing fees. An open call held in August attracted 244 proposals, from which the organization selected 30 products based on creativity, commercial potential and practicality.",
+          "The first collection of 17 items went on sale Dec. 4, featuring products such as alley-themed sticker..."
+        ],
+        "words": [
+          "creative",
+          "spirit",
+          "souvenirs"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "Kyoto's hidden Korean settlement faces slow erasure",
+        "url": "https://www.koreatimes.co.kr/southkorea/globalcommunity/20261226/kyotos-hidden-korean-settlement-faces-slow-erasure?utm_source=rss",
+        "summary": "Travelers to Kyoto often head to Kita Ward to visit Kinkaku-ji, a renowned Zen temple that boasts a dazzling pavilion covered in gold leaf. Unbeknownst to virtually all of them, less than a 15-minute walk away in Hiraki-cho is a decades-old Korean squatter settlement inside an erosion control dam built in 1953. From above, the brush-choked basin appears punched into a grid of ordinary houses. It sits at a sharp bend in the Tenjin river, with a sparse cluster of dilapidated dwellings and garden plots clinging to the margins of its flood walls, which were never meant for human habitation. Because it was engineered to funnel storm runoff from the hills above, the dam turns every downpour into a threat. The few people still living inside are left directly in the path of surging water and shifting debris that could sweep away their homes and lives. Koreans in Japan have historically faced dis...",
+        "fullText": [
+          "Travelers to Kyoto often head to Kita Ward to visit Kinkaku-ji, a renowned Zen temple that boasts a dazzling pavilion covered in gold leaf. Unbeknownst to virtually all of them, less than a 15-minute walk away in Hiraki-cho is a decades-old Korean squatter settlement inside an erosion control dam built in 1953.",
+          "From above, the brush-choked basin appears punched into a grid of ordinary houses. It sits at a sharp bend in the Tenjin river, with a sparse cluster of dilapidated dwellings and garden plots clinging to the margins of its flood walls, which were never meant for human habitation.",
+          "Because it was engineered to funnel storm runoff from the hills above, the dam turns every downpour into a threat. The few people still living inside are left directly in the path of surging water and shifting debris that could sweep away their homes and lives.",
+          "Koreans in Japan have historically faced dis..."
+        ],
+        "words": [
+          "hidden",
+          "settlement",
+          "erasure"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "What happened to celebrities who ventured into coffee business?",
+        "url": "https://www.koreatimes.co.kr/entertainment/20261226/what-happened-to-celebrities-who-ventured-into-coffee-business?utm_source=rss",
+        "summary": "A growing number of celebrities who ventured beyond their main careers to run cafes are making headlines for closing their businesses. Last week, Cafe Geumeunbang, operated by singer Kwon Eun-bi, announced through its official social media account that it would close permanently on Dec. 31. Opened in December 2024, Geumeunbang occupies the first floor of a building in Songjeong-dong, Seongdong District, Seoul, which Kwon purchased for 2.4 billion won ($1.7 million). The cafe attracted considerable attention from the outset, with Kwon even appearing on television welcoming customers in person. In its announcement, the cafe thanked customers for visiting over the past two years, saying, \"We hope the moments you shared with us at Geumeunbang will remain pleasant memories for a long time to come.\" Although no specific reason was given for the closure, visitors and fans who had frequented the...",
+        "fullText": [
+          "A growing number of celebrities who ventured beyond their main careers to run cafes are making headlines for closing their businesses. Last week, Cafe Geumeunbang, operated by singer Kwon Eun-bi, announced through its official social media account that it would close permanently on Dec.",
+          "31. Opened in December 2024, Geumeunbang occupies the first floor of a building in Songjeong-dong, Seongdong District, Seoul, which Kwon purchased for 2.",
+          "4 billion won ($1. 7 million).",
+          "The cafe attracted considerable attention from the outset, with Kwon even appearing on television welcoming customers in person. In its announcement, the cafe thanked customers for visiting over the past two years, saying, \"We hope the moments you shared with us at Geumeunbang will remain pleasant memories for a long time to come.",
+          "\" Although no specific reason was given for the closure, visitors and fans who had frequented the..."
+        ],
+        "words": [
+          "happened",
+          "celebrities",
+          "ventured"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Politics",
+        "source": "The Korea Times",
+        "title": "Finland says object it shot down was likely to have been a Russian cruise missile",
+        "url": "https://www.koreatimes.co.kr/world/20261226/finland-says-object-it-shot-down-was-likely-to-have-been-a-russian-cruise-missile?utm_source=rss",
+        "summary": "HELSINKI — Finland said on Friday that an object it shot down in its airspace two days ago was highly likely to have been a Russian cruise missile, the first such missile reported intercepted in the Nordic and Baltic region during the Ukraine war. President Alexander Stubb told a news conference the missile was armed with explosives and suspected to have been a Russian Kh-101 cruise missile fired from an aircraft. There were no grounds to assume the incident was a \"deliberate act against Finland\", but it had been shot down in part because it flew near an ammunition storage depot, he said. \"Russia's war of aggression in Ukraine has reached our neighborhood and is leading to reckless and dangerous situations like this. The risk of unintended escalation is real. Europe must act together to end this war,\" Stubb said. Finland had received a warning shortly before the airspace violation from S...",
+        "fullText": [
+          "HELSINKI — Finland said on Friday that an object it shot down in its airspace two days ago was highly likely to have been a Russian cruise missile, the first such missile reported intercepted in the Nordic and Baltic region during the Ukraine war. President Alexander Stubb told a news conference the missile was armed with explosives and suspected to have been a Russian Kh-101 cruise missile fired from an aircraft.",
+          "There were no grounds to assume the incident was a \"deliberate act against Finland\", but it had been shot down in part because it flew near an ammunition storage depot, he said. \"Russia's war of aggression in Ukraine has reached our neighborhood and is leading to reckless and dangerous situations like this.",
+          "The risk of unintended escalation is real. Europe must act together to end this war,\" Stubb said.",
+          "Finland had received a warning shortly before the airspace violation from S..."
+        ],
+        "words": [
+          "finland",
+          "object",
+          "likely"
+        ],
+        "question": "What is the main point of this story?"
+      },
+      {
+        "category": "Korea",
+        "source": "The Korea Times",
+        "title": "From TWICE to Seventeen, K-pop turns concerts into interactive playgrounds",
+        "url": "https://www.koreatimes.co.kr/entertainment/20261226/from-twice-to-seventeen-k-pop-turns-concerts-into-interactive-playgrounds?utm_source=rss",
+        "summary": "Even in an era when music and live performances can be streamed in high definition from home, the value of the concert hall as a shared physical space remains undiminished. The greatest appeal of a live show lies in bringing together people with common interests to experience the same moment. This is particularly true in K-pop, where audience engagement is unusually high. Hallmarks of Korean concerts — such as synchronized fan chants, light sticks, mass sing-alongs and stadium waves — all rely on active crowd participation. According to year-end data released Dec. 10 by U.S. music magazine Billboard, K-pop’s share of combined revenue among the world’s top 100 tours grew from 2.8 percent in 2024 to 7.7 percent last year, reaching 11.9 percent this year. As audiences expand, delivering fresh experiences to satisfy larger crowds has become increasingly critical. In response, K-pop acts are...",
+        "fullText": [
+          "Even in an era when music and live performances can be streamed in high definition from home, the value of the concert hall as a shared physical space remains undiminished. The greatest appeal of a live show lies in bringing together people with common interests to experience the same moment.",
+          "This is particularly true in K-pop, where audience engagement is unusually high. Hallmarks of Korean concerts — such as synchronized fan chants, light sticks, mass sing-alongs and stadium waves — all rely on active crowd participation.",
+          "According to year-end data released Dec. 10 by U.",
+          "S. music magazine Billboard, K-pop’s share of combined revenue among the world’s top 100 tours grew from 2.",
+          "8 percent in 2024 to 7. 7 percent last year, reaching 11.",
+          "9 percent this year. As audiences expand, delivering fresh experiences to satisfy larger crowds has become increasingly critical.",
+          "In response, K-pop acts are..."
+        ],
+        "words": [
+          "seventeen",
+          "concerts",
+          "interactive"
+        ],
+        "question": "What is the main point of this story?"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "label": "Friday, December 25, 2026",
     "title": "Korea News Brief",
